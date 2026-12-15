@@ -1,7 +1,7 @@
 {
   "feed": "mx5-marketplace",
   "version": 2,
-  "generated_at": "2026-12-15T00:13:43Z",
+  "generated_at": "2026-12-15T10:50:52Z",
   "combined_url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/feed.json",
   "endpoints": [
     {
@@ -29,7 +29,7 @@
       "id": "mk3-cars",
       "label": "Mk3 (NC) cars",
       "description": "Mk3 MX-5s, 2005–2015, UK-wide.",
-      "count": 7,
+      "count": 2,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/mk3-cars.json"
     },
     {
@@ -43,21 +43,21 @@
       "id": "wheels",
       "label": "Wheels (4x100)",
       "description": "Wheels and alloys in MX-5 fitment, UK-wide.",
-      "count": 19,
+      "count": 18,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/wheels.json"
     },
     {
       "id": "engines-gearboxes",
       "label": "Engines & gearboxes",
       "description": "MX-5 engines and gearboxes, UK-wide.",
-      "count": 6,
+      "count": 5,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/engines-gearboxes.json"
     },
     {
       "id": "suspension-brakes",
       "label": "Suspension & brakes",
       "description": "Coilovers, suspension, dampers, brakes, UK-wide.",
-      "count": 6,
+      "count": 5,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/suspension-brakes.json"
     },
     {
@@ -71,7 +71,7 @@
       "id": "hardtops",
       "label": "Hardtops",
       "description": "MX-5 hardtops, UK-wide.",
-      "count": 8,
+      "count": 6,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/hardtops.json"
     },
     {
@@ -85,14 +85,14 @@
       "id": "interior",
       "label": "Interior",
       "description": "Seats, steering wheels, dashboards and trim, UK-wide.",
-      "count": 9,
+      "count": 7,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/interior.json"
     },
     {
       "id": "lighting",
       "label": "Lighting",
       "description": "Headlights, tail lights and lamps, UK-wide.",
-      "count": 3,
+      "count": 4,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/lighting.json"
     },
     {
@@ -120,7 +120,7 @@
       "id": "mx5-nearby",
       "label": "MX-5 posts near Bonnyrigg",
       "description": "General MX-5 listings within ~50 miles of Bonnyrigg EH19, newest first.",
-      "count": 2,
+      "count": 3,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/mx5-nearby.json"
     },
     {

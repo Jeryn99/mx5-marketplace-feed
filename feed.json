@@ -1,7 +1,7 @@
 {
   "feed": "mx5-marketplace",
   "version": 2,
-  "generated_at": "2026-12-15T00:13:43Z",
+  "generated_at": "2026-12-15T10:50:52Z",
   "source": "Facebook Marketplace (UK-wide), gathered by Muse from Craig Balmer's connected account",
   "notes": [
     "image_url values are signed Facebook CDN links: they expire. The feed is refreshed every hour with fresh ones; apps should fall back to a placeholder if an image fails to load.",
@@ -35,7 +35,7 @@
       "id": "mk3-cars",
       "label": "Mk3 (NC) cars",
       "description": "Mk3 MX-5s, 2005–2015, UK-wide.",
-      "count": 7,
+      "count": 2,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/mk3-cars.json"
     },
     {
@@ -49,21 +49,21 @@
       "id": "wheels",
       "label": "Wheels (4x100)",
       "description": "Wheels and alloys in MX-5 fitment, UK-wide.",
-      "count": 19,
+      "count": 18,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/wheels.json"
     },
     {
       "id": "engines-gearboxes",
       "label": "Engines & gearboxes",
       "description": "MX-5 engines and gearboxes, UK-wide.",
-      "count": 6,
+      "count": 5,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/engines-gearboxes.json"
     },
     {
       "id": "suspension-brakes",
       "label": "Suspension & brakes",
       "description": "Coilovers, suspension, dampers, brakes, UK-wide.",
-      "count": 6,
+      "count": 5,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/suspension-brakes.json"
     },
     {
@@ -77,7 +77,7 @@
       "id": "hardtops",
       "label": "Hardtops",
       "description": "MX-5 hardtops, UK-wide.",
-      "count": 8,
+      "count": 6,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/hardtops.json"
     },
     {
@@ -91,14 +91,14 @@
       "id": "interior",
       "label": "Interior",
       "description": "Seats, steering wheels, dashboards and trim, UK-wide.",
-      "count": 9,
+      "count": 7,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/interior.json"
     },
     {
       "id": "lighting",
       "label": "Lighting",
       "description": "Headlights, tail lights and lamps, UK-wide.",
-      "count": 3,
+      "count": 4,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/lighting.json"
     },
     {
@@ -126,7 +126,7 @@
       "id": "mx5-nearby",
       "label": "MX-5 posts near Bonnyrigg",
       "description": "General MX-5 listings within ~50 miles of Bonnyrigg EH19, newest first.",
-      "count": 2,
+      "count": 3,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/mx5-nearby.json"
     }
   ],
@@ -134,42 +134,131 @@
     "vvt-cars": 7,
     "mk1-cars": 12,
     "mk2-cars": 12,
-    "mk3-cars": 7,
+    "mk3-cars": 2,
     "mk4-cars": 1,
-    "wheels": 19,
-    "engines-gearboxes": 6,
-    "suspension-brakes": 6,
+    "wheels": 18,
+    "engines-gearboxes": 5,
+    "suspension-brakes": 5,
     "exhausts": 1,
-    "hardtops": 8,
+    "hardtops": 6,
     "body-panels": 9,
-    "interior": 9,
-    "lighting": 3,
+    "interior": 7,
+    "lighting": 4,
     "breaking": 8,
     "mk1-fog-lights": 1,
     "vvt-loom": 2,
-    "mx5-nearby": 2
+    "mx5-nearby": 3
   },
   "listings": [
     {
-      "id": "4365612760349901",
-      "category": "hardtops",
-      "title": "Mazda MX5 Mint Hardtop - Factory Black - Mk1/2/2.5",
-      "price_gbp": 600.0,
-      "price_text": "£600",
-      "location": "Oakham, Leicestershire",
-      "distance": "390 km",
-      "condition": "Used – Good",
-      "year": null,
-      "mileage": null,
-      "transmission": null,
-      "listed_at": "2026-12-14T23:26:52.000Z",
-      "first_seen_at": "2026-12-15T00:13:43Z",
+      "id": "1168804222680468",
+      "category": "mk2-cars",
+      "title": "2004 Mazda MX-5",
+      "price_gbp": 1234.0,
+      "price_text": "£1,234",
+      "location": "Falmouth, Cornwall",
+      "distance": "650 km",
+      "condition": "Used",
+      "year": 2004,
+      "mileage": "108K km",
+      "transmission": "manual",
+      "listed_at": "2026-12-15T08:56:57.000Z",
+      "first_seen_at": "2026-12-15T10:50:52Z",
       "status": "Available",
-      "url": "https://www.facebook.com/marketplace/item/4365612760349901",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.84726-6/932421264_1646471537516406_7990288252056457972_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=fee228&_nc_ohc=tsm-qzYeFd8Q7kNvwHvGcWY&_nc_oc=AdqqtyHURq8tLSD8C4r8TZG8XpGtagEfveggAsM63f-RchIMXTazYIhCm4hTZ-JjeM-ST7pndjElQuW6N7NxIjzP&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=e87DIVAeHrPaePBch-byew&oh=00_AQXndIDuUdnDSQ1dUFqK01km1wBGXp3teZcuXPBtQbryzg&oe=6B26532C",
-      "description": "Here I have probably the best condition Mazda Mx5 Hardtop I’ve ever come across - and it’s in black so will suit any colour car and look the part! \n\nIt’s in stunning condition - factory paint, not faded, not chipped, scratched or cracked etc. \n\nHeadliner and all 4 clips are in perfect condition! \n\nIt’s a Genuine Mazda Part - SMC Stamped at the bottom to show! Heated rear screen. \n\nStickers can be removed if wanted :) \n\nBased in Oakham 🙂",
+      "url": "https://www.facebook.com/marketplace/item/1168804222680468",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/932618953_2420672772011772_5299317371366312411_n.jpg?stp=c0.297.1148.1148a_dst-jpg_s403x403_tt6&_nc_cat=109&ccb=1-7&_nc_sid=06bf00&_nc_ohc=_Na1wqa0WDEQ7kNvwHfgjqV&_nc_oc=Adp187H84OTZEkaFdKDZicwLhbt2ytv6TCQTIw7MxiGsLOacxvNECKuDP9Rhm19tuT-3dYWUwMWzi_IsNesPtYhS&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=vY9_dmwC4D0HZMASUHJXkQ&oh=00_AQWpyENnjAg3BNuiJ4l_q3a5r8WRH85rL-uVFPkiB63mgw&oe=6B26DFC0",
+      "description": "Brought car as needed the gearbox. Car will go to the scrappy on Friday the 18th pop me a msg if there’s any parts you are after. Also have front and rear bumper and seats for it and an everything in pictures is available for cheep. Will compression test engine. \nEngine £150\nSeats £20 each \nBonnet £20\nPassenger door £30\nMsg for more parts probably have them.",
       "categories": [
-        "hardtops"
+        "mk2-cars"
+      ]
+    },
+    {
+      "id": "29989957187284176",
+      "category": "mk3-cars",
+      "title": "2008 Mazda MX-5",
+      "price_gbp": 2950.0,
+      "price_text": "£2,950",
+      "location": "Leicester, Leicestershire",
+      "distance": "380 km",
+      "condition": "Used",
+      "year": 2008,
+      "mileage": "58K km",
+      "transmission": "manual",
+      "listed_at": "2026-12-15T08:36:40.000Z",
+      "first_seen_at": "2026-12-15T08:47:35Z",
+      "status": "Available",
+      "url": "https://www.facebook.com/marketplace/item/29989957187284176",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/923837661_2297005027544404_6856246754946738297_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=015a3b&_nc_ohc=fmXuJ2QNUMkQ7kNvwFUhvTU&_nc_oc=AdoIROVMyNkbidEksz5MEPepfaemjtFI4gLZJ8SHJkngqVUoyHOeJWt61OArdg4XoLXiK4spfHj2BLrtIUej84ti&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=VUQfRwiPZ95hf6P1D2mj6w&oh=00_AQURrW46Q2ok-NaELkTCa232cgIOYwj1cxnOqFjfBsPJBQ&oe=6B26EC1C",
+      "description": "Lhere we have a 58 plate  mazda mx5  in red . With alloy wheels and leather seats. Convertible . Starts and drives really well . Pulls in every gear . Full log book . Mot u till May 2027\n\nContact chris for more info on +447703745031",
+      "categories": [
+        "mk3-cars"
+      ]
+    },
+    {
+      "id": "1918722126149408",
+      "category": "mk2-cars",
+      "title": "2004 Mazda MX-5",
+      "price_gbp": 2300.0,
+      "price_text": "£2,300",
+      "location": "Nuneaton, Warwickshire",
+      "distance": "390 km",
+      "condition": "Used",
+      "year": 2004,
+      "mileage": "75K km",
+      "transmission": "manual",
+      "listed_at": "2026-12-15T08:24:46.000Z",
+      "first_seen_at": "2026-12-15T08:47:35Z",
+      "status": "Available",
+      "url": "https://www.facebook.com/marketplace/item/1918722126149408",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/936505222_1122958604117290_9049103375253561882_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=015a3b&_nc_ohc=SHP6saSst6oQ7kNvwE8B9ds&_nc_oc=AdqB5LuOpeY9uVk_hwDXK3PutOBNLUKsaSKrAInr70EiyfmIy-Qeu-Z3_vlDImYeWZ9xmVmW5phZzVeCKP9YbI16&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=vY9_dmwC4D0HZMASUHJXkQ&oh=00_AQWIpHgTzia1sNUo0TSE5I7_jmPSlwepessz-GsYYE9g_g&oe=6B26EF13",
+      "description": "Mazda mx5 mk2.5 1.8 petrol. Fun car to drive. Low mileage. 12 months MOT. Euphonic model with red and black heated seats, Hardtop, some service history. Could do with a service. Soft top almost mint. I've been told that has LSD. Has a dent on the rear, never bothered. \n\nChange of circumstances forces sale.\n\nSensible offers accepted.\n\nNo swap or part exchange.",
+      "categories": [
+        "mk2-cars"
+      ]
+    },
+    {
+      "id": "1962954865116613",
+      "category": "mk2-cars",
+      "title": "2002 Mazda MX-5",
+      "price_gbp": 1395.0,
+      "price_text": "£1,395",
+      "location": "Littlehampton, West Sussex",
+      "distance": "590 km",
+      "condition": "Used",
+      "year": 2002,
+      "mileage": "110K km",
+      "transmission": "manual",
+      "listed_at": "2026-12-15T02:45:02.000Z",
+      "first_seen_at": "2026-12-15T08:47:35Z",
+      "status": "Available",
+      "url": "https://www.facebook.com/marketplace/item/1962954865116613",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/936734451_3616668428511032_7723395771106343526_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=015a3b&_nc_ohc=EQFHuSecUawQ7kNvwFiHZ35&_nc_oc=AdrvTE1lLqtzrdZH-TQL0DqDmtVdkBF-oSH3BD9-lmpmZBc_F47Kk9O6ouRtp6wg1KReASzmv1uL9Su68fpHAJ3K&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=vY9_dmwC4D0HZMASUHJXkQ&oh=00_AQVhzDvly-Cw9maq5MJSEj7fJ-eVaJ4xpC-VjQRdn6oKww&oe=6B26F3EC",
+      "description": "Mazda MX5 108k miles SWAPS or Cash! \n\nMazda mx5 1.6 MOT until FEB, has been a great fun and reliable car, it’s the 1.6 and has been well maintained, all tyres are good, serviced not long ago and I believe the timing belt has been done (previous owner), Bodywork tatty here and there which is expected from a 24 year old car and obviously like most mx5’s she has her fair share of rust but I haven’t had a proper look so don’t know the extent of how bad it is or if it’s not bad at all! There is also a strange burning oil smell when you drive every now and again but I believe it’s the rocker cover g",
+      "categories": [
+        "mk2-cars"
+      ]
+    },
+    {
+      "id": "1751020443407252",
+      "category": "mk1-cars",
+      "title": "1998 Mazda MX-5",
+      "price_gbp": 1750.0,
+      "price_text": "£1,750",
+      "location": "Southampton, Hampshire",
+      "distance": "560 km",
+      "condition": "Used",
+      "year": 1998,
+      "mileage": "111K km",
+      "transmission": "manual",
+      "listed_at": "2026-12-15T02:18:16.000Z",
+      "first_seen_at": "2026-12-15T08:47:35Z",
+      "status": "Available",
+      "url": "https://www.facebook.com/marketplace/item/1751020443407252",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/932672086_1551834711339637_1421735339016442110_n.jpg?stp=c256.0.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=015a3b&_nc_ohc=8nMrNiHHKl0Q7kNvwFq1KGO&_nc_oc=Adr2BxBTBWXxfU-SMyX68AiX6qoCuxaD6szVolzCJJL_jHvyhl45sHdYIsJBTUxiY-kwWHW9RdVkyEpVE_XzDsNK&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=v_zLMgF5czMpWVg60K8fNA&oh=00_AQVg_iD4mKcp0pCroyfJ9VYlUsfGrzHWLJq_DETj0h3bIg&oe=6B26D28C",
+      "description": "Mx5 mk2 1.6 1998\n\nOffers welcome\nRuns and drives \nMot til either May or June i forgot \nTwo keys\n111k miles\nNew soft top in August\nCoilovers fitted last year\nHad a few issues with clutch-new master,slave and clutch line seem to have sorted for now \nSlightly rusty on rear arches as all of these are but the worst was plugged, underside still decent for a car of its age, only advisory on MOT\nNew soft top, plastic screen is slightly clouded but sorting asap \nSadly feel as though I’m not a great enough mechanic with enough time to keep this car on the road and in the condition she deserves, I know a",
+      "categories": [
+        "mk1-cars",
+        "mk2-cars"
       ]
     },
     {
@@ -188,7 +277,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1175804308243659",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.84726-6/939671649_2076768836367107_1513692848865802302_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=fee228&_nc_ohc=qgM1Tl8D7R4Q7kNvwGdAA7K&_nc_oc=AdoKuF3AnoOMYz2eHWtdwHE8U7jHlelNGC7bQWmJx3pzpwvyxqZlf3QLSY5XlWNFZfxCKeEXfYC06BscEq4X0evN&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=d8oTuT-GLjbcBXjk2nekvA&oh=00_AQUtPruvZ0PAAzDZ_0alBN6ktu18r8UKFaL4xlKBI0Kd9g&oe=6B26619D",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/939671649_2076768836367107_1513692848865802302_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=fee228&_nc_ohc=qgM1Tl8D7R4Q7kNvwF9HCsF&_nc_oc=Ado9oOlL9tJXpz7yQhGbVhco9beyYI-PKHDWOU6z9Ul6V2kWQRbbJEoQGWRlZdttD8CieQ6s5ZdGz_CxRBtRKyO3&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=5VTtgyyFLmTOPX9aWuUSxA&oh=00_AQW-UGqjK1jBwV20skk2YhV2O2PnipxkmH2CZp3YzaYz1w&oe=6B26D21D",
       "description": "Pair of black MX5 seats in very good condition. Collection Gloucester GL2.",
       "categories": [
         "interior"
@@ -210,7 +299,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2314685202646810",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-6/932508282_1204091772087047_1235087327978439668_n.jpg?stp=c533.0.830.830a_dst-jpg_s403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=015a3b&_nc_ohc=zJ0uod50ZqMQ7kNvwFNtos5&_nc_oc=Adp_0kzMh9SmjgPHS_vhueYEtVwt_fbuDHdBO99SWBgPmk7UK6z6vrfExC1UKO_9E1XWeWWMqA9qWNkSm0osQ8V5&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&_nc_gid=ChS4VD5CwXqfHxi0E_cR6w&oh=00_AQWqfOsoh0msXZlxo9ASBjB2FC1exg-D9XzEgGf5qFe7sQ&oe=6B26420A",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/932508282_1204091772087047_1235087327978439668_n.jpg?stp=c533.0.830.830a_dst-jpg_s403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=015a3b&_nc_ohc=zJ0uod50ZqMQ7kNvwE3NjWy&_nc_oc=AdrYwNq8ct8u5aMi4eTg87m7oQpUtZ8kRMkv98fKifYKHWYncFSC6dXab8h6korM5kWi5cMOF16O07PzjYgNdCgi&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=v_zLMgF5czMpWVg60K8fNA&oh=00_AQVKT2OAP8nRSAsff_1Q7JGlnATCDKM6Q5YH7uJ_Y7xaVQ&oe=6B26EACA",
       "description": "Mazda MX5 MK1 1.8 Automatic \n\n✅️ MOT 26 April 2027 \n\n✅️ Hardtop included original from Mazda UK worth £1500\n\n✅️ Jap import with A/C button \n\n✅️ Well look after by owner \n\n✅️ Insured as classic with Footman James Insurance \n\n⚠️ Polite notice: if it's advertise it's still for sale! No swapping! No silly offers! Advertise else where. No rush to sell for the right offer!",
       "categories": [
         "mk1-cars",
@@ -233,8 +322,8 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2058346201526708",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/929894217_4704277263223145_8265801992337062932_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=015a3b&_nc_ohc=xjbk9mhQFb0Q7kNvwEs-9U2&_nc_oc=AdokK6hdPEGp4Oz4VU6wl_zpkrohAkuMPqnyxBPgya8fd-0AE19Z8VFIW7Fr3Kb7g3BlvlZQlkvkabnVEMLpGTde&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&_nc_gid=tZNjAiRt7xaoEtmXt3KKaw&oh=00_AQXPBOM-KU9Ye_afk-oSlyLDcpmxo0Qgck_ZRFPO7WXvNg&oe=6B264E88",
-      "description": "Project Mx5 no MOT\nRuns and drives for loading purposes\nQuite rusty so may benefit breaking or for spares\n\n",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/929894217_4704277263223145_8265801992337062932_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=015a3b&_nc_ohc=xjbk9mhQFb0Q7kNvwEavO7c&_nc_oc=AdoWthufICxCV0ROQFvGRpUpi0n9aFhUTiy_1YxMPl8uxi4CYsWOZDFvb78p2PY0BoJ9GTWZCj8N6boPvCA0qB5_&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=vY9_dmwC4D0HZMASUHJXkQ&oh=00_AQXNJ-7cFdnIaE1NDkA7wOle96q6xsiKRP9HRMgXO98a-w&oe=6B26F748",
+      "description": "Project Mx5 no MOT\nRuns and drives for loading purposes\nQuite rusty so may benefit breaking or for spares\n1.6 engine",
       "categories": [
         "mk2-cars"
       ]
@@ -255,10 +344,32 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2160093581541431",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.84726-6/963596792_1151535277481985_2197155914501406574_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=fee228&_nc_ohc=ECNKyxDQsysQ7kNvwEXZL49&_nc_oc=AdpDwvyTxCxQRFeQmdw-OSeJHdA8S81ygB6KdCOAcoqfvNdPzZQ-3OseFIXBF0AuBESYhB0e6Mm884UvSyK-sqbh&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=e87DIVAeHrPaePBch-byew&oh=00_AQVLX6Nigxz_EMw01QKGE7tJFlAjDm_WzhhGo4GluKOn0Q&oe=6B266789",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/963596792_1151535277481985_2197155914501406574_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=fee228&_nc_ohc=ECNKyxDQsysQ7kNvwFphYcA&_nc_oc=AdqPqT61kcFHuFVds2t12E-Ia3Nu0NgOVDyBVVO9A0xTBoIAXyytLhQtG5s2ALCwqTPk-Eau7T1ZnSyqg1eB4jVz&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=0xwH1KSTI47BwAXfDHQoWw&oh=00_AQVjUsqmOPN59k7rF3Qg440NIWoIcItzT--68slmfwmd6g&oe=6B26D809",
       "description": "£525",
       "categories": [
         "hardtops"
+      ]
+    },
+    {
+      "id": "1477171857859753",
+      "category": "body-panels",
+      "title": "Mk3 Mx5 Front Bumper",
+      "price_gbp": 80.0,
+      "price_text": "£80",
+      "location": "Derby, Derbyshire",
+      "distance": "350 km",
+      "condition": "Used – Good",
+      "year": null,
+      "mileage": null,
+      "transmission": null,
+      "listed_at": "2026-12-14T20:56:16.000Z",
+      "first_seen_at": "2026-12-15T08:47:35Z",
+      "status": "Available",
+      "url": "https://www.facebook.com/marketplace/item/1477171857859753",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/957573684_2191298081467695_3236602759752535387_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=fee228&_nc_ohc=gFlmHcYEbxQQ7kNvwENNScl&_nc_oc=AdrXjNbCALrRC-4isejp2Ye_8v2oCWOoLDwN6o_BF0e0fJykEUTs6GXyPVVd9YZ7UH-OvdMtd7Z69ltURxLdtHVW&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=p4vk-g2_64O2PYfircOjoA&oh=00_AQVLU4I6yuy7fzfA8GdlX7wix--rjxOlbqmaO3KsQ80MTg&oe=6B26F9AA",
+      "description": "£80\n",
+      "categories": [
+        "body-panels"
       ]
     },
     {
@@ -277,7 +388,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2639847183182096",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.84726-6/933424451_1207249328904950_6509085239089500544_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=fee228&_nc_ohc=dv8C8qB3lxIQ7kNvwH7wWQb&_nc_oc=AdpHZHDYTcyVIvYnEpjZ0v1yTWz6N-gqR9H6QLlOUL8_9WPQ9FpYqR4a5WXl_iqGtI9GeRz6JYDtdIT36Lduf0sH&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=W7rNZ-ev79pK02stP8IuJQ&oh=00_AQUNuVEG1cOARFOi_7FYSr580KdmXeqW5Zhkuc0HeqdlIw&oe=6B266611",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/933424451_1207249328904950_6509085239089500544_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=fee228&_nc_ohc=dv8C8qB3lxIQ7kNvwEIoY5e&_nc_oc=AdrPZUHqaOfphrsE1oYqsbfaj-hC313H27RZyT2eSvqGhuF_4eUNf38iKZqivoQoGPf9Lwc3TOwZgGR0m36376Vn&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=q_eKFWB3Z4XC7rRx9vsBeg&oh=00_AQUkQBAFUfe3oyBHmRCLYW6n6o2Usbm8zzkbt4hsp0-Ffg&oe=6B26D691",
       "description": "£200\n\nGood runner, good comp etc ",
       "categories": [
         "engines-gearboxes"
@@ -299,7 +410,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2852007661903378",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.84726-6/937151835_29414423678220564_1085923161226014440_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=fee228&_nc_ohc=Wk17FfwSw7IQ7kNvwGRRqXr&_nc_oc=AdrV8_th7cHBd1eWRCWBEXcVrRZwvEiyBhNHJwDLR21iAe42PXIGCi_FuUY0eoOL9USrtYheyxf_-s1fYKSY2x1m&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=EobLh9fg_5-JGQ-M5IPEUA&oh=00_AQXE9zPDjnPWeqGssJmwaaRcU7Tr88yVbEDbYaAbv-OI3A&oe=6B265AE7",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/937151835_29414423678220564_1085923161226014440_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=fee228&_nc_ohc=Wk17FfwSw7IQ7kNvwEwPJBX&_nc_oc=AdrjsXgaAfeZuj2jO5Xbxy6rtILnCu0qxExeqL8s2MxLKFF-j01d8ZQNVf8wcOTvNHT2fJoSWcKFfvMjY-nNvWKD&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=Teawvcvupp4Er2I2NsNs9g&oh=00_AQXsUKn7sgW6lZg3rQCV4iacZnZBEf6kP8TOVfp5YEms2Q&oe=6B2703A7",
       "description": "£475\n\nCan post no issue\n\nNot square fitment as seen by the two sizes. Rain sports got loads of life in them ",
       "categories": [
         "wheels"
@@ -321,7 +432,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1731451845005387",
-      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.84726-6/954290387_2194832658073974_1535446477613766785_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=111&ccb=1-7&_nc_sid=fee228&_nc_ohc=cxDhzm38lncQ7kNvwHKxMH8&_nc_oc=AdrpV1IhLb-3poMU8Onah59DHcwQmsMwUYlqAtWC5EAcdIzhPg_QcjonUfpK5JqGkgTXqzLfTQFwUcMVNWiow9Cw&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=W7rNZ-ev79pK02stP8IuJQ&oh=00_AQVJMBGOPthm-KEdzwsODqbElA_tgejO-fKvjzILzAoqFw&oe=6B2642B0",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/954290387_2194832658073974_1535446477613766785_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=111&ccb=1-7&_nc_sid=fee228&_nc_ohc=cxDhzm38lncQ7kNvwGJkTLQ&_nc_oc=Ado63CfpXBa8vpigXWgXE-NTmTXSdH2xc5HNoINm7LdREl0f9m2isyJay3N4gmU_ytrjQ45OE8cWf9GPGYSDW7Gh&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=q_eKFWB3Z4XC7rRx9vsBeg&oh=00_AQUhhdZpH6tgELaQlba5CtR6JF6vQvKBd8m5S18KErD9Cw&oe=6B26EB70",
       "description": "1.6 engine removed from mx5 mk2 - we can’t use in race cars hence for sale \n",
       "categories": [
         "engines-gearboxes"
@@ -343,7 +454,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1900923594418373",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.84726-6/939768558_1487367670194085_1159410586513343100_n.jpg?stp=c156.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=fee228&_nc_ohc=vRa3RlUiVJcQ7kNvwFtShA7&_nc_oc=Ado2w-xXiPdb4El2LHBHnfKVxhDPYuI4SiptmRs9zxSzPdOLUmAvBRF0xDCIGpJhAsbV9i4kHsQYxUOJF7Gwqi7X&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=UzaTW17om2W1g5esmYcF1A&oh=00_AQVYRwwbTpMmpRgILrzvObkXdm3HikMIQl9xoqGWaX1XFA&oe=6B2655A9",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/939768558_1487367670194085_1159410586513343100_n.jpg?stp=c156.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=fee228&_nc_ohc=vRa3RlUiVJcQ7kNvwEN2Fgx&_nc_oc=Adr2G_xA0p_3yO2td5rmsKgrdPUKs3eG89ODkMyK5tn2cZmmGhzm_dJ79iUG60_FlnAIvBVxhpNLBng6EtHL4JeW&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=VUiZu0pELZ8HazRercA1GA&oh=00_AQUxZC4-BbUt2wxxALnmNOKMSVUSzMc04ORNevDIer-20w&oe=6B26FE69",
       "description": "We run a number of mx5 mk1 race cars and strip cars beyond repair for spares we have extensive stock of spares if anyone is looking for something for your mk1  NA",
       "categories": [
         "breaking"
@@ -365,7 +476,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/4747272175517982",
-      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.84726-6/922120541_1640895481386091_1813953640446696082_n.jpg?stp=c0.234.403.403a_dst-jpg_p403x403_tt6&_nc_cat=111&ccb=1-7&_nc_sid=fee228&_nc_ohc=gOFp8R8KBBQQ7kNvwHz7JyA&_nc_oc=AdoDbQO-7B4Wm-LxpjcwUn6MoAANbD-_I8FuLcnq5IuVfyi1d4OP0FzWHsBC8z3T5cukhcu9JRWrhlTgFMVpBOAf&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=e87DIVAeHrPaePBch-byew&oh=00_AQUks4iLR9hZGWlisOexIsOoQe-DKK2R_jypnQsTx30Clw&oe=6B265116",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/922120541_1640895481386091_1813953640446696082_n.jpg?stp=c0.234.403.403a_dst-jpg_p403x403_tt6&_nc_cat=111&ccb=1-7&_nc_sid=fee228&_nc_ohc=gOFp8R8KBBQQ7kNvwEULtIp&_nc_oc=Adr_NiLuZfXU8Fpc2vEySuKpCyEkYrGKiS1J6sWyoiH6f2N8mtAU2fShBwPChCqse5h-5FM0efVH83dMHc9JYH2q&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=0xwH1KSTI47BwAXfDHQoWw&oh=00_AQXCfSDyTIuxG2FIWutEzvB63rIPX25sfX-hKB90RW2apg&oe=6B26F9D6",
       "description": "Great condition silver hardtop heated rear screen\nIm in need of a gloss black one with heated screen\n\nMessage if you open to swaps must be same or similar condition",
       "categories": [
         "hardtops"
@@ -387,7 +498,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1151271404369999",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/962251777_1176928725077172_5174705311920266456_n.jpg?stp=c0.169.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=015a3b&_nc_ohc=DjDaNoauWSIQ7kNvwG8kyW2&_nc_oc=AdpgSjOyh0XqibrXaNbUuo5iRyMwiRrB4VKpsP7J6HucmQQA5oTtPvaLn9FOavSRtIFMSrzthjX9mk5TI-NGPVQk&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&_nc_gid=tZNjAiRt7xaoEtmXt3KKaw&oh=00_AQV1MJZZ7OS6CbV4GLSDDztsz2Z4aMUUkfIs-2bP85AH8Q&oe=6B26706D",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/962251777_1176928725077172_5174705311920266456_n.jpg?stp=c0.169.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=015a3b&_nc_ohc=MQ-xFgAKGE0Q7kNvwG6bDg7&_nc_oc=Adrq79mjxuvvT3SZ_tP1JUE6KqD7EjiVNz7S8VhbYLGwCf2_uRPSAxzFq1MwfvuRLhETO2Aib6iv7woiYqJWQ04I&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=vY9_dmwC4D0HZMASUHJXkQ&oh=00_AQVYBEL2Ot08vjTXkflFQJjO4OETTRTgB1NlwgDQdSG_BQ&oe=6B26E0ED",
       "description": "Mazda MX-5 Icon Edition\n- 1.8vvt Engine\n- Manual Gearbox\n- 12 Months mot \n- 66k miles\n- Top Spec\n- Torsen LSD\n- No Rust At All\n\nGenuinely the cleanest mx5 iv seen , drives bang on with no unwanted noises or lights on the dash , recently had a fresh mot which it flew through. \n\nIt has full service history with a massive folder of paperwork and loads of recent work including new clutch , cambelt and water pump , 4 brand new Toyo Proxes tyres , new pads and discs all round and has just had a full service with spark plugs and all coil packs replaced.\n\nJust had chassis legs and sills professionally",
       "categories": [
         "mk2-cars",
@@ -398,9 +509,9 @@
       "id": "1205290522456079",
       "category": "wheels",
       "title": "rotifrom wheels 4x100 4x108",
-      "price_gbp": 850.0,
-      "price_text": "£850",
-      "location": "Wakefield, West Yorkshire",
+      "price_gbp": 800.0,
+      "price_text": "£800",
+      "location": "Wakefield",
       "distance": "270 km",
       "condition": "Used – Like new",
       "year": null,
@@ -410,7 +521,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1205290522456079",
-      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.84726-6/930285088_1548176824190205_3943651338938660069_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=fee228&_nc_ohc=vqqo_lWB8YsQ7kNvwEfKyXb&_nc_oc=AdoXIVJq_f4WVZvDUAKOgnHeljzkbsGVO_6YmQ_Q7UvQ08Lvp_3UZHvrXQWdZGF-9pVFRT_-Ozuciin392CUXLJq&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=EobLh9fg_5-JGQ-M5IPEUA&oh=00_AQWrXtk7FgxEbSd0IKPGxJByuSkfEtHPj9w6ht6HcvLCrQ&oe=6B2644A2",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/930285088_1548176824190205_3943651338938660069_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=fee228&_nc_ohc=UtS14E40iIQQ7kNvwGwlBA1&_nc_oc=AdrjWPXO2PTKAHU1W--rhO5lZwZmdwjZHXc-s-yQL4pFT81cBqsXW_mO38Z1lv1FJ5KT4GShz3ypVYIYj3akeHYd&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=Teawvcvupp4Er2I2NsNs9g&oh=00_AQW89VaJ1mmmFxV5h8E-8CF-nIN83WnzW23S4RwRfdE1wg&oe=6B26ED62",
       "description": "these are genuine rotiform rse wheels \nsizes are 17inch 205/45 j8\nthe tyres are slightly stretched on i believe 2 wheels have continental on other 2 are zeix \ntyres are also like new \nthey have some scuffs here and there but not really noticeable \nNO LOW BALLERS,will take a good offer\n i bought these around 8 months ago on marketplace but due to changeing car i no longer have a need for them",
       "categories": [
         "wheels"
@@ -432,7 +543,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1178279704751878",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.84726-6/928221184_3025711564473098_7423870715221896084_n.jpg?stp=c0.156.403.403a_dst-jpg_p403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=fee228&_nc_ohc=aob2PRAqIPAQ7kNvwESTOXz&_nc_oc=AdqmKqyXp1oL0xsuMWnqedpy_LrHJgJU2khmvdq66cSlO9SIwwpuNJ3peJqcxwJ5JF3MCY1zhxZJwd6hpdcJsRGw&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=EobLh9fg_5-JGQ-M5IPEUA&oh=00_AQXn09t17TPzr7ov-gMFYfGmX_7foVfwlMJ9svuwnPfV8A&oe=6B266A75",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/928221184_3025711564473098_7423870715221896084_n.jpg?stp=c0.156.403.403a_dst-jpg_p403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=fee228&_nc_ohc=aob2PRAqIPAQ7kNvwEJ_82m&_nc_oc=AdqASZkYdY1Ra3mlS5GhlP7n003QYfncIGataDBg0uf98p03_nQyKBUs-VHCddJwjTTpjIPY_cKuYG-MpeKuDMM4&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=Teawvcvupp4Er2I2NsNs9g&oh=00_AQXvczhPcLDeFsofzPL562sUwqJIwVLmKHEbClKrxx-OvQ&oe=6B26DAF5",
       "description": "Calibre Friction Motor Rismo 17\" Black  Accent Alloy Wheel x4 With Used Tyres.\n\nHave been sat collecting dust and could do with some tlc, and they’re just taking up space.",
       "categories": [
         "wheels"
@@ -454,10 +565,32 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1041088858314422",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-6/930358130_1180242041216339_7537046271657922789_n.jpg?stp=c0.46.1179.1179a_dst-jpg_s403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=015a3b&_nc_ohc=nvbNrJxil5IQ7kNvwFYO3d4&_nc_oc=AdrECVCG_WSfiF8KLsHhhW6UxADBod8at62jKtHS5_5dGbq-TIXtQuYDwfoyxAvZGKdrOJR7dpyI5okK95sRFgnQ&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&_nc_gid=ChS4VD5CwXqfHxi0E_cR6w&oh=00_AQX--2EAQU8axbCn4dPLidVxUNZNa1iY1WCmZrcWxXjs5w&oe=6B265EC1",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/930358130_1180242041216339_7537046271657922789_n.jpg?stp=c0.46.1179.1179a_dst-jpg_s403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=015a3b&_nc_ohc=nvbNrJxil5IQ7kNvwEMBUqb&_nc_oc=AdrOxsmDshSlZ4Ll7vAEXkN-EtYjmZNX1vhLMFbjzTYL1yzxl_cRJw8d2QV_1nzO4X6wdlS-zu4rtX6x5drf_QqK&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=v_zLMgF5czMpWVg60K8fNA&oh=00_AQVqjQnSt-AnSQu8dc4qSEWU7J_Mb7xwUhlXVsoYyc4nBQ&oe=6B270781",
       "description": "Thinking of selling my turbo jap import mx5. \n\nParts: \n1991 Eunos Roadster 1.6 Turbo\n\n* Destroy or Die front bumper\n* NUE Type 2 wing\n* Rep Bomex side skirts\n* 15” Work VSXX wheels\n* 27mm extended front lower arms\n* Adjustable rear upper arms (can achieve around 8 degrees of camber all round)\n* 1.6 turbo running 7psi\n* Kraken manifold and downpipe\n* Clear rear lights\n\nForgot to add the welded diff to the list \n\n\nIt’s by no means a perfect or even particularly clean car, but it’d be ideal for someone wanting a skid car, or with a bit of paintwork it could look really nice.\n\nI daily drove it for",
       "categories": [
         "mk1-cars"
+      ]
+    },
+    {
+      "id": "1189716506761421",
+      "category": "wheels",
+      "title": "15” 8.5J XXR “STYLE” ALLOY WHEELS 4x100 / 4x108 SWAP FOR SMALLER",
+      "price_gbp": 150.0,
+      "price_text": "£150",
+      "location": "Wrexham, Clwyd",
+      "distance": "310 km",
+      "condition": "Used – Fair",
+      "year": null,
+      "mileage": null,
+      "transmission": null,
+      "listed_at": "2026-12-14T18:01:34.000Z",
+      "first_seen_at": "2026-12-15T08:47:35Z",
+      "status": "Available",
+      "url": "https://www.facebook.com/marketplace/item/1189716506761421",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/936713444_1588346129721407_687761618432636410_n.jpg?stp=c0.66.403.403a_dst-jpg_p403x403_tt6&_nc_cat=111&ccb=1-7&_nc_sid=fee228&_nc_ohc=RE69-bmya3EQ7kNvwFLjhgA&_nc_oc=AdqDE1Z_pgpqyIfWwn45JRro4LzhyHC8p1N5TV06SRj2ZxFtXTu0RlUIIPvOlnhjroSd2EEbiMwrfOi6R2_aJTo7&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=Teawvcvupp4Er2I2NsNs9g&oh=00_AQW15ncomyrsTCbK5MaI88xKfLbwsVwbBo8jtzr7W2diHw&oe=6B26F96A",
+      "description": "Stripped them down kinda, rattlecanned three white but didn’t have time to do the fourth tbh. \n\nLooking for some 13” wheels ideally 4x100 \n",
+      "categories": [
+        "wheels"
       ]
     },
     {
@@ -476,7 +609,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1194785523207585",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.84726-6/932542162_1477303952136364_5928448792970068300_n.jpg?stp=c66.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=fee228&_nc_ohc=4O5ADHTF58MQ7kNvwE6uzFa&_nc_oc=Adqso2gBqUhHWCgExgeQMgy0CoQ-QHodEb0f_NFGU0jteWHMrJCIbr-SWQe6wxaRLSndhuERwVF7YqeGOh1F9uMX&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=s4exfOYrR5qc4reqNkBNSg&oh=00_AQVlxA0lI5qw3t0aHoRLA7tfavEmGiOOCfU21YVoNt7KXQ&oe=6B2653D7",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/932542162_1477303952136364_5928448792970068300_n.jpg?stp=c66.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=fee228&_nc_ohc=4O5ADHTF58MQ7kNvwEdgbij&_nc_oc=Adr6HBnIcORT0IDnGd4DxbJicjDcyKtCOjFiZ6j_USpwuo0SukvKg4Yir1VR8JKqMDTPPih-g81nfPr3k6mlIUMX&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=E294wVve_PgaEygxTbJbTw&oh=00_AQW2ivlhNhR0FlP3tOzeYiC3em8_ADxfHr_kXWkX2EKWyQ&oe=6B26FC97",
       "description": "OEM suspension from a 2015 Mazda MX5 Mk3 (NC). Taken off the car at 50,000 miles as I have switched to coilovers. \n\n£50, cash and collection only. ",
       "categories": [
         "suspension-brakes"
@@ -498,7 +631,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2449432992256708",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.84726-6/935078304_4583052138689155_3196314825041119775_n.jpg?stp=c0.235.403.403a_dst-jpg_p403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=fee228&_nc_ohc=6iMn-0EEl_4Q7kNvwEGtx6O&_nc_oc=Adqinyl9Lil9W8xGzJ_hU8o93GJ247fos4po65AT9ofDHtkrUSIgVbYE9Cu_Ji-je0qhozUJhWEt-a-8fyAdGATy&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=EobLh9fg_5-JGQ-M5IPEUA&oh=00_AQWee_xE_s4mikK76O2psLQWfIHHdCrB9w-WZIbQxhzyyA&oe=6B266833",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/935078304_4583052138689155_3196314825041119775_n.jpg?stp=c0.235.403.403a_dst-jpg_p403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=fee228&_nc_ohc=UzIUQ_-oPtsQ7kNvwHaKtJz&_nc_oc=AdqehN3pXvxXpgPEBzA0BFMBFocqFjYs7xMHcbo3x5Mk6kYOpCQnVMK2LGuWWmqq_29ys7DUE-3IJ13PTPmEXoaK&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=Teawvcvupp4Er2I2NsNs9g&oh=00_AQUEO_mfng00VoOIZFVcPFSj-DF7KBovp5kJAsGfK2L6gw&oe=6B26D8B3",
       "description": "Ultra lite alloy wheels x4 \n8j et0 \nGood tire tread \nBelieve I’m missing two centre caps out of the 4 \n\n\nWe’re fitted onto my MX5 Drift Car\nOpen to sensible offers \n\nBank Transfer Only. \nI can get more pictures later this week. \n",
       "categories": [
         "wheels"
@@ -520,7 +653,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2192027638375131",
-      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.84726-6/935921396_1131314899736811_4730830272506574578_n.jpg?stp=c0.66.403.403a_dst-jpg_p403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=fee228&_nc_ohc=Ev5iQCz0RU8Q7kNvwHfm35g&_nc_oc=AdqOjddH2UnO7a0mBj1ztoFIuxk988jbmcYEdVe4DHGHpF2GrCYueJI10GRumGyhNFjSBuxVMC5HKEZDuL70nMH_&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=EobLh9fg_5-JGQ-M5IPEUA&oh=00_AQXVBL5p9KJtYhqbCaXg6bbkX3Igg0JivGN5oh8_6iROsQ&oe=6B265EA6",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/935921396_1131314899736811_4730830272506574578_n.jpg?stp=c0.66.403.403a_dst-jpg_p403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=fee228&_nc_ohc=Ev5iQCz0RU8Q7kNvwHcv6Z2&_nc_oc=Adr3MrT-IEyglrksLWN414GJXOmmF4sRV1DUvKrNjVk1pHP1ZAPuZp0j7Y7DSpXJRh0r7H5uSUxWV6lpFsIvB-x_&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=Teawvcvupp4Er2I2NsNs9g&oh=00_AQWajxtyKzRT0yG-rR7Yk9_S2sf3gUEAeO9qKSq2g01RJw&oe=6B270766",
       "description": "4x100 16’ alloy wheels\n2 tires flat\n1 almost bald, probably past the legal limit\n1 almost new\nCould possibly do with a refurb as seen in photos",
       "categories": [
         "wheels"
@@ -542,7 +675,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2379860539415097",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.84726-6/938447652_1147099334583983_5014856935314225330_n.jpg?stp=c0.66.403.403a_dst-jpg_p403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=fee228&_nc_ohc=xQp6cdf_UuAQ7kNvwGo3BU1&_nc_oc=Ado3ngly_04qlhOWhlBWlKDX0iccqKgL-Sf0qn441EMblKeLIlnE_6d_QtMJb4W39_JSz0_QrRFN4VBsMvL7cMH_&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=EobLh9fg_5-JGQ-M5IPEUA&oh=00_AQWp50MEhW4Xlhi9VaWSfmwe3k1jvedPTExFEtT4mGgeXQ&oe=6B265045",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/938447652_1147099334583983_5014856935314225330_n.jpg?stp=c0.66.403.403a_dst-jpg_p403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=fee228&_nc_ohc=xQp6cdf_UuAQ7kNvwHZm0we&_nc_oc=Adpt-NXazuqElgD0OCAYN3_MWDW-1uolQyFCasBUfWVV2VVTsPDfIstvshs2GMSyUlCaqzl8N-dFSZKZxF6tSV8y&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=Teawvcvupp4Er2I2NsNs9g&oh=00_AQXcBYq4ZtWgnYHpQbXiIDij4wjjMMpLFQhTf31qGu-9Fw&oe=6B26F905",
       "description": "Selling my mk2 mx5 wheels, no cracks or welds \n\nAll tyres hold air, 3 tyres have plenty of tread 1 tyre is low on tread ",
       "categories": [
         "wheels"
@@ -564,7 +697,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2368443677266220",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/938529757_30307034405563842_5610187827629709126_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=015a3b&_nc_ohc=zbPgWfQUIJ4Q7kNvwH6pc-N&_nc_oc=Adr7edd-vC6jGLyZQ9Cgy8L_tzW4RJzSxdgmZ4jc5c6xx_diQlkj-g8ix3GPk5mtdxg_yfFVWBMr1Nyz9S2F3_6h&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&_nc_gid=8rOtKdaN5hK5b9kzsk_bRg&oh=00_AQXW4eDjxcSkFCh8WeU9c5iyLquVU4E8OdahXr5lYIGOsQ&oe=6B264347",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/938529757_30307034405563842_5610187827629709126_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=015a3b&_nc_ohc=zbPgWfQUIJ4Q7kNvwGGrs4r&_nc_oc=Adrsqz1i7GZKTujJrOUblk65bO4X3atr4Of1SYM-2I8G4nY9iC_KpcXrAegPPOHU2E6cu2UxBoPWUEzjmPC7caOm&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=TsZA3cOnkOBPPgM6fFrQBg&oh=00_AQXvqEWokhzEg_pAG0UBzj8uHXo5jpJItvB5rqvRHOSQnQ&oe=6B26EC07",
       "description": "2019 Mazda MX-5 1.5 SE+ Convertible – £12,250 ONO\n\nSelling my 2019 Mazda MX-5 SE+ in metallic blue.\n\nVehicle details:\n- 1.5L petrol engine\n- Manual gearbox\n- Soft-top convertible\n- 43,369 miles (may increase slightly as still used daily)\n- MOT until March 2027\n- Passed its last MOT\n\nThe car is in really good condition and has been well looked after. The paintwork is in good condition, with a few minor cosmetic marks recently touched up using colour-matched paint.\n\nThe alloy wheels have some minor cosmetic scuffs and scratches from general use.\n\nLovely little car to drive, especially with the r",
       "categories": [
         "mk4-cars"
@@ -586,32 +719,10 @@
       "first_seen_at": "2026-12-14T21:38:58Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2163566794366925",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.84726-6/934800724_2114453255848112_8261863859040203480_n.jpg?stp=c57.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=fee228&_nc_ohc=dLy1HhQxWUUQ7kNvwFBY79n&_nc_oc=Adpxs0jczTNYdveHN1eGB70jQU9aUOAZjY9Ehd9Od0SM9Tfhp46OyKWLcWNBfrKGvpr5Yr0RwhrVROcNkLT1NhDp&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=Fp78wka--G-9CJzvsWduKA&oh=00_AQVvRAdy9aYt8sxh0zRygIbLRX_xo-aJbTRmldP8IEgIYg&oe=6B266F02",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/934800724_2114453255848112_8261863859040203480_n.jpg?stp=c57.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=fee228&_nc_ohc=dLy1HhQxWUUQ7kNvwEuttOB&_nc_oc=AdoyEhXDa-ufBJgSaB-e0rBlnMSd9xRI16oerPrgM6Q09U8H9OBrvSbjN2VLRXuHThl_ADxKF735vPiYycBaZmzB&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=KGiLs7ZAA-hao6t3FU1EGg&oh=00_AQUgnjjDJ92JeoZdhWBwZ_CCi8rSaLIe_xHKMDnV8CiW_Q&oe=6B26DF82",
       "description": "The grill is in excellent like new condition, I no longer need the grill as I have removed the number plate plinth on my NC1 so the grill doesn’t work without it, I only did around 30 miles from new with the grill so it is basically mint.",
       "categories": [
         "mx5-nearby"
-      ]
-    },
-    {
-      "id": "1790381795378008",
-      "category": "mk3-cars",
-      "title": "2011 Mazda MX-5",
-      "price_gbp": 6750.0,
-      "price_text": "£6,750",
-      "location": "Sheffield, South Yorkshire",
-      "distance": "300 km",
-      "condition": "Used",
-      "year": 2011,
-      "mileage": "39K km",
-      "transmission": "automatic",
-      "listed_at": "2026-12-14T16:42:54.000Z",
-      "first_seen_at": "2026-12-14T23:20:33Z",
-      "status": "Available",
-      "url": "https://www.facebook.com/marketplace/item/1790381795378008",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/937547006_10249305498676110_2728571157897278725_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=015a3b&_nc_ohc=qZ-yQcpEHC0Q7kNvwFJa-gA&_nc_oc=AdpTOD5PqaNS8hmwRpYDm5ImYLeO8sYYGMGEEHooCfPcaWk7PkhE9R3-2jOMVgx5jGZrOEsIskMX3YoZe6LMR8sF&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&_nc_gid=3DiVbaCGkvHHygj1qD7R3w&oh=00_AQWRL5hrGOnQwjze9XWffFkwMAm7egNxU0x8xiMQRDtfJQ&oe=6B26422C",
-      "description": "Taken in px \nBeautiful mx5 with a full service history and 2 keys 2.0i petrol automatic convertible the car is in excellent condition and runs and drives fantastic full mot and full book pack ",
-      "categories": [
-        "mk3-cars"
       ]
     },
     {
@@ -630,7 +741,7 @@
       "first_seen_at": "2026-12-14T21:38:58Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1830476968069954",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.84726-6/932417632_2052471545443026_517880893327477609_n.jpg?stp=c0.66.403.403a_dst-jpg_p403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=fee228&_nc_ohc=wjRYGOiA0ioQ7kNvwEyKvgR&_nc_oc=Adp3--_FOoLw9rs3tvD5f4Z2HFmusetuv2M3B54kFmAbchVBgTMLyM2Q9fN2QwIyalElEHfUeurHhXoDZA90vrMK&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=Fp78wka--G-9CJzvsWduKA&oh=00_AQXozHKRalS4CB4eEFecCr1VlB0ao1bnN9TYYwB2V5aUXA&oe=6B266288",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/932417632_2052471545443026_517880893327477609_n.jpg?stp=c0.66.403.403a_dst-jpg_p403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=fee228&_nc_ohc=wjRYGOiA0ioQ7kNvwG77-S0&_nc_oc=AdosJZg0ZbepbGHAK4NHa6v5jwrdSVSymJB65CHnotuie8vGIWD-WbtaY7_393-AFrtn3QXgcA-BL3d_cflkfxQk&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=KGiLs7ZAA-hao6t3FU1EGg&oh=00_AQVIHSKDrxBjBPm9mLALQuXPLpkIYX4iJSWI56FbfpOhMw&oe=6B26D308",
       "description": "Complete set of springs and dampers in good used working condition, including the top mount brackets and locking nuts, I changed to meisterr coil overs on my NC1 so I no longer need the stock springs and dampers. They are fully assembled and haven’t been adjusted. Any questions or further detail needed let me know.\nParts from a 2006 Mazda MX-5 NC1 (MK3) 1.8 litre, Part numbers: front dampers: NE51-34-700 rear dampers: NE51-28-700 front springs:\nNE51-34-011 rear springs: NE51-28-011A",
       "categories": [
         "mx5-nearby"
@@ -652,7 +763,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1188321430212276",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.84726-6/934327136_1601612298376482_6920215169634875341_n.jpg?stp=c66.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=fee228&_nc_ohc=20jjcC1R99gQ7kNvwFllb_9&_nc_oc=Adqpy3Dim0vIvap0eeEW55k8H-uPB3LEIPGUeYxPngImT0votD6-0-vynu_8Fp7rlN0pmLRRDW0vGBBREdcmFpvt&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=W7rNZ-ev79pK02stP8IuJQ&oh=00_AQVW6DHUtA4G2bdCfRAvGiyqX7sSSbD5kJFBSR0Jq1zRHg&oe=6B264C9B",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/934327136_1601612298376482_6920215169634875341_n.jpg?stp=c66.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=fee228&_nc_ohc=20jjcC1R99gQ7kNvwFXMPV5&_nc_oc=Adp0HsRSMfcNZLOO1TOSh1CCmHabvEV0iB2QllyxahKYXLBepvv_F5KorPHJNuER-u0BQ_773bNLKqSxNoNu5hJ3&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=q_eKFWB3Z4XC7rRx9vsBeg&oh=00_AQUHO_wxr1RnkUzVkA7f-1ZZ5hbBuLQJFZKVVCfDpccH-A&oe=6B26F55B",
       "description": "Open to offers \n\nOr will separate\n\n\nComplete MX-5 Mk2 1.6 2004 long nose crank \n\nconversion kit\n\nMazda MX-5 Mk2 1.6 engine, gearbox and full conversion package\n\nEngine has been rebuilt with photos to prove \n\nSelling a complete MX-5 Mk2 1.6 drivetrain and ancillaries. It's ideal for a kit car, track build or engine conversion. I bought it for a project, but my plans have changed.\n\nThe engine has been cleaned and painted green (cam cover, inlet manifold and some ancillaries). It's been stored indoors and turned over periodically. I can turn it over for you on viewing.\n\nENGINE AND DRIVETRAIN\n\n- 1",
       "categories": [
         "engines-gearboxes",
@@ -675,7 +786,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1318651877091284",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.84726-6/938189538_2130351207595262_4254918444481488614_n.jpg?stp=c0.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=fee228&_nc_ohc=IeXmRpYDCkMQ7kNvwF_JIuM&_nc_oc=AdrSvrSCIm62obgWEpn3AuJPEa8Aj8ADxCHa4W4x_1nVDGy0WBrnNOdryAHZ3ZRAPlbD4FtJ3OBxmVsx7JsPEsz6&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=W7rNZ-ev79pK02stP8IuJQ&oh=00_AQUvNUDmDU4pAf7-QP11LBDjm7DVBb2pvcdbj8VUYQXUoQ&oe=6B266E46",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/938189538_2130351207595262_4254918444481488614_n.jpg?stp=c0.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=fee228&_nc_ohc=IeXmRpYDCkMQ7kNvwHlUqtB&_nc_oc=Ado9sGkST1mx6cUwloOCdBBkcPd1RbrmW-IUDE4Yjzktx_LPYlz5v-97WZA6ICCrwRoF0Ph8ucBLGiR5IIxLVBkx&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=q_eKFWB3Z4XC7rRx9vsBeg&oh=00_AQVEr364XEq5c_o04siYLAufwg0Ys_QVIolNf5EBa75fJw&oe=6B26DEC6",
       "description": "Runs well no issues apart from an oil leak (suspect valve cover). On 90k miles! Features silicone hoses!\n\nAny questions please feel free to ask!!!",
       "categories": [
         "engines-gearboxes",
@@ -698,7 +809,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1737788547925589",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.84726-6/935937532_1188682710266829_3338626852497383374_n.jpg?stp=c0.66.403.403a_dst-jpg_p403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=fee228&_nc_ohc=6FMC7oHxlmEQ7kNvwERvGLJ&_nc_oc=AdoFoP7StuNaSwNtkZuJd-0ZuX_HYkrqd4BJcPd5ZlnvMW1E20XIwxcjl7_p_4MATiH1bFvsA_gC0pe-kOUvXBUQ&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=EobLh9fg_5-JGQ-M5IPEUA&oh=00_AQX7B66_Kzsh9e3Y5z27_1KWNZUKBYsTKMM2qi46bADn0Q&oe=6B265A12",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/935937532_1188682710266829_3338626852497383374_n.jpg?stp=c0.66.403.403a_dst-jpg_p403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=fee228&_nc_ohc=QX4nEdhSBYQQ7kNvwGMoT9h&_nc_oc=Adqb1CI8ylPTZelffChUOs8JqcnZV--fX_Lx4TVkzBIZW_9WW7c_j48ESwhTzsthoMvZmM11t63yUZrPOk61klIp&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=Teawvcvupp4Er2I2NsNs9g&oh=00_AQU4ZhINCjg2m2MwOId5exFl--y-ZIkpkIL3DSVBuNXltQ&oe=6B2702D2",
       "description": "Alloy wheels \n5 spoke \n4x100\nAll 4 tires good \nCan deliver within reason  or be collected ",
       "categories": [
         "wheels"
@@ -720,11 +831,10 @@
       "first_seen_at": "2026-12-14T21:39:17Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1210326411678648",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/932632474_1696059602058061_5837274515291542408_n.jpg?stp=c256.0.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=015a3b&_nc_ohc=x8In0vvo1kEQ7kNvwHYNax4&_nc_oc=Adp_YsFq0qfDsdquhVZ9-eXg-bfu-bdzTYMhOn8QK8CQ_yvT8DRp-YtHL8rTmEyoMX_FSAOcQ4AaJqTsT3o3tbph&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&_nc_gid=tZNjAiRt7xaoEtmXt3KKaw&oh=00_AQUTjoR1fNaXIgCV4HZuFiBeB56TRXgp43A3oenGaiNKjw&oe=6B26635F",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/932632474_1696059602058061_5837274515291542408_n.jpg?stp=c256.0.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=015a3b&_nc_ohc=hb35EtDlrB4Q7kNvwG9qV2H&_nc_oc=AdqZSZKXH7KXYQDhGnkEnhPIVL9649ki0PAHQqKL7geoxunRryJirxMDoI1R1OVozJudZWBr1n8sx1JlH0tpq33W&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=vY9_dmwC4D0HZMASUHJXkQ&oh=00_AQVLXwbhar_349R8juldtAqzTVvamE-nv0SXY5CPgNAzpw&oe=6B26D3DF",
       "description": "2005 Mazda MX5 MK2.5 \nICON limited edition\n1.8 VVT manual \n‼️Genuine 32,000 miles‼️\n12 months MOT no advisories \nImpeccable MOT history, never failed\nChilli orange (1 of 500) \n5 speed manual✅\nHPI Clear with printout ✅\nOwners book pack present✅\n2 keys✅\n4x new tyres✅\n4x new brakes✅\nNew timing belt✅\nJust had Service✅\nElectric windows✅\nElectric mirrors✅\nRemote central locking✅\nFront fog lights✅\nMohair softop✅\nGlass heated rear window✅\nHeated seats✅\nLeather seats✅\nLeather handbrake , gear knob &  steering wheel✅\nOrange stitching throughout\n16” alloy wheels\nAluminium style bar \nNever been welded \nNe",
       "categories": [
-        "mk2-cars",
-        "mk3-cars"
+        "mk2-cars"
       ]
     },
     {
@@ -743,7 +853,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1847681936487149",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.84726-6/957484684_925175177290139_8683773307309285603_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=fee228&_nc_ohc=OL37AROA-TAQ7kNvwF_m-_g&_nc_oc=Adp2YHLVj1Pnut9u6f3VLP6oR-hO_TPZVvoE7u0PjXCT0NHVuyAlbFtW5fygyrfmbpg_ZvneLy8dKhW7jBS1-KIM&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=CAWW1flxt1NF5KHTYjeFuQ&oh=00_AQWLoc7e4MUeBuD--M1crsTsleXOzYTHaVXmS_Sm_7138w&oe=6B264C28",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/957484684_925175177290139_8683773307309285603_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=fee228&_nc_ohc=OL37AROA-TAQ7kNvwEJTm07&_nc_oc=AdrV0C0QYxHXtdyDY6Ea_n93C9QSWr-fEjSuOVdLlyPg4AO44sso9JdhrN2FaY9_KYy71MSsEJCOaSL7fn61NNuF&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=yj1GrWe0r_6H1lWvv3rYGg&oh=00_AQVt2HUSsX9tL2UDJgl07S7f2gLETvZzQXKxEc2WAK80dg&oe=6B26F4E8",
       "description": "£130\n\nCan post ",
       "categories": [
         "lighting"
@@ -765,7 +875,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1729481322081100",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.84726-6/928195364_1860601908613345_4272485389238013108_n.jpg?stp=c0.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=fee228&_nc_ohc=HJOxH6kl3zoQ7kNvwFxW_jL&_nc_oc=AdosjloqdP_iQqVohzk00zlsk7VRbdPK1k1uNSySkeQ2FYwKTlKq7TOP-lEamZ0G19KZn47YmVU54ovudRrjsT6u&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=W7rNZ-ev79pK02stP8IuJQ&oh=00_AQXZi1qZ8yta7Xu4Lm48WnOL74z_qzMuBAqFobUetXkkGQ&oe=6B2651B1",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/928195364_1860601908613345_4272485389238013108_n.jpg?stp=c0.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=fee228&_nc_ohc=HJOxH6kl3zoQ7kNvwEFufDf&_nc_oc=AdrbIGNo8VJ_Qs7hFOLjgrvcLHdOxJ75DAUC1dFTIigGqC2kTWiDFtw_ir2axdwxE-QyCTEsMsU91BoM1-mbXqvG&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=q_eKFWB3Z4XC7rRx9vsBeg&oh=00_AQUdDOYBOTpbMILA7NoMKJLg_imosHFkBRwjyto2CdIrRA&oe=6B26FA71",
       "description": "Came out of my MX5 NB in good working condition! Covered 110k miles before being removed. I do have videos of the engine running well!\n\nAny questions please feel free to ask!!!",
       "categories": [
         "engines-gearboxes"
@@ -787,7 +897,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1703219591196928",
-      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.84726-6/935921407_1184377624063345_5333258794338340925_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=109&ccb=1-7&_nc_sid=fee228&_nc_ohc=F9KpRHMW8v0Q7kNvwGYg4Rs&_nc_oc=AdoXRpno8gqlUojlVpT-9uLLaFVB0bpsXOniv2wYBXCgrkkeN_V5yM-XZN8F9_4bB8CnJQXDV75XQtwoKIja1bcC&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=ZKJDsAYD_4Psqj7u8JL_xQ&oh=00_AQXmDQxcE00o4jy33e1piE6EPgaLOGDzIuWkfl0q1i5Mrw&oe=6B26524E",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/935921407_1184377624063345_5333258794338340925_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=109&ccb=1-7&_nc_sid=fee228&_nc_ohc=F9KpRHMW8v0Q7kNvwFBvTnH&_nc_oc=AdqLmabIK94NSKl7lhsFVonPgdSw_ZMGxp4XrIG3dEtNu7f1SQkZfzTMoKpUuGugm8reRCQaFAW0dS2cyFS5EYhh&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=p4vk-g2_64O2PYfircOjoA&oh=00_AQWr66v3qqFdkJ8WZHOonyrODpiH7nv80PxoDU8NPLXrrg&oe=6B26FB0E",
       "description": "A pair of front wing repair panels from MX5 city, as new, never used. these are £38 each new. Will send by courier at buyers cost.",
       "categories": [
         "body-panels"
@@ -809,7 +919,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1668377818095015",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.84726-6/934432050_29472038049116325_691133451258753244_n.jpg?stp=c0.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=fee228&_nc_ohc=raq2gLc-FooQ7kNvwHwD_mt&_nc_oc=Adp8O-mnLoGma3zC7G4Z_RlvLISr8yfdMyKh9X4Vvk_R3orIJ8zXF10jhQojqna57c5Z_WWKnTb9v6Z0J8iHskaP&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=EobLh9fg_5-JGQ-M5IPEUA&oh=00_AQVAFVhGk-dG8rpd7undnc3aT4qySMVz3QAc7e31R8TQQQ&oe=6B2669B7",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/934432050_29472038049116325_691133451258753244_n.jpg?stp=c0.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=fee228&_nc_ohc=raq2gLc-FooQ7kNvwGXw38B&_nc_oc=Adp_gK1ENwO0V4DNKHUYBkVXvTJrbc6cPbMz0t2UAvIxDQbywlAo9asBdjvvyA9Rpm9nHWEN2vIwYJGCGD7uo14l&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=Teawvcvupp4Er2I2NsNs9g&oh=00_AQV3_RXHyqIOSZ2jqk-QDtIlix_ICnpBQxy_TnM7x9QemA&oe=6B26DA37",
       "description": "Came off my MX5 NB with the tires just covering 800 miles! This means the tread is basically brand new! Wheels do have some curbing and paint damage but no major damage whatsoever!\n\nThe specs are:\n4x100\n15x7J ET28\n\nAny questions please feel free to ask!!!",
       "categories": [
         "wheels"
@@ -831,7 +941,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1045010581988931",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.84726-6/939601826_1607519351132336_3507618457165415873_n.jpg?stp=c0.66.403.403a_dst-jpg_p403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=fee228&_nc_ohc=DCz_sjmOYN0Q7kNvwFsdsEd&_nc_oc=AdpLgETrK-vdT0Wwbmqnz8ZVKAeEG2iLxtag9hJAfsh0DbiELyolEyMW6chEfY_LzDzVkUlimf4krcd8BVtsJ7Ts&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=UzaTW17om2W1g5esmYcF1A&oh=00_AQX38VWv90B7yVlXupZavPYQC47qBMoJCEvL97imr2JQVA&oe=6B2665C8",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/939601826_1607519351132336_3507618457165415873_n.jpg?stp=c0.66.403.403a_dst-jpg_p403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=fee228&_nc_ohc=DCz_sjmOYN0Q7kNvwG6FB4K&_nc_oc=AdqcTf76mWo3YTRCijXHAfP6BneHpHMT4E08TXVGI-yO2S2y-c-zL8bInNXr8stuWv3tJwTKQ6MF9UgZkibpqTNf&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=VUiZu0pELZ8HazRercA1GA&oh=00_AQUdUrqUJeBq1a7y42yRBAhENX4K9bsKQnFCKMeSGyGuPg&oe=6B26D648",
       "description": "Seats and harnesses-60.                                Gearbox-£40.                                                    Clockspring-£15.                                              Clocks-£25 also have a set in blue                B6ML 1.6 Ecu -£120.                                         Exhaust manifold -£40.                                        Centre console-£15.                                         Brake booster-£20.                                          Abs pump-£40.                                               Located Stevenage ",
       "categories": [
         "breaking"
@@ -853,7 +963,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1864545844573206",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/935472174_1506276258276246_4668437730433851357_n.jpg?stp=c0.169.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=015a3b&_nc_ohc=1UENaY1u3CsQ7kNvwEYkkUa&_nc_oc=AdrHhbrMOHr2ynNgIoQlRSU2GC3jw_v26AFA5YtPjo1P9ODLvaZBNJwvtbHdU1yddSQFr2ArEHDcHTf3c9o9RU1F&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&_nc_gid=tZNjAiRt7xaoEtmXt3KKaw&oh=00_AQWNh8mulBFRae2iAo_V77EihP7nDyMGePXJimmCacBZSA&oe=6B26642D",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/935472174_1506276258276246_4668437730433851357_n.jpg?stp=c0.169.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=015a3b&_nc_ohc=1UENaY1u3CsQ7kNvwFRcm1M&_nc_oc=AdrAbce54jacjVa3VfINGyHVtSOPd6iZx-s5ZNoSe8MoJUNhacs7G6GJSit55CxbpFWMFKDQAnGg8swAqjk9AGbf&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=vY9_dmwC4D0HZMASUHJXkQ&oh=00_AQUZRv30PbZIFF_62VTSzpnby26NGRaIIcR8amKjnlmlYg&oe=6B26D4AD",
       "description": "Here is my Mazda mx5 mk2. \nShe is a beautiful car and lovely to drive. She has had three previous owners, including me. She has just had her clutch done and she’s had her rear subframe removed and had a new one in, alongside the sills being welded. Not much rust as that was sorted out after I got her. \nSeeing if people would be interested and what peoples offers would be for her. Not enitirely sure on selling yet, just want to see any offers. \nMOT valid until 19th may \nOpen diff , not lsd\n1.6\nShe’s done around 130,000 miles \nNew wheels \nFeel free to message me with any questions or if you want",
       "categories": [
         "mk2-cars"
@@ -875,7 +985,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1776327114172392",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.84726-6/932341296_4552835231622536_6928197004389268647_n.jpg?stp=c0.66.403.403a_dst-jpg_p403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=fee228&_nc_ohc=k4Zg_QEhoCYQ7kNvwHj2tns&_nc_oc=AdqxLx28RACGRq5jywiBsUUbIvXEHgKIzeOVOoLZxwMrfd972-7HGuTFI4oHh4uDl7SY0lIDwlOy54imfTDYzb7c&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=d8oTuT-GLjbcBXjk2nekvA&oh=00_AQWnvCzjf2FICUre0ngCX0qK7Ry9inqi7BBKgI-CFYacyQ&oe=6B264D79",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/932341296_4552835231622536_6928197004389268647_n.jpg?stp=c0.66.403.403a_dst-jpg_p403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=fee228&_nc_ohc=k4Zg_QEhoCYQ7kNvwHoWIQw&_nc_oc=Adrh3Uosngv1ceI_6-uZBgyvLr8o4YiPZVUd6Kkk8WAJKXrqHSIr2kQ1BHoj_ihXp4ZAv9KOkCQbe-OCI9wB8Xoa&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=5VTtgyyFLmTOPX9aWuUSxA&oh=00_AQU7LYEpK9TXzgnM58ZEafqhoh12bpoQseIGPtv1GTtTzg&oe=6B26F639",
       "description": "Hi all a couple small holes in these seats could definitely do with a clean but otherwise good pair of seats located Stevenage ",
       "categories": [
         "interior"
@@ -897,7 +1007,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1862497855009067",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.84726-6/963883100_990430960529906_6039138581745174663_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=fee228&_nc_ohc=kYTtReBxUecQ7kNvwGYNCCO&_nc_oc=Ado0DF2btS67PqkynNUMcotUC8UDKRSvOYaKg_E8oiw_Gbz_IW5xVX7g2uWDFlCCISsINuX39-t7gTgkGr9JM17V&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=e87DIVAeHrPaePBch-byew&oh=00_AQX9d2yIfYmB23v2JNqx4oYLqyQgDctaXBxhAbNIa_NkpQ&oe=6B263DF9",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/963883100_990430960529906_6039138581745174663_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=fee228&_nc_ohc=kYTtReBxUecQ7kNvwFToGbe&_nc_oc=Adq1ZB_nAGHwpOBWgWHBxySzB96Bjt0FWZ_xOH4hYwDXPImw5evb5fHb522zeUATDK5Z88_WoK3rqsBrXZrimz30&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=0xwH1KSTI47BwAXfDHQoWw&oh=00_AQWMeys_1ahaGQFVqcf23vhafBZ8l-01PZPPgutsi_0jsg&oe=6B26E6B9",
       "description": "Black hardtop in great condition with normal wear and tear. Has a heated glass rear window and comes with the hardtop mounts and a storage cover.\n\n£600. Collection from Dunsfold, Surrey.",
       "categories": [
         "hardtops"
@@ -919,7 +1029,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1225523100135485",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.84726-6/928262662_1035888165539636_7968529829694198159_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=fee228&_nc_ohc=LtPfzbYfNe0Q7kNvwE4ppUJ&_nc_oc=AdqpDtbwOt1SYZmXcoIzdliYw9U-c4aj34o9a4GHdEZZEkm_nFu6_oHCEHoXt1gq3fOQJrD1wuUHbUTPNVZijBbJ&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=tZNjAiRt7xaoEtmXt3KKaw&oh=00_AQUIvSsfAu1Gj9CJQOTcq8zEQ368N6av93OQfGE8RibFEg&oe=6B26580E",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/928262662_1035888165539636_7968529829694198159_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=fee228&_nc_ohc=LtPfzbYfNe0Q7kNvwFnfrH2&_nc_oc=Adq5GhozD4uUWh2MwxW2Kgoq_OHMDA4do6YIftDWRn4zakMNMoFpPOXUzZUGXOezBtHwcaON0sm-LSqgYWg83Tpr&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=vY9_dmwC4D0HZMASUHJXkQ&oh=00_AQXm6zOaB4K5-ei6wnfLgnhaka05Y7EP-ic1_YmTqhZ-tg&oe=6B2700CE",
       "description": "2004 Mazda MX-5 · Convertible · Driven 92,000 kilometres\n\n☆IF AD IS UP ITS STILL AVAILABLE☆\n\nHere we have my 2004 [04] MAZDA MX-5 1.8i EUPHONIC Finished In Titanium Grey With Sport Leather Interior.\n\n92K Full Service History/Independent.\n\nSought After Model: 1840CC/5 Speed/146 Bhp/16\" Alloys/Mohair Soft Top.\n\nOverall a very good car with few age related marks and intermittent noise from clutch, bearing?\n\nDrives absolutely perfect!\n\nPlease PM/WhatsApp To View Try Or Buy If Genuinely Interested In Buying A MX-5.\n\nI am an avid MX5 enthusiast and have owned many of these wonderful fun cars, it has",
       "categories": [
         "mk2-cars"
@@ -941,7 +1051,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1154210377496805",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.84726-6/936448341_1161255283358452_6132681516658764794_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=fee228&_nc_ohc=BZy0UG3gLbAQ7kNvwFWDEvZ&_nc_oc=AdqTJE9B0NylF1QnNbh4O8eengWwhEgmMw6gJmWBzbDRIN_FSA6wfx88k8T48zi_74WBugX_5Tgz6TNKgVF0NXw9&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=ZKJDsAYD_4Psqj7u8JL_xQ&oh=00_AQV2WGtOeLKmBVKiM9grrBEXtzq2PylzZ-mEgXhGJYfpXg&oe=6B2653FE",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/936448341_1161255283358452_6132681516658764794_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=fee228&_nc_ohc=BZy0UG3gLbAQ7kNvwGGbvcU&_nc_oc=AdqMQ9ryjbdXy1IV0Nyu2J7kkYngVZU7WEOrPcAErvVoQabINSpwSS7T_xSvTEJKgZUIf6OjF0fzvHeWsjv_w3ls&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=p4vk-g2_64O2PYfircOjoA&oh=00_AQXAleP4cnX0xVEtFekxy_Z1TL8SEXOxj_OZp7D9D_5qTA&oe=6B26FCBE",
       "description": "Rear bumper removed from a mk1 mx5\n\nThis has been cut to suit a dual exit exhaust or just for looks\n\nCollection only EH26 area",
       "categories": [
         "body-panels"
@@ -963,32 +1073,10 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1169195775723025",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.84726-6/939671767_3789610894538587_6203242848562242217_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=fee228&_nc_ohc=dhG4UK8IBXUQ7kNvwEbcUC7&_nc_oc=AdpnvuyalfbgpodoVvAs7vcwNTLz0Hg0rnp5MDRYJ5ESSSufPJDlKjbJXlwYn59AtWiGDYvjjbeABs52JKYHHc0r&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=EobLh9fg_5-JGQ-M5IPEUA&oh=00_AQUK1wW_Gp_X6qsw8sgVJBRis4KeJ7bNM7nfkpboCq8I6Q&oe=6B263EAF",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/939671767_3789610894538587_6203242848562242217_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=fee228&_nc_ohc=dhG4UK8IBXUQ7kNvwG562CR&_nc_oc=AdrauhiLarGeGnXiTdpcIahR1KdpTptSytn1F1CZjzj1MMrCOFd7d-ZBedSJF_dcVG0fnK46zfiMBQD_FkEan-pE&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=Teawvcvupp4Er2I2NsNs9g&oh=00_AQW9UeYzxeosisLD5Uekz-p8vjNsDnL82tDrkrPJldtrOQ&oe=6B26E76F",
       "description": "Full set of genuine BBS wheels removed off a mk1 mx5\n\nTyres have ok tread on them \nAll centre caps are present but one is missing the bbs logo\n\n4x100 PCD\n14 inch\n\nCollection only EH26 area",
       "categories": [
         "wheels"
-      ]
-    },
-    {
-      "id": "943819545449723",
-      "category": "mk3-cars",
-      "title": "2010 Mazda MX-5",
-      "price_gbp": 6995.0,
-      "price_text": "£6,995",
-      "location": "Kingsbridge, Devon",
-      "distance": "620 km",
-      "condition": "Used",
-      "year": 2010,
-      "mileage": "110K km",
-      "transmission": "manual",
-      "listed_at": "2026-12-14T12:01:58.000Z",
-      "first_seen_at": "2026-12-14T23:20:33Z",
-      "status": "Available",
-      "url": "https://www.facebook.com/marketplace/item/943819545449723",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/936168844_4670733453203966_4103978867227416669_n.jpg?stp=c0.169.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=015a3b&_nc_ohc=EtbRtfeWgJIQ7kNvwG_1C5_&_nc_oc=Adrffox6clb6xMOsmFJJ7tzTZTeVvjWjfGHt96A8t6GELTFysMR4izfqT5VRSpqLea-euF7HJJVfoLkyFUweG5B-&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&_nc_gid=3DiVbaCGkvHHygj1qD7R3w&oh=00_AQXUTd7mFFnUD7d_Hgpt9sezfliJNz6IZA4VqmHKelSO5w&oe=6B263CD5",
-      "description": "MX5 Sport Tech for sale. Sport tech version so comes with heated seats and PRHT. \n\nUnderside sealed by previous owner.\n\nModifications:\n-Lower seat mounts installed to improve headroom (full seat adjustability retained). \n-IL motorsport back box and manifold (with sports cat for MOT).\n-Tuned by Performance Link MX5 specialist to 190hp.\n\nGreat sounding and fun car thanks to the exhaust modifications. Only selling as I have purchased a new car.\n\nA few stone chips / scratches on the paintwork. Also looks like clear coat has gone from the panel between boot and rear window. Wheels look like they ha",
-      "categories": [
-        "mk3-cars"
       ]
     },
     {
@@ -1007,7 +1095,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/30014330154825460",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.84726-6/926155388_2249896208924298_2013869662792701434_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=fee228&_nc_ohc=rh6SMNl8uOkQ7kNvwHKwBHP&_nc_oc=AdrQH-ry2w67tipvYkCUXR7jVuf_PI2jUdNA7ocAjcyBwIEqag2QQJg-1h-fXrWRkI4dDznJOMbQVWdZbPrVz87-&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=ChS4VD5CwXqfHxi0E_cR6w&oh=00_AQU-nk6m5MWpdMayrGHBmRcMCa-Ik8BZ_o2newDPkEFLPw&oe=6B2656EE",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/926155388_2249896208924298_2013869662792701434_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=fee228&_nc_ohc=LUIEowebtiMQ7kNvwFkZaTs&_nc_oc=Adq_FTGyFErls94Y11jPZJn40vU4W-OspbeXeQlTjW-2w8IAX2BvEf29zj86jhtpJEMqeBURgi2_Y_iZy8slEGep&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=v_zLMgF5czMpWVg60K8fNA&oh=00_AQUPBHvZ0Y4_H6E_Xyac7hYYOHShAelqIAy5JBAjsvS2_g&oe=6B26FFAE",
       "description": "1998 Mazda MX-5 · Convertible · Driven 105,000 kilometres\n\nNB6C 1998 Mazda Eunos Roadster\n\nPosting to gauge if there’s interest on island for my Mazda roadster before I list in UK. \n\nJapanese import car, jdm B6ZE engine, loads of genuine and rare parts. Car is obviously low, but can be raised if desired as it’s on coilovers. Will not come with Bride seats and standard seats will be fitted.\n\nFull description and parts list in photos as was too long to fit here.",
       "categories": [
         "mk1-cars",
@@ -1030,7 +1118,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1232293749745840",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/937516391_2419626692186881_575557043113873849_n.jpg?stp=c0.296.1152.1152a_dst-jpg_s403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=015a3b&_nc_ohc=lV8brZKv1SwQ7kNvwFqsTyy&_nc_oc=AdpD2UiR9Kwt8idxbXmdPQBqcc4IrQsLKbOy7AYmWk1I25URW-7xFIzCgJs_KDOBdm6s2y6Rapu9NlSQisyLP-kg&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&_nc_gid=ChS4VD5CwXqfHxi0E_cR6w&oh=00_AQVfwJrFStgxMyPLvLdzygQlXfgEXLIsdliou6u6RSf3PQ&oe=6B264B4A",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/937516391_2419626692186881_575557043113873849_n.jpg?stp=c0.296.1152.1152a_dst-jpg_s403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=015a3b&_nc_ohc=lV8brZKv1SwQ7kNvwEQSnyf&_nc_oc=AdqHn5yty0FrXFnI0QWIJMWfcjvY0aDg75I7NWNGEpaXtIXmuf3IRzLq3AUmM1QlmKWT5_LjNgyaZX8iI2bJgXI0&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=v_zLMgF5czMpWVg60K8fNA&oh=00_AQXb1l69CI32NWW9Dby8zP0vQK_efpLn7QP-MGmn2aduJw&oe=6B26F40A",
       "description": "ono\nmy mx5 vvt swap\nall welding has been done\ndoes need a slight tidy up as u can see from pictures from the last couple drift events that i,ve done (needs new front wings and rear bumper) i will sort this before sale or can sell cheaper if u dont want them doing\nvvt engine on roughly 105k (car that originally had this engine reg is bto4 fwj) with me442\nfull fletchfab kit all polybushed\n+25mm extended lower arms\ncut knuckes + rack spacers \nshortened rear lower arms\n2x advan a3a 14x6.5 + 6\n2x rock racing meshes 14x6.5 + 8 \n4x minilights 13x7 -7\ndepowered steering rack \nnue type 2 spoiler\nbomex ",
       "categories": [
         "mk1-cars"
@@ -1052,7 +1140,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/3660787974098914",
-      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/932397367_2672397223200600_4032552956540974246_n.jpg?stp=c0.169.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=015a3b&_nc_ohc=8nKVpSHVEXMQ7kNvwFtxmh2&_nc_oc=AdrygvWn2v14bfd_h5C8EZACceb_H7S6ql09qTxP_lpcyzvaEw_ryFEO-hCY4J0LTAUfUZoLPwF5dG_3iW-aRZP2&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&_nc_gid=ChS4VD5CwXqfHxi0E_cR6w&oh=00_AQXxC9OZMPE7n1wmgk1_ygWVCKHE15jiqjLDptslmaYkFw&oe=6B2673F1",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/932397367_2672397223200600_4032552956540974246_n.jpg?stp=c0.169.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=015a3b&_nc_ohc=8nKVpSHVEXMQ7kNvwFBJW35&_nc_oc=Adp2B7nrgyRRcrxr5c6W9Pw-2ZJ9S5MdoH9pEkDDcSCE5sscxfZASA65eVwUWoouSTiKh8NMW3Ux-ighfkovDt0B&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=v_zLMgF5czMpWVg60K8fNA&oh=00_AQV740U-RSTBqhx-_h6bOU8yPiNTL72m4wUPnwKB9wJV2A&oe=6B26E471",
       "description": "Barn find  spares and repair’s best price takes it  ",
       "categories": [
         "mk1-cars"
@@ -1074,7 +1162,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1198489885856263",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-6/936038298_4753668734860985_5746066330844769966_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=015a3b&_nc_ohc=edFtbRTwpiEQ7kNvwGwCP25&_nc_oc=AdqU0T9G65j-oKCrT60oT31-t30bLuLjl6fZ_GVYNDgip5Ir02vXAurAWQmu3TJmspgNhTYJt1PlA65_oyVkCcTG&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&_nc_gid=ChS4VD5CwXqfHxi0E_cR6w&oh=00_AQUNxhjLC_YGLyGiP85uC3WaEzZJBk1tlFKPum9NI5nH5A&oe=6B2644B6",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/936038298_4753668734860985_5746066330844769966_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=015a3b&_nc_ohc=edFtbRTwpiEQ7kNvwEsg4I1&_nc_oc=AdqFNsmSAFvZLM1i1aQFDFqIa_r4O5TaWxC3Eu4cjHhIo-HCqrThmReTGdQuLFlGxpO1QqRoiEhTX85hv-AGJ90W&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=v_zLMgF5czMpWVg60K8fNA&oh=00_AQWnnAeEruu9K2FMeCSaPIBcY1i9m4wLPlPK9XwLtR06oA&oe=6B26ED76",
       "description": "Welcome to my add for sale is :\n\nMk1 1992 Mazda Mx5 Eunos Roadster 1.6 - V Special \n\n12 Months Mot\n\n185,000km / Approx 115,000 Miles \n\nJapanese import in 2006\n\nAbsolutely stunning example in black with factory original tan interior \n\nWater Tight Soft Top , Good tyres all around \n\nRecent New clutch \nCd Player \nRecent New Battery \nRecent New Track Rod Ends \nTidy Example \n\nStarts drives with no issues , absolute joy to drive , everything works\n\nMk1s are getting rare now especially good examples, this one is a limited edition V Special which looks stunning in Black\n\nPlease note this is a 1992 Car ",
       "categories": [
         "mk1-cars"
@@ -1096,7 +1184,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1864927998064105",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/939670948_4753659761528549_3211383542437462977_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=015a3b&_nc_ohc=TdpU2olMyB8Q7kNvwEeDohn&_nc_oc=Adpv8DK8sH4e3CpREmRZnvKz_Y_VejgveMJmALB9L-eVNC6G2IYcJ_5BSnVPIwXJyr42JdTxtaLwzC3uaAOYr6rh&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&_nc_gid=tZNjAiRt7xaoEtmXt3KKaw&oh=00_AQXdApjZNlMViw-mi3566fCKeSq79jY2y9c75ekn9dL9Zg&oe=6B264BB4",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/939670948_4753659761528549_3211383542437462977_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=015a3b&_nc_ohc=TdpU2olMyB8Q7kNvwEuuXe3&_nc_oc=AdoFzUlbsWKUN8aYkk-wdNTvxq7hgusEoeqeLWD8llYJisyAyW93Aw5l5PdKDVA6K1a_m9aC5djKLqv3UgMAQXdB&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=vY9_dmwC4D0HZMASUHJXkQ&oh=00_AQXYwA0vpINGt2itFGg5_QGJ4W2jRdnwBy03LYnDbU7S7Q&oe=6B26F474",
       "description": "For sale is a … \n\n<< 2003 Mazda Mx5 1.8 Mk2.5 Vvti >>\n\n91,000 Genuine Miles -\n12 Months Mot - November 2027 -\nWater tight Soft top -\nRecent Oil Change - \nRecent Timing Belt Swap\nBlack Leather seats - \n2 Keys / x 2 Remote Central Locking \n\nAn absolutely stunning example , with no issues , comes fully valeted / polished ready to drive away and enjoy ! \n\nEverything works as it should , no unwanted noises or leaks , absolutely spot on , any inspection welcome \n\nPlease do bare in mind it’s 23 year old car so it does have the odd mark scuff and some slight surface rust which is expected from a vehic",
       "categories": [
         "mk2-cars"
@@ -1118,7 +1206,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/28399551686387114",
-      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.84726-6/961279560_29782889367997571_8114777638093884935_n.jpg?stp=c0.102.403.403a_dst-jpg_p403x403_tt6&_nc_cat=111&ccb=1-7&_nc_sid=fee228&_nc_ohc=4EbuQqWl9WAQ7kNvwHAdENH&_nc_oc=AdpvYYYeIX-HpDZehamHrdKLjOcqijnlY10GwBlL9TBPfymGYWEJJf2UorUJwCASCsuzKpoCvzrCKZamPCl_3yJ7&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=s4exfOYrR5qc4reqNkBNSg&oh=00_AQW6C8MIHsBHVFh0X7ovEH6M82R1zcWL4-y8jztHDTlSJA&oe=6B2674AC",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/961279560_29782889367997571_8114777638093884935_n.jpg?stp=c0.102.403.403a_dst-jpg_p403x403_tt6&_nc_cat=111&ccb=1-7&_nc_sid=fee228&_nc_ohc=4EbuQqWl9WAQ7kNvwHCyTdN&_nc_oc=AdrntyDSWzN9Xly_MSazTsyG940CYcMCJ3DUHdSZ5rTsRX5RCBMda5jLT5COkotwQLdfT3cSbROiH9QcWpnJ04bj&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=E294wVve_PgaEygxTbJbTw&oh=00_AQVKUDkv-gsiN-ZgQ1BUmHczNfM-seD9olQ6V18OPFOFRA&oe=6B26E52C",
       "description": "Brand new in box\nB14 Adjustable Coilovers for the MX5 Mk4 ND\nNo longer needed \nOpen to offers and collection only!",
       "categories": [
         "suspension-brakes"
@@ -1140,10 +1228,32 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1506257651475229",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.84726-6/939649554_1875623436777001_4292724016580843803_n.jpg?stp=c0.268.403.403a_dst-jpg_p403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=fee228&_nc_ohc=52--Nj9xZ2MQ7kNvwE4G3Ts&_nc_oc=AdrB4DkOeOVergA1_-0qQkFB2fWDgjQHy_1lZxJ14J7X6hLTGTG4ZAxTVR1ngNdyo4zFpfySQ7XGIUVaijYmUSG1&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=d8oTuT-GLjbcBXjk2nekvA&oh=00_AQVwDMXfGJPPo_XFBObM4mVRj-Cm-ppAcMteVA2uTuzWCA&oe=6B263D97",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/939649554_1875623436777001_4292724016580843803_n.jpg?stp=c0.268.403.403a_dst-jpg_p403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=fee228&_nc_ohc=52--Nj9xZ2MQ7kNvwGCt7U7&_nc_oc=Adq6MDk9pPc0pf5kWjs-bZnO4vIFA_sH0prXlyOlKEkh4AOjHRxE6qUODil9xLK0ybvywJp1nf3jhfwIaTRaYdRc&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=5VTtgyyFLmTOPX9aWuUSxA&oh=00_AQW0evxzqR0FEhKdYs6BNpRwoEFWCeuFZ3VGpXTv59qoKA&oe=6B26E657",
       "description": "I have a set of seats from an NC mx5, these are the height adjustable ones, they do not come with air bags.\nBought these for my car and unfortunately never got around to fitting them before my car was sadly written off\nKnaresborough hg5",
       "categories": [
         "interior"
+      ]
+    },
+    {
+      "id": "1721400352864960",
+      "category": "wheels",
+      "title": "Mazda Mx5 Mk1 Mk2 Enkei Wheels x4 - 15 x 8J ET40",
+      "price_gbp": 225.0,
+      "price_text": "£225",
+      "location": "London, United Kingdom",
+      "distance": "530 km",
+      "condition": "Used – Fair",
+      "year": null,
+      "mileage": null,
+      "transmission": null,
+      "listed_at": "2026-12-14T08:57:41.000Z",
+      "first_seen_at": "2026-12-15T08:47:35Z",
+      "status": "Available",
+      "url": "https://www.facebook.com/marketplace/item/1721400352864960",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/935412767_2984435548600381_2155360547574834252_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=fee228&_nc_ohc=SmXfgw_kRdQQ7kNvwHmN4DF&_nc_oc=AdrV0M8_TzaFvhKZOST90VS_EbpIbRn090B4xvS3zaeztGibgOK024XDe3SdW70JWo_mkkr_boq9VTTg-Phpa4Mr&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=Teawvcvupp4Er2I2NsNs9g&oh=00_AQUCznRIJhqwQF2JnYf4J9aAkONU7epS_ClEGzruUYeu3w&oe=6B26E97D",
+      "description": "Mazda Mx5 Mk1 Mk2 Wheels x4 - 15 x 8J ET40\nLocal collection only - East Finchley, London N2.\n07946577374.",
+      "categories": [
+        "wheels"
       ]
     },
     {
@@ -1162,7 +1272,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1485672400384075",
-      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.84726-6/933845535_1951491529558658_6956028990130364953_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=fee228&_nc_ohc=OuQPCtoDYpsQ7kNvwFH2Uiw&_nc_oc=AdqpuyUSSNLEiNQ3p9K5UhVo8ieD7y20NLSJWKEzPPIxRWYr-Zla5jMJuE2i0eJcQbFBLYZvEwF-TAay3lnegk4g&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=EobLh9fg_5-JGQ-M5IPEUA&oh=00_AQWB6BQckn_TifX68kgsshfIRwPzrAQvyWM-_WIuokI-aQ&oe=6B265204",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/933845535_1951491529558658_6956028990130364953_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=fee228&_nc_ohc=OuQPCtoDYpsQ7kNvwFfnFm9&_nc_oc=AdqpKwjOOEa04hM5dze4lAs7AMS5DZ_Zv2lkrFQDD6_OCK1PLBokhxC9HUiC_bkhWLnSefV5Z1YyXWaWnC64U7CL&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=Teawvcvupp4Er2I2NsNs9g&oh=00_AQWco7mWjbj0roj9BaiQhkEn7nDv5xkSMwh7TI2OJdh_CQ&oe=6B26FAC4",
       "description": "Specs:\n• Model: Compomotive MO5 (MO1460)\n• Size: 14\" x 6J\n• Offset: ET49\n• PCD: 4x100 (4-stud)\n• Quantity: 6 wheels (full set of 4 plus 2 matching spares)\nCondition & Tyres:\nGenuine motorsport wheels in used competition condition. Structurally straight and solid, though cosmetically tired with paint chips, flaking, and brake dust—they would really benefit from a full re-powder coat to look their best (see photos). Currently fitted with 6 old track tyres (4 matching Toyo Proxes R888 semi-slicks plus 2 directional semi-slicks—see tread photo), which are old and included as-is/for rim protection ",
       "categories": [
         "wheels"
@@ -1184,7 +1294,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1176899818322573",
-      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.84726-6/939744397_1692763142308203_8729864338959952670_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=fee228&_nc_ohc=pJUmQ7ntv6QQ7kNvwF2Nrfl&_nc_oc=AdqB3RWyQXHQLUOUs6B_68FlAFxA4NHTHHriTGT0ax_pO5mj4O92Q175K-V0_7IQWgppMlEt3CwSWP7Gyzs304j6&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=e87DIVAeHrPaePBch-byew&oh=00_AQXkkmCQOKJvPT-hURW4feM1aQ58E389_hJJJFVTVUT52g&oe=6B2640F0",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/939744397_1692763142308203_8729864338959952670_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=fee228&_nc_ohc=pJUmQ7ntv6QQ7kNvwGWc039&_nc_oc=Adpj2g4pbbie6HjfyjFxCWtyA2drYgR29fTCHD0RLA8_SKB8N2aLQubsE8Rm7CJtxYzPNBVnBvc7R75PwRATrYls&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=0xwH1KSTI47BwAXfDHQoWw&oh=00_AQUYGhsv1G1pISDFbESo2wbfMLuYoFaeZTzWRcr95yFZ2w&oe=6B26E9B0",
       "description": "Mazda mx5 mk1/2/2.5 hardtop \n\nIn black \n\nSeals are good \n\nLatch is good \n\nHeated rear screen \n\nOverall good condition\n\nSmall paint mark on front edge but not on the main top \n\nCollection from Manchester m13\n\n£700 or nearest offer",
       "categories": [
         "hardtops"
@@ -1206,7 +1316,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1694962052231892",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.84726-6/939740365_1528948539048562_1632918184776891563_n.jpg?stp=c66.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=fee228&_nc_ohc=A4kcILarPsIQ7kNvwEWu-Ph&_nc_oc=AdrDoPPSpdKyk5HGnWgevC2YouorfbbilpSMLZd5tImuzr8mjZ1w3Kf8XjGFHbFF0_SDtY12d74rjST_eUkdfNvb&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=s4exfOYrR5qc4reqNkBNSg&oh=00_AQWgDj54JAvnwuS0Y8X8DSPurad5Y9SVA02_-MAdZhvw3Q&oe=6B265191",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/939740365_1528948539048562_1632918184776891563_n.jpg?stp=c66.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=fee228&_nc_ohc=A4kcILarPsIQ7kNvwFapKh6&_nc_oc=Ado3HcaRCO7B5yjLNw-GE04_l1_O6FUAFTwTHG8An1V53TemFYGaGOaJiF2LrNhi5mCJDhjZykeQwrIbGyGguBJ2&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=E294wVve_PgaEygxTbJbTw&oh=00_AQVXspby7qPXoS3iVwHfoKsUmx0aB_VA2-pshej0QT9yaQ&oe=6B26FA51",
       "description": "Mk1 mx5 suspension in bad condition. Could be useful for someone needing the top mounts. Collection from NG20",
       "categories": [
         "suspension-brakes"
@@ -1228,76 +1338,32 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1149344977886791",
-      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.84726-6/961467188_1443784254502434_6112909416237989487_n.jpg?stp=c66.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=fee228&_nc_ohc=Xhvbpi_Aa1EQ7kNvwH1Prxg&_nc_oc=AdqelKcxnoap4-wZeLJ-0LaA2HgMJ4PlxTtp6wIp1D8Bc0f8O9hqMKcV4iea2ZUXS3sCzvYYqeg1CYDGKq_QoVv7&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=CAWW1flxt1NF5KHTYjeFuQ&oh=00_AQXapFgh0dtoocaQq-cUIgJ8tlgJYkmffWVye_FszQfNjg&oe=6B264B30",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/961467188_1443784254502434_6112909416237989487_n.jpg?stp=c66.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=fee228&_nc_ohc=Xhvbpi_Aa1EQ7kNvwGds_xe&_nc_oc=AdpXcYF0PpcfK3h10Y2e6MpICQYHSIW7-zmdZLccOhwmKq0wW00O29O39zD43iwu1l9ZBJovjylrVtqNrE0EhsyT&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=yj1GrWe0r_6H1lWvv3rYGg&oh=00_AQW5TyjhQL0mzaYo4rwjatQku10d-RxyVmU3Umqr-H__uw&oe=6B26F3F0",
       "description": "Off my 1993 eunos roadster. In good working condition. Collection from NG20 ",
       "categories": [
         "lighting"
       ]
     },
     {
-      "id": "1723213409396227",
-      "category": "mk3-cars",
-      "title": "2006 Mazda MX-5",
-      "price_gbp": 1700.0,
-      "price_text": "£1,700",
-      "location": "Manchester, Lancashire",
-      "distance": "280 km",
-      "condition": "Used",
-      "year": 2006,
-      "mileage": "139K km",
-      "transmission": "manual",
-      "listed_at": "2026-12-13T23:12:18.000Z",
-      "first_seen_at": "2026-12-14T23:20:33Z",
+      "id": "1175784875030511",
+      "category": "lighting",
+      "title": "Mk1 mx5 hazard and headlight button",
+      "price_gbp": 10.0,
+      "price_text": "£10",
+      "location": "Mansfield, Nottinghamshire",
+      "distance": "320 km",
+      "condition": "Used – Good",
+      "year": null,
+      "mileage": null,
+      "transmission": null,
+      "listed_at": "2026-12-13T23:08:58.000Z",
+      "first_seen_at": "2026-12-15T10:50:52Z",
       "status": "Available",
-      "url": "https://www.facebook.com/marketplace/item/1723213409396227",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-6/928195256_29892358270376818_5312956697065529177_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=015a3b&_nc_ohc=DsOLRyGowX4Q7kNvwEjIhyP&_nc_oc=Adr17YyzLAFKPTyf1FBNGhisVSjG3_BldinxDC_swEOG2WbOhVry7QOX7pV7G1NWglx5vlkBOvtoS_eN1Psinzzn&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&_nc_gid=3DiVbaCGkvHHygj1qD7R3w&oh=00_AQU2j48voGxqoapS0dcd-EPEaoSk5V7q8bn43oxKiNWEJQ&oe=6B264931",
-      "description": "Christmas gift for mx5/miata lovers \nMazda mx5 \n2006 \n1.8L\nFresh Mot\nGreat on fuel and practical in cold weather cause it has heated seats and climate control AC in working condition. \nNo corrosion, undersealed\nAftermarket air intake\nRuns and drives great \nFeel free to contact for more info. ",
+      "url": "https://www.facebook.com/marketplace/item/1175784875030511",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/938634312_1190337013440725_3729936776149858490_n.jpg?stp=c0.66.403.403a_dst-jpg_p403x403_tt6&_nc_cat=111&ccb=1-7&_nc_sid=fee228&_nc_ohc=ENmWYX9XblkQ7kNvwFrEMPs&_nc_oc=AdpIvrejS6f5sy-zezmtwiVhgkrUHTKsDKfTc2VgOgVWTYaxwJB3oE_K4M5STiXaOmrsX-qo2BRNLPYvibPXEYa6&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=yj1GrWe0r_6H1lWvv3rYGg&oh=00_AQUWQ-abYb52Lo1JY3a5frx6WTaqh6LOqLPDVyC78uwpvA&oe=6B26ECC7",
+      "description": "Works as it should ",
       "categories": [
-        "mk3-cars"
-      ]
-    },
-    {
-      "id": "2365042341006292",
-      "category": "mk3-cars",
-      "title": "2006 Mazda MX-5",
-      "price_gbp": 4500.0,
-      "price_text": "£4,500",
-      "location": "Horley, Surrey",
-      "distance": "560 km",
-      "condition": "Used",
-      "year": 2006,
-      "mileage": "106K km",
-      "transmission": "manual",
-      "listed_at": "2026-12-13T22:42:36.000Z",
-      "first_seen_at": "2026-12-14T23:20:33Z",
-      "status": "Available",
-      "url": "https://www.facebook.com/marketplace/item/2365042341006292",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/929318631_40656021704013240_5730497963155294420_n.jpg?stp=c341.0.1366.1366a_dst-jpg_s403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=015a3b&_nc_ohc=YTmi7BewyO4Q7kNvwH7Y30j&_nc_oc=AdpPz-t7VplffD2tDN_UqkJQRzPBVWu04ZRPtyxHlpsiCmwqLliDBnSD-ssWjKIzokJsTYDNTq08v5R_pM6rm9G4&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&_nc_gid=3DiVbaCGkvHHygj1qD7R3w&oh=00_AQX27ddYs-H_Wg5K2Vv9Ee7OO2faK24DFGtCc6UppjiClQ&oe=6B264B1C",
-      "description": "Mazda MX5 2006 NC 2.0  5 speed with LSD \n\nWinning blue, option pack, heated seats + LSD\n\n106200 miles \n\nV5C present, 2 keys\n\nUpgraded parts as follows:\n\nMTEC drilled and grooved front discs\n\nPBS protrack front brake pads\n\nBrembo pads at the rear\n\nMotul RBF660 \n\nTein street advance Z coilovers\n\nAccelera 651 tyres all 4 corners. Roughly 2k miles \n\nFast road/track Alignment\n\nDirenza hub centric 15mm spacers all round \n\nRecent service using Millers NT+ 5w40 oil\n\nK&N high flow oil filter\n\nPiper cross panel air filter\n\nUpgraded intake elbow\n\nNGK iridium spark plugs\n\nLSD and gearbox fluid change \n\nCo",
-      "categories": [
-        "mk3-cars"
-      ]
-    },
-    {
-      "id": "2242575229694593",
-      "category": "mk3-cars",
-      "title": "2006 Mazda MX-5",
-      "price_gbp": 4895.0,
-      "price_text": "£4,895",
-      "location": "Pontefract, West Yorkshire",
-      "distance": "270 km",
-      "condition": "Used",
-      "year": 2006,
-      "mileage": "43K km",
-      "transmission": "manual",
-      "listed_at": "2026-12-13T21:42:39.000Z",
-      "first_seen_at": "2026-12-14T23:20:33Z",
-      "status": "Available",
-      "url": "https://www.facebook.com/marketplace/item/2242575229694593",
-      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/936938982_2258965174683157_2568729769013908758_n.jpg?stp=c0.169.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=015a3b&_nc_ohc=KzX665imWfoQ7kNvwEC2ZMq&_nc_oc=AdqZzxZrKaGc2ig36EYX2pj_XfZ0NNudWCmzr43qTfITun4retxKx3J6tp62R6S1gaabx9Gtf-9bHKbDskRcQzOS&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&_nc_gid=3DiVbaCGkvHHygj1qD7R3w&oh=00_AQXbyhXQsWVQFjx22Mnc_ii1D82ESy5S0C2Te2gSP2FozA&oe=6B265557",
-      "description": "- 2006 Mazda MX-5 2.0 6-Manual LSD\n\n- Here I have a very loved and very low mileage MX-5 Sport! The car is in great condition, runs like a dream and hasn’t problems at all. \n\n- Clearly a well cherished weekend / summer car with an amazingly low 44,000 miles!\n\n- Cheapest on the Net for the mileage and condition, let alone it being the rare 2.0 and LSD!\n\n- Full Year MOT - 03/12/2027 No Advisories!\n- Full Service History ✅ \n- Only 1 Previous Owner! ✅ \n\n- Fully Rust Treated and Undersealed! ✅ \n- All 4 New Brake Discs\n- All 4 New Brake Pads\n- All 4 New Tires\n\n- Fully specced out \n- Full folder of p",
-      "categories": [
-        "mk3-cars"
+        "lighting"
       ]
     },
     {
@@ -1316,7 +1382,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1172974341762222",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.84726-6/936170091_2915715922143711_8014444811489559088_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=fee228&_nc_ohc=P-8owtdZpKEQ7kNvwF93QEB&_nc_oc=Adp3DCmxO-q1o_pDSLPc2dx9FZxVvU0lLxykDCFKihCfMqIWuBn7EjqxX4OjAHuzNstSOSrIS2_Mqj3VsEi7ej-E&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=wGvCDD5AuFWiJV09pdUi_g&oh=00_AQWb6OZU-kFDGS72gVgZUblCCdR0iMaklQKEwvnqXNrVLg&oe=6B2643C3",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/936170091_2915715922143711_8014444811489559088_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=fee228&_nc_ohc=P-8owtdZpKEQ7kNvwF1SxEW&_nc_oc=AdpfrcCZPDujiG3MWMleKFADUbql1nB4gPos9V-K253x4myDvKs6vXyUtUaCtJ_JBew0jMmdJpfx1NWGuEhbkwqh&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=RgtndSLB_9NrxSl0bL9OqA&oh=00_AQW747vp2yLQq9XWaXw0Y339Kw0fqyP6dw5RUCjQ7hIj2g&oe=6B26EC83",
       "description": "Okay condition, removed for aftermarket exhaust. One stud is broken and will need getting rid off and but and bolting.\n\n£30",
       "categories": [
         "exhausts"
@@ -1338,7 +1404,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1461438716149579",
-      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/938076694_2342418833209635_456932663487496088_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=015a3b&_nc_ohc=ifYNmG9OktYQ7kNvwGZVFQ7&_nc_oc=AdoKG8QH8e8LbGJq4neEnD27KWhr7k5pmRrc0gVfTKT_3AQj9VMabE37AKyIbuerKpl26Bt2qvaMUj8rtXAZak3g&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&_nc_gid=ChS4VD5CwXqfHxi0E_cR6w&oh=00_AQU8KPljvtVxtvEiSBzCa2RVLocISYrz6P5KtUCrzHECcQ&oe=6B266635",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/938076694_2342418833209635_456932663487496088_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=015a3b&_nc_ohc=ifYNmG9OktYQ7kNvwH2CcFb&_nc_oc=AdquWSny2X9cUi0vshYSJj-FKqdtUCihDWLU2oyW_N2kQcXSlQivdlDbwBvDFACxtXW6SQ8OPnhY2GLmIY15Z3ZX&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=v_zLMgF5czMpWVg60K8fNA&oh=00_AQUOuJQJMZPky06plMVvCTMnsRZLqVoOTHAcwkzKsdbICQ&oe=6B26D6B5",
       "description": "1993 Mazda MX-5 Mk1 1.6 – Project Car / Spares or Repairs. \nCondition and faults:\n\n● Engine turns over and starts first time.\n\n● Clutch is not working.\n\n● Clutch pedal is bent.\n\n● One wing mirror is smashed off.\n\n● A decent amount of rust present.\n\n● Will require work and restoration.\n\nPlease be aware that this is a project car and is being sold in its current condition. It is not ready to drive away due to the clutch fault and other issues.\n\nIdeal for an MX-5 enthusiast, someone looking for a restoration project, or a buyer wanting parts.",
       "categories": [
         "mk1-cars"
@@ -1350,7 +1416,7 @@
       "title": "GIOVANNI 15X7J ET28 4X100 ALLOY WHEELS",
       "price_gbp": 275.0,
       "price_text": "£275",
-      "location": "Rugby, Warwickshire",
+      "location": "Rugby",
       "distance": "410 km",
       "condition": "Used – Good",
       "year": null,
@@ -1360,32 +1426,10 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1126483700225462",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.84726-6/939671181_1020239134477875_8133550769649952741_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=fee228&_nc_ohc=ggY3DOWemMQQ7kNvwGTXS2q&_nc_oc=AdptXQ5Yr5Kt6hVwaoDYiLNODDLk9g3urYxcYalCsGjpccg4Qjfa3Y5ftcKr-VWo19LDy7sp775hJCf6Jf3YXaAt&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=EobLh9fg_5-JGQ-M5IPEUA&oh=00_AQXbw4jYjpV94E_0wOWvyKftAJ3_1gN_zJlz9k9by_p-1Q&oe=6B266F35",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/939671181_1020239134477875_8133550769649952741_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=fee228&_nc_ohc=ggY3DOWemMQQ7kNvwH_WxXF&_nc_oc=AdrQadkanrdBrJvBNIyR3Vh6fVgTKZEaEH5j3REM3MvK_HuUO0Z5MSgeIMuqu2-Ox9wB5zfoo9aAMtqIvL2-BcuP&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=Teawvcvupp4Er2I2NsNs9g&oh=00_AQXss3-G1VJYzD2JEe3mm4TjqDty-2F_D05gBt140EoiYQ&oe=6B26DFB5",
       "description": "Rare Giovanni Cantoni 15x7 alloys \n\nGIOVANNI CANTONI RARE 15X7 4X100 ET28 ALLOY WHEELS BLACK\nTYRES ARE DONE NEED REPLACING  ONLY 3 CENTER CAPS BUT CAN BE FOUND ON EBAY \n\n£275",
       "categories": [
         "wheels"
-      ]
-    },
-    {
-      "id": "2430515151106711",
-      "category": "mk2-cars",
-      "title": "1999 Mazda MX-5",
-      "price_gbp": 9000.0,
-      "price_text": "£9,000",
-      "location": "Augher, County Tyrone",
-      "distance": "300 km",
-      "condition": "Used",
-      "year": 1999,
-      "mileage": "90K km",
-      "transmission": "manual",
-      "listed_at": "2026-12-13T20:40:33.000Z",
-      "first_seen_at": "2026-12-14T23:20:33Z",
-      "status": "Available",
-      "url": "https://www.facebook.com/marketplace/item/2430515151106711",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-6/928233087_4373641159593340_3408463795004228342_n.jpg?stp=c0.169.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=015a3b&_nc_ohc=1YLhuN3HEmEQ7kNvwFfM4Ux&_nc_oc=Adrd2sZ31hgeer6K0yvkksoIRunXPSnIZuPotPdD8RFLQ-xOSbYjjw2_knwm0F2p66Ns8obX-2_0pLCPP7cDQuBq&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&_nc_gid=tZNjAiRt7xaoEtmXt3KKaw&oh=00_AQXpMD4Rul4a1wgQjvAj8PSOwqPYVHtnnpGdnnlw9ARv1w&oe=6B266284",
-      "description": "Rare black Ferrari 250 GTO replica, based on a Mazda MX-5, combining classic Italian sports car styling with reliable Mazda mechanicals.\n\nThese particular kits are no longer being manufactured.\n\nA real head-turner wherever it goes and certainly something different on the road.\n\nSpecification:\n\n* Mazda MX5 tribute 250\n* 90,000 miles\n* Full 12 months’ MOT – just passed\n* Cloth seats\n* Power steering\n* Central locking\n* Minilite-style alloy wheels\n* Twin exhaust\n* Italian racing stripe\n\nThe paintwork isn’t perfect and has some age-related imperfections, but the car presents well overall and going",
-      "categories": [
-        "mk2-cars"
       ]
     },
     {
@@ -1404,32 +1448,32 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1887820865567705",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.84726-6/935958469_1043443018067830_8314780770020661477_n.jpg?stp=c0.235.403.403a_dst-jpg_p403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=fee228&_nc_ohc=o5pKP1S19V0Q7kNvwGVhprj&_nc_oc=AdqyeYxRfWpVx_I97hlYbIh5gqiLcNM0lIjW2_K03yEy_MoimkFLBWRuHq7Entyi52iIuIZHazwk7s3zCQ5PosBu&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=EobLh9fg_5-JGQ-M5IPEUA&oh=00_AQWjwu4L0ZH_RRUwy7p4NwiIQsjE1T1LeItnkoG-BPAOow&oe=6B263F01",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/935958469_1043443018067830_8314780770020661477_n.jpg?stp=c0.235.403.403a_dst-jpg_p403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=fee228&_nc_ohc=o5pKP1S19V0Q7kNvwFhdd4i&_nc_oc=AdrvAHzTp9GLYpIS_gSRn3cy3WEdoRnE5hPeQI5CQI5isQjf0gjBXwloRkQdKgii3UC_IBv8t2Hp90VwHK2wwEjp&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=Teawvcvupp4Er2I2NsNs9g&oh=00_AQXpBzN5BG2m8S7ALHuw7TQfJHoi7XseN34YgmAbPt2v-w&oe=6B26E7C1",
       "description": "This set of 4 14 inch alloy wheels, suitable for MX5 mk1/2/2.5 models from 1989 to 2005, includes a 185/60 tyre width. Perfect for enhancing the look and performance of your vehicle, these wheels offer a stylish and durable option for upgrading your car's appearance. Made specifically for these reliable and iconic models, this set of alloy wheels is a great choice for anyone looking to improve their vehicle's overall aesthetic and functionality.\nCOLLECTION ONLY",
       "categories": [
         "wheels"
       ]
     },
     {
-      "id": "1195253306395133",
-      "category": "mk2-cars",
-      "title": "2002 Mazda MX-5",
-      "price_gbp": 895.0,
-      "price_text": "£895",
-      "location": "Bracknell, Berkshire",
-      "distance": "520 km",
-      "condition": "Used",
-      "year": 2002,
-      "mileage": "120K km",
-      "transmission": "manual",
-      "listed_at": "2026-12-13T19:14:14.000Z",
-      "first_seen_at": "2026-12-14T23:20:33Z",
+      "id": "2001974464301396",
+      "category": "interior",
+      "title": "Mx5 cloth passenger seat",
+      "price_gbp": null,
+      "price_text": "FREE",
+      "location": "Bournemouth, Dorset",
+      "distance": "580 km",
+      "condition": "Used – Good",
+      "year": null,
+      "mileage": null,
+      "transmission": null,
+      "listed_at": "2026-12-13T20:04:16.000Z",
+      "first_seen_at": "2026-12-15T08:47:35Z",
       "status": "Available",
-      "url": "https://www.facebook.com/marketplace/item/1195253306395133",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/936037780_1861917151621890_8430870318518525092_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=015a3b&_nc_ohc=I4IRnkT8QmcQ7kNvwGrS7bK&_nc_oc=AdpcLJwEwaA2ZgPxQvUqJNLHvmSMmEbsIXsXvYT_OC6FRNEA-VEwMv_6XxDR3lwQUkP9Ip574Rc0YzWvCBvoyN1F&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&_nc_gid=tZNjAiRt7xaoEtmXt3KKaw&oh=00_AQWR5EB94n84_NnukqgVOTAYirguL4gBPLb2YyBztpD-RA&oe=6B265984",
-      "description": "Mx5 drift practice car\nDone me really well and never let me down\nBit dinged up but ideal car to get into drifting\n\n    Engine runs well and has had the cambelt done around 500 miles ago, so it’s practically brand new, along with the auxiliary belts and crankshaft pulley, 120k miles roughly I’ll have to check\n\nParts\nDestroy or die modded hubs\nRaceland coilovers \nMishimoto aly rad\nHks intake\n4-2-1 mani\nStreight through exhaust with small box\nHalf cage\nMotor drive bucket seat on dod mounts\nKode wheel\nAnd a Bluetooth radio so you can listen to choons while skidding🤝\n\nWill easily break for more in ",
+      "url": "https://www.facebook.com/marketplace/item/2001974464301396",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/936037567_3774480509385364_3350272901044056660_n.jpg?stp=c0.66.403.403a_dst-jpg_p403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=fee228&_nc_ohc=_2me1CtBOcUQ7kNvwHCRbpy&_nc_oc=Adrb2y0i4gaMElB74txBgpBAq89okvvkmf8sQgDeATGg0osz3w6yUvjp4HYt3N6hqe2P5iKAIAsUzww-YftpVioT&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=5VTtgyyFLmTOPX9aWuUSxA&oh=00_AQW3hCgTxiys86RrGbbmIy9V1AM5HEfpC_B1NjE3Xg6cqg&oe=6B26DCEB",
+      "description": "Passenger seat only. \n\nCindition is fairly decent. \n\nDoes not have the rails. \n\nBut will come with the bolts required to put rails on. (4 zinc bolts + 2 side bolts for the seatbelt support) \n\nCame out of my Na Miata. But pretty sure these are from a mk2. \n\nFree but Collection only Bournemouth",
       "categories": [
-        "mk2-cars"
+        "interior"
       ]
     },
     {
@@ -1448,32 +1492,10 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1847807086459653",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.84726-6/937322226_1425383059393276_816920153271940638_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=fee228&_nc_ohc=f0i3u-fqEpYQ7kNvwGCqZ2S&_nc_oc=AdpWGayV_ADWkeNFOsCYgsYqz18eRC_elmCQ9KpqDBKk1S-FCipfL5d5CeJg5oKd88I7MlEuEPPy0A6jA_tPCfdG&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=EobLh9fg_5-JGQ-M5IPEUA&oh=00_AQUhzkfox0htR8DojlqSRcLlUtefW_gwvA9T-HEE3te5rQ&oe=6B265A85",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/937322226_1425383059393276_816920153271940638_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=fee228&_nc_ohc=UOItJrDE3IIQ7kNvwF8YOxH&_nc_oc=Adou2DGdYptCCtf5D7ej948WUayJog1Wyc3o-nwqGKNP6W2bKas_Qkycfed2Rx1GjzYm59T-9EJ7m5eflbk1ewjh&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=Teawvcvupp4Er2I2NsNs9g&oh=00_AQX7jVamepx1t1M6ZId-qSozJMvNlr3FS5j8VJ71VwhABg&oe=6B270345",
       "description": "Mini wheels. 4x100. 16 inch wheels. Two tyres are good. Two tyres are ok. Will require changing soon",
       "categories": [
         "wheels"
-      ]
-    },
-    {
-      "id": "1626863212802729",
-      "category": "mk2-cars",
-      "title": "1999 Mazda MX-5",
-      "price_gbp": 4995.0,
-      "price_text": "£4,995",
-      "location": "Hitchin, Hertfordshire",
-      "distance": "490 km",
-      "condition": "Used",
-      "year": 1999,
-      "mileage": "84K km",
-      "transmission": "manual",
-      "listed_at": "2026-12-13T18:43:44.000Z",
-      "first_seen_at": "2026-12-14T23:20:33Z",
-      "status": "Available",
-      "url": "https://www.facebook.com/marketplace/item/1626863212802729",
-      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/933597929_1168810712807522_9183535255430587309_n.jpg?stp=c0.169.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=015a3b&_nc_ohc=IpHplP3VDUwQ7kNvwFGf3YA&_nc_oc=AdpRH2Mm_mcyGB_S76O73c6DEsilGnE5jBQp6Rhg71FJ0wAXlkq8Z2CYO-D8L0EvRX3d2RvXR4YuLJa1G77jhvW_&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&_nc_gid=tZNjAiRt7xaoEtmXt3KKaw&oh=00_AQWO_kInTcq-SJnSR0mjvHEZ7MmxoQ-6YKDIqJ26ENAwrw&oe=6B263EBB",
-      "description": "1999 Mazda MX-5 Mk2 1.8L Manual – Low Mileage & Long MOT\n\nSelling my classic Mazda MX-5, finished in dark green with a beige soft-top convertible roof and matching interior.\n\nAn iconic Japanese sports car, perfect for summer drives, weekend cruising or classic car enthusiasts.\n\nVehicle details:\n\n* Year: 1999\n* Engine: 1.8L (1840cc)\n* Mileage: 84,632 miles\n* Transmission: Manual\n* Fuel: Petrol\n* MOT valid until 21 August 2027\n* Rear-wheel drive\n* Two-seater\n* Beige soft-top roof\n* No hardtop included\n* No known mechanical issues\n\nRelatively low mileage for its age, with plenty of character and ",
-      "categories": [
-        "mk2-cars"
       ]
     },
     {
@@ -1492,7 +1514,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1488107126767960",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.84726-6/939720874_1166252922958494_3569297416394498257_n.jpg?stp=c66.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=fee228&_nc_ohc=TyPPUsVm8DwQ7kNvwFJvQH-&_nc_oc=Adq3iuNLL4Zic56rkvg_C6czuIknLmrZhcxu8_dh8STTxQyTiW-qDnoX3vavMVG84I0oSHudcXFzz5Sf_hqyiEUD&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=UzaTW17om2W1g5esmYcF1A&oh=00_AQUnOM2QBxyg8bm0L_-k0tlMQE2ZxGx2_3dztmhuoC9tXA&oe=6B264A26",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/939720874_1166252922958494_3569297416394498257_n.jpg?stp=c66.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=fee228&_nc_ohc=TyPPUsVm8DwQ7kNvwEpNyze&_nc_oc=Adr6RXR4EyKA2k56jvCoNiTtsua0K41e9V4XKS05N14xqLdzto7oK3sRKbdiPxg4GwrsZbq7-EPKSPpyC0GCdVIp&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=VUiZu0pELZ8HazRercA1GA&oh=00_AQWDOcW9nE5Yi8-rmYr5qaiqeCC-TFvZXZYZM7BytJV_VQ&oe=6B26F2E6",
       "description": "1.8 supercharged mx5 for breaking.\n\nMk1 1.8 engine £300\n\nJackson mp45 supercharger, dual throttle bodies, with Jackson racing 4-2-1 manifold, all boost pipes and intercooler. £1500\n\nFlyin’ Miata Dual exit exhaust £250\n\nGV Rear panel and LED lights £300\n\nHardtop £450\n\nMegan racing coilovers £350\n\nVented headlight cover £50\n\nMomo steering wheel £80\n\nMk2 leather seats £100\n\nTorsen diff £450\n\nAnything else please ask thanks",
       "categories": [
         "breaking"
@@ -1501,7 +1523,7 @@
     {
       "id": "1439790814590973",
       "category": "wheels",
-      "title": "Motocross Wheels & Tyres — Michelin StarCross 5 / Dunlop Geomax MX12 — 19\" Front / 16\" Rear",
+      "title": "Motocross Wheels & Tyres — Michelin StarCross 5 / Dunlop Geomax MX12 — 17” Front / 14”Rear",
       "price_gbp": 200.0,
       "price_text": "£200",
       "location": "Oldham, Lancashire",
@@ -1514,8 +1536,8 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1439790814590973",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.84726-6/937525541_1816076402802824_9197116522145602788_n.jpg?stp=c0.66.403.403a_dst-jpg_p403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=fee228&_nc_ohc=mErmG_HSuqkQ7kNvwHiQ82q&_nc_oc=AdqURYH52l-u1BM7b9JLPvHVlxW4T_OQjPacryhITeCYrtXIaapymrPnoz3-5x5MMRSkZ5EDeVHIXp2m5lLbh7vB&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=EobLh9fg_5-JGQ-M5IPEUA&oh=00_AQUXS1EgfAvUs-A2QciX2CcZVQpp_ErgWTeyODClGm4x2w&oe=6B264359",
-      "description": "Front wheel — Michelin StarCross 5 Soft 70/100‑19\nRear wheel — Dunlop Geomax MX12 90/100‑16 with brake disc\nSpare tyre — Michelin StarCross 5 Soft 90/100‑16\nGood used condition, plenty of tread left. Ready to fit. ",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/937525541_1816076402802824_9197116522145602788_n.jpg?stp=c0.66.403.403a_dst-jpg_p403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=fee228&_nc_ohc=mErmG_HSuqkQ7kNvwFGv__F&_nc_oc=Adqgkl89VN_4Jn_LtJirO5_7SXWlGuQxypne4d45OyLmX4Xe7UFzKO6poQuPdnEJu5kbow7PTak0hbvstH0Xzm5Y&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=Teawvcvupp4Er2I2NsNs9g&oh=00_AQWH2qmXw_gv_PVLPVHr43ihgIQXD4ajBkKI1uG3ptrJMA&oe=6B26EC19",
+      "description": "Front wheel — Michelin StarCross 5 Soft 70/100‑17\nRear wheel — Dunlop Geomax MX12 90/100‑14 with brake disc\nSpare tyre — Michelin StarCross 5 Soft 90/100‑14\nGood used condition, plenty of tread left. Ready to fit. \nThey came off a KTM 85. 2021",
       "categories": [
         "wheels"
       ]
@@ -1536,32 +1558,10 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1738221517885464",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.84726-6/936038142_1858956881799033_9212713320052088973_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=fee228&_nc_ohc=0R8L6W4CiykQ7kNvwFocD8c&_nc_oc=AdrjeYyk_RQ59znI3iF5rhVmChWlRAt1hbqKXABLQiD3hQdaJUT5asiQYvY0NzOKHNhsThY3yxqY_bTcJkMW458U&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=d8oTuT-GLjbcBXjk2nekvA&oh=00_AQVBxeRwKIVVXfhLB2tCcOgp_5V7TRa2ykscXfluNlI5IA&oe=6B263DB2",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/936038142_1858956881799033_9212713320052088973_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=fee228&_nc_ohc=0R8L6W4CiykQ7kNvwHMK5iM&_nc_oc=AdpkMges-gcMWV7HWeeWZA9799_nOtVH_htcl4pace2N26NZx0Jk9cHs9ylu81AmQP9sN19KsIefNMrlZMaCZAdm&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=5VTtgyyFLmTOPX9aWuUSxA&oh=00_AQVTURg80JLSDDvK_17uiAPzTohoeqX4OtyS9kuk4sZDZg&oe=6B26E672",
       "description": "Mk1/2 mx5 tombstone seats \n\nBlue \n\nCollection ashburton ",
       "categories": [
         "interior"
-      ]
-    },
-    {
-      "id": "1518365766921490",
-      "category": "mk2-cars",
-      "title": "2001 Mazda MX-5",
-      "price_gbp": 2300.0,
-      "price_text": "£2,300",
-      "location": "Camberley, Surrey",
-      "distance": "530 km",
-      "condition": "Used",
-      "year": 2001,
-      "mileage": "115K km",
-      "transmission": "automatic",
-      "listed_at": "2026-12-13T17:47:16.000Z",
-      "first_seen_at": "2026-12-14T23:20:33Z",
-      "status": "Available",
-      "url": "https://www.facebook.com/marketplace/item/1518365766921490",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/931576259_29966732546265087_835232852858756808_n.jpg?stp=c0.169.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=015a3b&_nc_ohc=xcT05m6hH8YQ7kNvwGfreD-&_nc_oc=AdrCTmYwHaYOPIBlLX9X-m5DLBA6BHWrmA5PDpft_C-xII3_wKs6R4KqQ0tMu-C5CJqXp9OdCCA-yF3t6G-8uH4X&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&_nc_gid=tZNjAiRt7xaoEtmXt3KKaw&oh=00_AQVkszkmVPvQEstv34KAzReMMq-BomRJboFe3M8pCIo43A&oe=6B2650CD",
-      "description": "Mazda MX5 automatic, 1.8 in crystal blue. UK car. NEW MOT. Leather seats, good mohair roof. 2 keys. Selling as it’s not getting used. Treat yourself for Christmas. In Frimley Green. ",
-      "categories": [
-        "mk2-cars"
       ]
     },
     {
@@ -1580,7 +1580,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1181045677801762",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.84726-6/934416001_2244557106124517_7144910209953670992_n.jpg?stp=c0.236.403.403a_dst-jpg_p403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=fee228&_nc_ohc=vP137vormaEQ7kNvwEJ9DuG&_nc_oc=Adpq2HL3XB9sE34Bo1Dp8dSFfYGlgJ8hvNwndc8oWSBTC2zIHafkfXVPTCAOwRWoklLbGmN0KyGN91APPzMLLSaE&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=EobLh9fg_5-JGQ-M5IPEUA&oh=00_AQUuGRcBlIS3YJQcCwYmiVArEp0uyRjVwmYpWxAsbBgKhg&oe=6B266729",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/934416001_2244557106124517_7144910209953670992_n.jpg?stp=c0.236.403.403a_dst-jpg_p403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=fee228&_nc_ohc=vP137vormaEQ7kNvwHNLfSI&_nc_oc=AdobNtT3kY4x-baFizUx3AUIcImP-tgMSvzx_i_NGC0ur6YmDQcAQ9yFgkZswTUtSGr0CQvMjMDHLpyuIXgRxKdU&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=Teawvcvupp4Er2I2NsNs9g&oh=00_AQXElVamOwejeHK9xvpgztHMB-r-bPbHROeZ1QUL4XJidw&oe=6B26D7A9",
       "description": "Selling 2 sets of wheels or for trade for a different set of 4x100 wheels\n\n1)1990s set of mk3 Astra wheels 4x100 good faces,all tyres basically new ,just missing centre caps\n2)set of fox 004 wheels,4x100,good faces XD scuff,2 new ish tyres other 2 still good tread, newly painted centre caps\n\nLooking offers for both sets or for trade(if more,money your way)",
       "categories": [
         "wheels"
@@ -1602,7 +1602,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2530605844133958",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.84726-6/937251394_1003550826163521_173688302599417615_n.jpg?stp=c0.235.403.403a_dst-jpg_p403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=fee228&_nc_ohc=bV-nP5gqY9MQ7kNvwGIRRWb&_nc_oc=AdplzPP4K52034XjZjehlRSj-Ldp0nhS5goEFoYbCx0o9SZaWj2fI6ipyXBxHNsNRoGc1m7FatPmNhwJxdbhal6E&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=EobLh9fg_5-JGQ-M5IPEUA&oh=00_AQU4mmnGKWPf6wAsgmgKXMAynxPzVgDBtEVQb_KaQ57glw&oe=6B266119",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/937251394_1003550826163521_173688302599417615_n.jpg?stp=c0.235.403.403a_dst-jpg_p403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=fee228&_nc_ohc=bV-nP5gqY9MQ7kNvwFC--92&_nc_oc=Ado2CmrSgb1xCkimNOfYdQViXyMFTeI4NF_Fz3qRZBepG4qwe0a6mwIq8iv2MyVZ35wYBf60DeTXBn6wiroQtU74&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=Teawvcvupp4Er2I2NsNs9g&oh=00_AQVylzfrsnRgg70Bt4cFs3_nQO9KW6Ft_ZSK3t6RYHjLYQ&oe=6B2709D9",
       "description": "Mx5 Mk1 Bronze alloy wheels with Toyo proxes tyres.\n\n4x100 \n195/55/R15 Toyo Tyres\n\nNot sure on the ET but see last picture for how they fit \n\nTyres have good amount of tread left does have a few arch rubbing marks not that bad.\n\nWell looked after see pictures does have a few small scratches\n\nNO SWAPS\n\nCollection only \nDE13 8PH",
       "categories": [
         "wheels"
@@ -1624,98 +1624,10 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/953643754379672",
-      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.84726-6/932672333_1716801349845536_5914731795767998247_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=fee228&_nc_ohc=F4YBGMFvflQQ7kNvwHMuceW&_nc_oc=AdodLJMa3ncQvcMJplGq50EtSLxkI-8_Ytwaql_LP6vTxpoWn___u2ftCKkaTunm-X-EoXIAaO9TMzZfHYTpVCPo&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=s4exfOYrR5qc4reqNkBNSg&oh=00_AQXJn6uUpi4PHIVs_nIAS9qAlVPdoOw5dMmEe7Kkk6MPVQ&oe=6B2649F0",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/932672333_1716801349845536_5914731795767998247_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=fee228&_nc_ohc=F4YBGMFvflQQ7kNvwFGfQbF&_nc_oc=AdosHASUVpIklC80yMscmZses65asQaEIDOHAH0PaalJMNw7A2ql5D9HbaPQ0n6xsfI55ebjJPABXiQV9xwZqzN9&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=E294wVve_PgaEygxTbJbTw&oh=00_AQUJYghC7qIIyJTIsVee8Z5_gnxmmPk-VToMytnbzE3wkw&oe=6B26F2B0",
       "description": "Mx5 mk3 Vmaxx coilovers \n\nPurchased these a year back with the aim of refurbishing them and using them on my NC, however I no longer have the time for this and they have just been sat and now need to go \n\nI have refurbished one of them so far, I planned on stripping the rest and painting the springs \n\nI also purchased new rubber spring seats for the rears, one of these is installed and the other is included \n\nBargain price for some one who is willing to put in the effort \n\nCollection from Rothley LE7 7NG\n",
       "categories": [
         "suspension-brakes"
-      ]
-    },
-    {
-      "id": "2404350577005022",
-      "category": "wheels",
-      "title": "13 inch 4x100 Components Auto Wheels",
-      "price_gbp": 150.0,
-      "price_text": "£150",
-      "location": "York, North Yorkshire",
-      "distance": "250 km",
-      "condition": "Used – Good",
-      "year": null,
-      "mileage": null,
-      "transmission": null,
-      "listed_at": "2026-12-13T17:18:38.000Z",
-      "first_seen_at": "2026-12-14T23:20:33Z",
-      "status": "Available",
-      "url": "https://www.facebook.com/marketplace/item/2404350577005022",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.84726-6/939742460_3149181862094062_1036827258657282844_n.jpg?stp=c66.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=fee228&_nc_ohc=lnExDm1TTBQQ7kNvwHNgs1a&_nc_oc=Adq6AWp-euM9UbpxXqArnIQMs3yEwgAhMtUfzOBcHhCJyF7A5maORbXvGKY3tgaKDZNuEpCMGv-JHIt80aN1wgNZ&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=EobLh9fg_5-JGQ-M5IPEUA&oh=00_AQWvFxO3IrxA3wK9HoUj0KmG4rZTf4qx8Cg3FvgQ4SMtxg&oe=6B267377",
-      "description": "Components Automotive Alloy wheels\nWheels have no damage or cracks. \n5.5 x13\n\n",
-      "categories": [
-        "wheels"
-      ]
-    },
-    {
-      "id": "1557633746179783",
-      "category": "wheels",
-      "title": "Rota gt3 4x100 15\" wheels for sale",
-      "price_gbp": 550.0,
-      "price_text": "£550",
-      "location": "Didcot, Oxfordshire",
-      "distance": "490 km",
-      "condition": "Used – Good",
-      "year": null,
-      "mileage": null,
-      "transmission": null,
-      "listed_at": "2026-12-13T16:19:17.000Z",
-      "first_seen_at": "2026-12-14T23:20:33Z",
-      "status": "Available",
-      "url": "https://www.facebook.com/marketplace/item/1557633746179783",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.84726-6/938402598_1157298080345966_7040475271683511380_n.jpg?stp=c0.234.403.403a_dst-jpg_p403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=fee228&_nc_ohc=I1IjEVE0k9AQ7kNvwHssnhI&_nc_oc=AdrvkR_W80DDr_QppoGKrqSnTc4bTcOp6eRpvcLx5XP7O_EDQu_a65BaVWO-an7yYfedQmyBpKQgnN_0Z6cLDHGZ&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=EobLh9fg_5-JGQ-M5IPEUA&oh=00_AQXyeSzcSW4E4N9hatj65GDvdAd7YmKBcPdVhRTAC7CLqA&oe=6B26661E",
-      "description": "Wheels are in great condition.\nTook them off the car as putting back to stock  \n\nSn-2r tyres all round with loads of tread  \nTyres are not very old so plenty of life left  \nWheel have no cracks no buckles and are all straight. \nSmall marks here and there but nothing major. \n\n£550",
-      "categories": [
-        "wheels"
-      ]
-    },
-    {
-      "id": "2305555870004558",
-      "category": "engines-gearboxes",
-      "title": "MX5 1.8 Exedy clutch, CC ultralight flywheel and Duraflex engine mounts BNIB",
-      "price_gbp": 500.0,
-      "price_text": "£500",
-      "location": "Hook, Hampshire",
-      "distance": "540 km",
-      "condition": "New",
-      "year": null,
-      "mileage": null,
-      "transmission": null,
-      "listed_at": "2026-12-13T16:06:23.000Z",
-      "first_seen_at": "2026-12-14T23:20:33Z",
-      "status": "Available",
-      "url": "https://www.facebook.com/marketplace/item/2305555870004558",
-      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.84726-6/935395609_30114089601611852_5009910367908774743_n.jpg?stp=c0.66.403.403a_dst-jpg_p403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=fee228&_nc_ohc=0z737fLY3B4Q7kNvwEzsD5L&_nc_oc=Adp4cV0ve7nTeBWdX-AsFWvVXeolk2FASqlX5KI0R7K-qMe_T_qCWqPjaClcjyOEEUU-N1zNdpdPueOAC0TeWA7N&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=W7rNZ-ev79pK02stP8IuJQ&oh=00_AQW2QjUaKuNY22cu3vVIRLrb7cdN-KQQ25t898WkQ-vSYQ&oe=6B266F7E",
-      "description": "Bought years ago for a car I no longer own, all new in box.\n\n-Exedy clutch and flywheel + spigot bearing\n-Competition Clutch 4.68kg ultra-light flywheel + bearing\n-Duraflex engine mounts\n-clutch tool\n\nWorth about £600 on Bofi\n\n",
-      "categories": [
-        "engines-gearboxes"
-      ]
-    },
-    {
-      "id": "1581726167053675",
-      "category": "wheels",
-      "title": "Alloy wheels 15 in 4x100 multyfit",
-      "price_gbp": 90.0,
-      "price_text": "£90",
-      "location": "Braintree, Essex",
-      "distance": "510 km",
-      "condition": "Used – Good",
-      "year": null,
-      "mileage": null,
-      "transmission": null,
-      "listed_at": "2026-12-13T16:03:47.000Z",
-      "first_seen_at": "2026-12-14T23:20:33Z",
-      "status": "Available",
-      "url": "https://www.facebook.com/marketplace/item/1581726167053675",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.84726-6/937233209_1505680958421913_3214200434783207370_n.jpg?stp=c0.156.403.403a_dst-jpg_p403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=fee228&_nc_ohc=M343GNp9JrAQ7kNvwG-Cbjg&_nc_oc=AdpVxT0pYk1tlY4IQM-KJwwIT2iU2-2vtYYH05rMGGfPccCENq66sIEfR0i6tGAJY--RbJ9zbvnKS2QDwSxXJn8u&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=EobLh9fg_5-JGQ-M5IPEUA&oh=00_AQXmVNdoYG84az5a3bXILPhVQLp-oG13TRXE1lLB3nmSgg&oe=6B26516C",
-      "description": "Alloy wheels ripspeed,4x100 multyfit",
-      "categories": [
-        "wheels"
       ]
     },
     {
@@ -1734,7 +1646,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2756180924838647",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/962251775_122153367963079046_6966204991589553290_n.jpg?stp=c0.494.1431.1431a_dst-jpg_s403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=015a3b&_nc_ohc=P_N0-lLJAfkQ7kNvwEG6e_L&_nc_oc=AdoHjkf39ZA13t2ZL2IUZSWCyBu7Nx5qvtnZFVYRk6qF6X2FHqw_TdZ3WkU7wwZDgV1dAeMhwuerohPcK5LhWSYF&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&_nc_gid=ChS4VD5CwXqfHxi0E_cR6w&oh=00_AQVHyL12N0RYd7H7L5FBbxwLAD3j1rA-t5RP9sG6Ol9MSA&oe=6B2666B1",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/962251775_122153367963079046_6966204991589553290_n.jpg?stp=c0.494.1431.1431a_dst-jpg_s403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=015a3b&_nc_ohc=P_N0-lLJAfkQ7kNvwHtWJQe&_nc_oc=AdqypG4cnfIsI_SOw3rkFajeRFKXYIlpF4TwXGAyuL882vQfchf9S4kL3eAvrwW0dTrXvYOox1Td7RLnq7NUzfX9&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=v_zLMgF5czMpWVg60K8fNA&oh=00_AQUhHEAbn-ci3fEdNWM2dvNTpFNDXnglkl3yBo8Ki8OifQ&oe=6B26D731",
       "description": "1994 Mazda mx5 enuos roadster\n1.8\nTurbocharged\n240bhp\n75000 ish miles\nSolid body, not rusty!!! \nNew firefly duce kit and carbon miata wide arches\nNo mot. Car has no cat...\nRuns, drives fine\n\nI have had the car for about 5 years and I hardly use it anymore so it's time to sell it.\n\nWill possibly need 2 new tyres\nNeeds exhaust manifold gasket looking at as there is a slight leak\nPossibly a few other bits to get through an mot. I'd suggest coming looking at it if you're interested.\n\nPlease no time wasters\nNo swaps",
       "categories": [
         "mk1-cars"
@@ -1756,7 +1668,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2226130021666495",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.84726-6/938251602_4090594901247101_5393350162517382990_n.jpg?stp=c0.66.403.403a_dst-jpg_p403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=fee228&_nc_ohc=lTGXJw48JmsQ7kNvwHfPL25&_nc_oc=AdpXBiJwBAJJCWj3WdtYKvwVeimFB_s9nxB5wp50MkJnH9Jvf26SnwWgsJIDdYxa8Cnhfh6CO1pXyTxj58-YmxM0&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=UzaTW17om2W1g5esmYcF1A&oh=00_AQXc1-tFvWMH3uokGyeosmv3He-7VZrves3MsPTANxrkSg&oe=6B264EDE",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/938251602_4090594901247101_5393350162517382990_n.jpg?stp=c0.66.403.403a_dst-jpg_p403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=fee228&_nc_ohc=lTGXJw48JmsQ7kNvwF9p6ss&_nc_oc=AdqXVK-XAlRs1bZ74OcValOupD-D0QZaMkSCtRswl1XWRs-E1xi85HRvTevqW2wBui2IBgVrv-2uA4b3qiZd2FQK&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=VUiZu0pELZ8HazRercA1GA&oh=00_AQXmciIKvieT4aQxqSmWXOa2WRvGIDe55TgfzeNu9m68Ug&oe=6B26F79E",
       "description": "Mazda mx5 mk1 breaking\n\n1.6 engine with 79k on the clock (runs and drives) £250 \n5 speed £50 \nVlsd £120 \nHardtop £550 \nBumpers £50 each \nLeather tombstone seats £150 \nMomo steering wheel with horn button £120 \nSparco gear knob £20 \n\nThe whole car will be going to bare shell so anything you need drop me a message. \n\nCollection from sy13 \nDelivery available ",
       "categories": [
         "breaking"
@@ -1778,7 +1690,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1183705611026538",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.84726-6/935314820_1375396044670221_4890033378064888844_n.jpg?stp=c223.0.403.403a_dst-jpg_p843x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=fee228&_nc_ohc=peQpz7LQTrgQ7kNvwE5Pi51&_nc_oc=AdqHh5sAYWkRLM1hhSAj1R3l8onYA8NEYP910-GLfqkiYvW8MR92ZE0LI_HWUdtX__HGQId79qluJqpqBJ76jL8Q&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=ZKJDsAYD_4Psqj7u8JL_xQ&oh=00_AQXLXGOAkJpKZtpAYZpybEzhRFuNb0tFNrpaaGYY0_MjTA&oe=6B2648DF",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/935314820_1375396044670221_4890033378064888844_n.jpg?stp=c223.0.403.403a_dst-jpg_p843x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=fee228&_nc_ohc=peQpz7LQTrgQ7kNvwGEYZHH&_nc_oc=AdoxTIaz_Rzqh5VPmZoG0ySGs8Gl6FdlzRfyNLv5Tz1XHez9-fO5rOKNyRU7S6hoNktsUwb9rUkyNwQY5PwSXVSJ&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=p4vk-g2_64O2PYfircOjoA&oh=00_AQWKSWEygMwMFlHXkaBs1J4anTcuNoag4tgReXj4VFN70w&oe=6B26F19F",
       "description": "Various parts from a car I broke months ago. \n\ninterior trim, behind seats trim and parcel shelf. \nEngine under tray \nRear wheel arch liners \nFull set of boot trim. \nWiper mechanism complete \nIntake pipes \nStandard manifold x2 \nFront hubs \nEcu \nLSD 3:7   \nStandard strut brace \nWasher bottle \nRadiator\n\nBare engine block nc1 out of another car. (rings gone) \n\nMessage for a price or if I’ve not listed and I may have it. \n\nCollection on most things due to size",
       "categories": [
         "body-panels",
@@ -1801,10 +1713,54 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1134854739158658",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.84726-6/936173488_2737607283363978_8501659364313546638_n.jpg?stp=c66.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=fee228&_nc_ohc=b3fFJZVDbaQQ7kNvwEaAdFu&_nc_oc=AdoNZRjssr3HyQxNzzVSkoScWUdePD6-xeLcw2PeI9Tv0FYCCQVI0e-KiWJiZk-pi1Dv-EBZn4LfJhzve-JVCTdn&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=e87DIVAeHrPaePBch-byew&oh=00_AQX7UuD3BepT6FQ7dpGGEXwmdBE0dIslVMbT5CvdT-Jvrg&oe=6B265151",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/936173488_2737607283363978_8501659364313546638_n.jpg?stp=c66.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=fee228&_nc_ohc=b3fFJZVDbaQQ7kNvwH4K9mG&_nc_oc=AdrsKQMW7Bf8QyM7gc0GCawuh58Kk9XfHrkpi2ZOu2HWDVKXnBNe35d-GoN2INcnGmnbes-DvozTxmXJWWZEk4kk&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=0xwH1KSTI47BwAXfDHQoWw&oh=00_AQVQ8G0d85Kx8ykIhJXJnXLPpS0Zv57D4O97FktxAgR0FA&oe=6B26FA11",
       "description": "Mazda mx5 mk1/2/2.5 hardtop \nIn white\nSeals are good \nOverall good condition \nWants a good clean \nCollection from sy13 ",
       "categories": [
         "hardtops"
+      ]
+    },
+    {
+      "id": "1178222431348103",
+      "category": "breaking",
+      "title": "MX5 Parts",
+      "price_gbp": 123.0,
+      "price_text": "£123",
+      "location": "Coventry, West Midlands",
+      "distance": "400 km",
+      "condition": "Used – Good",
+      "year": null,
+      "mileage": null,
+      "transmission": null,
+      "listed_at": "2026-12-13T13:48:08.000Z",
+      "first_seen_at": "2026-12-15T08:47:35Z",
+      "status": "Available",
+      "url": "https://www.facebook.com/marketplace/item/1178222431348103",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/936575382_1479116323587875_1395629011283001892_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=fee228&_nc_ohc=vFs1pkj0L5IQ7kNvwGxI15H&_nc_oc=Ado-r1S0Cz2P0mGi9byGxae5N-WXAgi0SQYyw2qgV14_ht2eXvruGDMyZU24MMA64eionSZZuXJapMsVzZqaD_Si&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=VUiZu0pELZ8HazRercA1GA&oh=00_AQX3NQxQnj8a_UHbkuQjM0-1hna7OcZiDO8ia6Cp7zOnvg&oe=6B26EAD8",
+      "description": "Few parts for sale off my 1.6 MK1 MX5\n\n- Team Dynamics Wheels - 6.5J x 15\n- Exhaust\n- Under tray\n- Front Crash Bar\n- Red Front Bumper\n- Red Rear Bumper - recently painted\n- Front grille \n\nOpen to offers on all",
+      "categories": [
+        "breaking"
+      ]
+    },
+    {
+      "id": "1637551494726965",
+      "category": "mx5-nearby",
+      "title": "2006 Mazda MX-5",
+      "price_gbp": 500.0,
+      "price_text": "£500",
+      "location": "Glenrothes, Fife",
+      "distance": "36 km",
+      "condition": "Used",
+      "year": 2006,
+      "mileage": "123K km",
+      "transmission": "manual",
+      "listed_at": "2026-12-13T12:28:08.000Z",
+      "first_seen_at": "2026-12-14T21:38:58Z",
+      "status": "Available",
+      "url": "https://www.facebook.com/marketplace/item/1637551494726965",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/937525964_10163566062203045_3254843809388667388_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=015a3b&_nc_ohc=C2jT_7-Odb8Q7kNvwF7QNNk&_nc_oc=Adqn_oa_fDeDn6vDkPlh-Qj7KSM91ADPo8wgNKjqwC9pmRvxl1rIhWCiyoQAgQcs5MgbnXUJ1qMk3e4rBekSBiVA&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=KGiLs7ZAA-hao6t3FU1EGg&oh=00_AQXO-Ww1GeEi03AgRePlljr0sJawhi6TT6wS38L1zTn1eQ&oe=6B26FD62",
+      "description": "SPARES OR REPAIR \n\nMX5 NC \nNeeding welding \nNO MOT \nV5 in my name\nStarts and drives \n\n£500, no offers. \nEngine alone is worth that. ",
+      "categories": [
+        "mx5-nearby"
       ]
     },
     {
@@ -1823,7 +1779,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1151962790798106",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.84726-6/929645265_1789593198772063_3003578510653964102_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=fee228&_nc_ohc=GDo3H9GcqH8Q7kNvwHuGzFL&_nc_oc=AdoXmq00s6Z9QVf3_8tlz3g07OJ9bjXLWDxHwHvdX0SuZusns12qlS6DKCyzd7VVLPRIKfe14B3CUMJwHVRrzOxq&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=s4exfOYrR5qc4reqNkBNSg&oh=00_AQXDmAkifutPJX0GZcTrpVQ507p75QYzZgMB4YOlvXU--Q&oe=6B265386",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/929645265_1789593198772063_3003578510653964102_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=fee228&_nc_ohc=GDo3H9GcqH8Q7kNvwF1uwNO&_nc_oc=Adp0-qpK7K5D9bfpqj5tv2rzHD-HzAIO0OlmRCCvSpI6bCB94CAaF9lYjcvBuQJ595ARU2WRFlTpPtFmEJxjvHgI&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=E294wVve_PgaEygxTbJbTw&oh=00_AQU4Q52iQ2gzet6QFEbRQQBkHWnTLDSJ667iDcwW1nTFRA&oe=6B26FC46",
       "description": "Set of HSD Dualtech coilovers, came from a mk1 mx5 but will fit mk1, mk2 and mk2.5",
       "categories": [
         "suspension-brakes"
@@ -1845,7 +1801,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/29763580043278865",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.84726-6/939740205_1983617036340942_8315183064495798087_n.jpg?stp=c0.156.403.403a_dst-jpg_p403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=fee228&_nc_ohc=xRSIrDbaE3UQ7kNvwFTWU4C&_nc_oc=AdosI2HgcNzc564kPhI62HQgF1DPXMZjooA3wevRwZlOe0005imJv4SXlNKIndcNn3c3MqJrTrSGlDgnUQWCipks&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=d8oTuT-GLjbcBXjk2nekvA&oh=00_AQXopAZEWvtdfTkRyajQmhacR5U1qGVqWU-x0XFst1gmDA&oe=6B267271",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/939740205_1983617036340942_8315183064495798087_n.jpg?stp=c0.156.403.403a_dst-jpg_p403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=fee228&_nc_ohc=xRSIrDbaE3UQ7kNvwFa1jcu&_nc_oc=Ado1RwE0htx_CI8bQsZTFHN44zK4TA4Pa1pkeG1a6VbnjFng8iGlkJdJilnFBTADxMBxnWsnEelj5PJPfs7tC2rB&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=5VTtgyyFLmTOPX9aWuUSxA&oh=00_AQVyS9oTcnUxG_Tt6roMMSfZemil32yow0nUJk5RGP0AhA&oe=6B26E2F1",
       "description": "Bought this with other MX5 parts, but never installed it. You will need to be creative in the horn wire.\nCollection only from NP20 5QJ",
       "categories": [
         "interior"
@@ -1867,7 +1823,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1213757021334867",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.84726-6/963983534_1961224438149687_7518700004576560465_n.jpg?stp=c0.156.403.403a_dst-jpg_p403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=fee228&_nc_ohc=9E_3LhUDa54Q7kNvwFLYFHE&_nc_oc=AdrtohqGb5s2Jw9TDABC_SbQAYsXKzExDCEpJG68FeYJ6YP_fxaf7nh2gyYDl_n7HiBiT6jUT92j8kFyzp0VSG8P&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=ZKJDsAYD_4Psqj7u8JL_xQ&oh=00_AQXt3MtbGGEXNgJYCRzDVpC8GXmWbXEUyYW6lsmcJlmYtw&oe=6B2662A4",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/963983534_1961224438149687_7518700004576560465_n.jpg?stp=c0.156.403.403a_dst-jpg_p403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=fee228&_nc_ohc=9E_3LhUDa54Q7kNvwH04Kg9&_nc_oc=Adp-rmIsv5P-EcToTg5mfhwI70mt0ze9Y9metm0RKDR0nhnlP61hPGvLPnSiqYWl2w8gP8ZSxl8MCdZfr-RMQslA&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=p4vk-g2_64O2PYfircOjoA&oh=00_AQXOPBr8rmRrd_KFKgHOocI_5sPyh9EFRMdpASndAbqfvQ&oe=6B26D324",
       "description": "Front bumper £110\nRear bumper £50\nSideskirts £150\nSpats £70\nONO\n\nCan send individual pics if needed all in good condition",
       "categories": [
         "body-panels"
@@ -1889,7 +1845,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1631614111587701",
-      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.84726-6/933673492_2144445182858174_4705022136675163038_n.jpg?stp=c0.156.403.403a_dst-jpg_p403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=fee228&_nc_ohc=FDh6NlNZ47sQ7kNvwEGSarY&_nc_oc=AdpuaK33gFrWW080MydD_Df8V7QPNFGOgHm-L9R3ArD0dcyjfg2B0282QAdZyOfvsUzXYA3rDqX4y71FUD_px2IS&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=e87DIVAeHrPaePBch-byew&oh=00_AQUQRlW_8G7-RD2AVLFiw7JC4si9CvSiwh29ixbm4_P4ug&oe=6B2653BD",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/933673492_2144445182858174_4705022136675163038_n.jpg?stp=c0.156.403.403a_dst-jpg_p403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=fee228&_nc_ohc=FDh6NlNZ47sQ7kNvwG1VZGx&_nc_oc=Ado8hb612Aaao8CIAiQDhCjOO_HnAeXnWO9lp41fGiBSHuWfsrKwYsHVDfeY0v1BwI7TIUzPU4h2yXUehfjbAt8P&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=0xwH1KSTI47BwAXfDHQoWw&oh=00_AQUvnKLGoDlPqOiupqpf06KtAFiEulaEwjJTHCvwNYNopw&oe=6B26FC7D",
       "description": "Mint condition mx5 hardtop with hardtop lip/spoiler \n\nOpen to negotiations",
       "categories": [
         "hardtops"
@@ -1911,7 +1867,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1144343918370284",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.84726-6/933424310_2102691323780155_2963153950583559350_n.jpg?stp=c0.66.403.403a_dst-jpg_p403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=fee228&_nc_ohc=0tuh5YzncmoQ7kNvwF4heGU&_nc_oc=AdqkVPhEbYRPV8r-GQKzjTQUAeSX40JgiL7TmeC0oYxnPyttaQ1gLKOiy2gk0r8H0bwvwLc6EhIJw7-F_Ob-HceH&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=CAWW1flxt1NF5KHTYjeFuQ&oh=00_AQUpI9eop2QWTIgfukVNyJTahYyVhZup-XL5-8q7IuzhYA&oe=6B26626D",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/933424310_2102691323780155_2963153950583559350_n.jpg?stp=c0.66.403.403a_dst-jpg_p403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=fee228&_nc_ohc=0tuh5YzncmoQ7kNvwH77Yo2&_nc_oc=AdpO3vH15pEE_AtYjwVnO4oQ-99SHvW6BINnatPmmTnCDwjCrEA_iYk5IsTvWlIJEM1ehqO_VsY01__8CHSFdGms&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=yj1GrWe0r_6H1lWvv3rYGg&oh=00_AQV61jzO5B4XSmPQB-2aNZpbwFOySpP1ia0clQZ5Mwel2g&oe=6B26D2ED",
       "description": "Pair of pop up lights - working ",
       "categories": [
         "lighting"
@@ -1933,7 +1889,7 @@
       "first_seen_at": "2026-12-14T21:39:17Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1183803980801671",
-      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/932444684_2976555802701821_3552283506753256673_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=109&ccb=1-7&_nc_sid=015a3b&_nc_ohc=PXlTs0_woaYQ7kNvwHxcV0h&_nc_oc=AdpBMyMWgerD-M5E-iQQqjEI9HJBzvACPOJpScD83nwnCfTdPiyC5fwohGpwLvFNCYwtmREeyKUDXd1QA5DhqLqG&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&_nc_gid=enaN04UCuFukvk0oJ3J7mQ&oh=00_AQV0FAABd8k_0LmOcru_jbfTsBkKpn7sPmgUblD_3D2KAg&oe=6B266F25",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/932444684_2976555802701821_3552283506753256673_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=109&ccb=1-7&_nc_sid=015a3b&_nc_ohc=PXlTs0_woaYQ7kNvwHFq65Z&_nc_oc=AdqYdpjPeqjTS85sIa_NziyHWWZOI_KDJA2QIRuE3QyPySSQrQajsOrXRqomPT_wyGUpTHbQY9HYFglTjTk56L_Z&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=HlSyl7Ok5NmTmLDfSkd8Gw&oh=00_AQVLJGqODNNcJAI6YsrGXcAFSQZszjRwiKTCprUEwO785A&oe=6B26DFA5",
       "description": "Breaking my mx5 nb 1.8vvt \nRam air intake with heat shield and cone £80\npannels 30 each\nEngine w auxiliary’s 105k miles £350\n5 speed box £60\nEBay midpipe almost new £30\nStainless steel mx5 parts backbox £90\nStill have loads more things so just give me a message open to offers on everything",
       "categories": [
         "vvt-cars"
@@ -1955,7 +1911,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2397558791071938",
-      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.84726-6/933423199_2770684076699210_7448860046479414186_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=fee228&_nc_ohc=tHFM9sZkIR0Q7kNvwHsJ9Eu&_nc_oc=Adq_8c2ERhErAKXMfo29boz5xvZxUVEgTGprRqz_SxNcMxKtPMKAruvQgydBFyTYzz2aI5L3fa5NcpjE-PX6zUN5&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=ZKJDsAYD_4Psqj7u8JL_xQ&oh=00_AQUhxJ3Y5Rrxa95DLByI2WYFZr8CYJ1bXq6ls30GaUVcug&oe=6B26538D",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/933423199_2770684076699210_7448860046479414186_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=fee228&_nc_ohc=tHFM9sZkIR0Q7kNvwFK6Bdp&_nc_oc=AdqCF3vPjDT00FX4qEEl012ddD2_yM8JjNKgLCrgA9Yq0jjejMCiPl_Fdo2cJ4HbkhYYcdWtg-5YSn9a6hhn9HLR&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=p4vk-g2_64O2PYfircOjoA&oh=00_AQXTXBLD6BzO3q3hb1vkvFU9g4SYDhojzPmJivKSQI0xPw&oe=6B26FC4D",
       "description": "£85\n\nCannot post\n\nOne wing has a noticeable dent on it as shown. Other is quite nice ",
       "categories": [
         "body-panels"
@@ -1977,74 +1933,8 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1010756504979896",
-      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.84726-6/939721676_1125024723630517_4486974915324942385_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=fee228&_nc_ohc=Bu4OZXLlB38Q7kNvwHjrHN3&_nc_oc=Adq-i44M274otkxnS3Fl9kN9w1Eg2p96tJxBMYmvNcVs2WknZTyRyYJJudu2J8SdOotH4ocsfa9v9z8NBeBNmaR2&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=d8oTuT-GLjbcBXjk2nekvA&oh=00_AQVNtrTtXyNEgOv9a7UqvgF9rNTCjq4VhRGw2DUru4FrbQ&oe=6B2664FD",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/939721676_1125024723630517_4486974915324942385_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=fee228&_nc_ohc=Bu4OZXLlB38Q7kNvwHfA93_&_nc_oc=AdprS9B2xpm-y_YnpFStQpWZaIH4rLReXt5dhZ5kq57DRAX68ykJYfmb0X2OPmAdgvz3Jd1jsLhFhFgzNhoGPhVv&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=5VTtgyyFLmTOPX9aWuUSxA&oh=00_AQWcf-zkCrqiq2eE--e3U7iD_vaMISkWHmHr_pUxADNDPw&oe=6B26D57D",
       "description": "In really good condition only selling as I have fitted a aftermarket wheel on and no longer need this ",
-      "categories": [
-        "interior"
-      ]
-    },
-    {
-      "id": "1144658788204976",
-      "category": "interior",
-      "title": "Mazda MX5 NC1 Launch Edition heated red leather seats and door cards",
-      "price_gbp": 499.0,
-      "price_text": "£499",
-      "location": "Scunthorpe, South Humberside",
-      "distance": "300 km",
-      "condition": "Used – Good",
-      "year": null,
-      "mileage": null,
-      "transmission": null,
-      "listed_at": "2026-12-12T20:59:39.000Z",
-      "first_seen_at": "2026-12-14T23:20:33Z",
-      "status": "Available",
-      "url": "https://www.facebook.com/marketplace/item/1144658788204976",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.84726-6/933671268_1475860607296080_2624257414247331517_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=fee228&_nc_ohc=5WFSIGcqJhcQ7kNvwGtvbFX&_nc_oc=AdrhIu7sH2IDEYyBqMRyKs6qtrjIh6i6IHLbyRpXUqnPDr_gSwbisPuYyMy1e_GM2_KZTPItHL71y6DvnASI_mrm&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=d8oTuT-GLjbcBXjk2nekvA&oh=00_AQW595x885XMwIJyOGiy5QRt8gVoyTNwdbG8I7c0z9Rdlw&oe=6B265C39",
-      "description": "For sale are seats and door cards from my Launch Edition mx5 nc1. They’re in good condition for age, driver seat have some wear on side bolster as expected but no cracks etc, good clean and bit of dye will get them back to shine. Unsure about pricing them as they not coming up too often, will listen to genuine people and offers 👍 Still in car so will need heads up before collection to pull them all out. \n\nPick up only from Scunthorpe DN16\n\nThanks",
-      "categories": [
-        "interior"
-      ]
-    },
-    {
-      "id": "4676561119269191",
-      "category": "suspension-brakes",
-      "title": "Mazda MX5 ND bilstein PPS10 dampers/ coilover",
-      "price_gbp": 250.0,
-      "price_text": "£250",
-      "location": "Banbury, Oxfordshire",
-      "distance": "430 km",
-      "condition": "Used – Fair",
-      "year": null,
-      "mileage": null,
-      "transmission": null,
-      "listed_at": "2026-12-12T19:37:33.000Z",
-      "first_seen_at": "2026-12-14T23:20:33Z",
-      "status": "Available",
-      "url": "https://www.facebook.com/marketplace/item/4676561119269191",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.84726-6/939709521_3744074445750462_6966301516883508537_n.jpg?stp=c156.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=fee228&_nc_ohc=lp8juxz6LcAQ7kNvwGrt8Y6&_nc_oc=Adp7HVXCdjtqotgBejC9TXUAqWMCBdzROAcA-m8gn7Im141PIYASwj_PUn3D432PHQaHxj1RhLUvN6FvOv39Vq77&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=s4exfOYrR5qc4reqNkBNSg&oh=00_AQUnqx9IlcoKOVC14GBv78pXFX6i65uhID47tHCtr67stg&oe=6B26456D",
-      "description": "Bilstein PPS10 dampers / coilovers for Mazda mx5 ND \n\nComes with top mounts. \n\nAll adjusters and free and no knocks \n\nI think they are a 6k front spring and 4K rear \n\nI've used these for around 50k miles on my car so a rebuild would probably freshen them up.\n\nCollection from Chipping Warden",
-      "categories": [
-        "suspension-brakes"
-      ]
-    },
-    {
-      "id": "1874491493562336",
-      "category": "interior",
-      "title": "Mazda mx5 2005 steering wheel controls with cruise control buttons",
-      "price_gbp": 200.0,
-      "price_text": "£200",
-      "location": "Southampton, Hampshire",
-      "distance": "560 km",
-      "condition": "Used – Good",
-      "year": null,
-      "mileage": null,
-      "transmission": null,
-      "listed_at": "2026-12-12T18:33:51.000Z",
-      "first_seen_at": "2026-12-14T23:20:33Z",
-      "status": "Available",
-      "url": "https://www.facebook.com/marketplace/item/1874491493562336",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.84726-6/929976502_1176230445397831_4066845087099647230_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=fee228&_nc_ohc=jmAVp7S5v_MQ7kNvwF_yQjo&_nc_oc=AdqY730L_Jl3VRc4JKJ77WbODCnLTjKTJfIzKLxZKuj-eR2-umjujOfWNTj3p7FXAnc6dKjjXJXDO0GoCHdJNXDJ&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=d8oTuT-GLjbcBXjk2nekvA&oh=00_AQUqKtVMTBM-OjS_3HNDnApQGvgwReQyWBmOKDPXIY17_g&oe=6B263F35",
-      "description": "Mazda mx5 2005 rare radio and cruise control buttons came off a launch edition in good order works as it should.",
       "categories": [
         "interior"
       ]
@@ -2065,7 +1955,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1207569801602803",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/931362306_1152325927666498_5667265887988217906_n.jpg?stp=c448.0.1152.1152a_dst-jpg_s403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=015a3b&_nc_ohc=qxXKbwGrhIUQ7kNvwGovDNA&_nc_oc=AdrG0iVRMIZUR-8lettwmQF805p1m_BUmyyViciHxA3jW5ldzAMgk7AIZJCna2sFs5x8lmCejr8DhvuyiPIiohv2&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&_nc_gid=ChS4VD5CwXqfHxi0E_cR6w&oh=00_AQXrki6Dt8YWPfHZSnehEodLRbZWi6t-OBRJwFVoePcMVQ&oe=6B267077",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/931362306_1152325927666498_5667265887988217906_n.jpg?stp=c448.0.1152.1152a_dst-jpg_s403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=015a3b&_nc_ohc=qxXKbwGrhIUQ7kNvwEWnFns&_nc_oc=Adp6wlS8BlfY_XTNrXOKl02LKMy71NhO4fvqFG_mQAy0jsQISZQWKI39tEynQi0S_zkIEXEa8wA-dBSXZn901o8g&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=v_zLMgF5czMpWVg60K8fNA&oh=00_AQVeNKz2VaX3LI9iyjVV7u2g0JWHmQxGPaPlRFX61-qEiA&oe=6B26E0F7",
       "description": "Japanese import spares or repairs ",
       "categories": [
         "mk1-cars"
@@ -2087,7 +1977,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1690067475920783",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-6/961935099_29458141137158525_6714350399991652570_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=015a3b&_nc_ohc=EkxJ4HnOjIsQ7kNvwGbGfh4&_nc_oc=AdqUfxGemLojWP4pRZt8tyYY43QnoxCNmxYgn12ZSsJOGnNohrH1mrUMwDLfGZDVUwJWUkxW_Bfz4W5xsMu3cs_D&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&_nc_gid=ChS4VD5CwXqfHxi0E_cR6w&oh=00_AQUU_rEI1Dp7G8Ik4eaVbblZCotKs4gfqp0RcqMIWHgTjw&oe=6B264EC4",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/961935099_29458141137158525_6714350399991652570_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=015a3b&_nc_ohc=gLeYFTlvJ14Q7kNvwFunie7&_nc_oc=AdrDbHf4C-EyX2AWS2tSmk4Xgv3izx6pRW1-ojR3f0sp2cw5fAMrECyethkGcxrIANC4KxWP-wjUx6DN0ny5Sj90&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=v_zLMgF5czMpWVg60K8fNA&oh=00_AQUkn0CLQr1o48HAcqV6xNKLa-Dt2DS71L_eObBFH7gHrg&oe=6B26F784",
       "description": "For sale is a track ready turbo charged mk1 mx5\n\nTurbo is a td04 with a rowdy external wastegate which when the engine goes past 3.5k revs the exhaust blasts out the top of the bonnet making an amazing noise and is sure to put a smile on the new owners face.\n\nCar will come with 2 sets of wheels one set of near new wet tyres and also the tyres pictured which are semi slicks although are fairly worn, more pics will follow of the 2nd set of wheels\n\nHardtop is included with the sale\n\nThe car has tons of good parts on it with a 6 speed manual box and lsd, as well as the interior has been outfit wit",
       "categories": [
         "mk1-cars"
@@ -2109,32 +1999,10 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1334502095478178",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/937546982_10239360228597037_737793865131514300_n.jpg?stp=c80.0.480.480a_dst-jpg_s403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=015a3b&_nc_ohc=OUJ3j9PsW1IQ7kNvwGf2_yZ&_nc_oc=AdrLWEAF821EimxRUOC1p5DJrh_D1pVVWx25-j39xoQZNvbbN7GinEM4HyGHterqi2JbKMb_TH4_uzFdSQqypaPi&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&_nc_gid=ChS4VD5CwXqfHxi0E_cR6w&oh=00_AQWpNo2w3QFs0ZUTSNasUnExWGjNTO76OgJkcme2YEnjuQ&oe=6B2663A4",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/937546982_10239360228597037_737793865131514300_n.jpg?stp=c80.0.480.480a_dst-jpg_s403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=015a3b&_nc_ohc=OUJ3j9PsW1IQ7kNvwEsZZkR&_nc_oc=AdphW4mSUBXhmS1FBhumWc8L3MExuo6vtG8qX1xGzQ8nbuRB-EKofw7BHkCs3W6gdZ3g7Wu7e1aaxTOLro9FcVcF&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=v_zLMgF5czMpWVg60K8fNA&oh=00_AQX6RM7gpjjtIWVE66RnbuEwUbBGtRXhhnMLxfW1VQ1OWg&oe=6B26D424",
       "description": "Mk1 Mazda Mx5 \nHi we have owned this car for over 20 years but sadly its time for it to be sold to someone who will use it, It's been off the road and in the garage for the last 6 years ( started and moved occasionally) It will NEED fully  recommissioning before it can be Driven on the road . It currently drives but the brakes need a overhaul and the water pump is leaking badly. Due to this it will need to be trailered away . We had the cills professionally repaired and a full respray approx 15 years ago but the rear arches need some attention as rust has started to appear. Not interested in o",
       "categories": [
         "mk1-cars"
-      ]
-    },
-    {
-      "id": "1181928387722694",
-      "category": "hardtops",
-      "title": "Mx5 hardtop montego blue mk1/2/2.5",
-      "price_gbp": 675.0,
-      "price_text": "£675",
-      "location": "Bristol, Avon",
-      "distance": "500 km",
-      "condition": "Used – Like new",
-      "year": null,
-      "mileage": null,
-      "transmission": null,
-      "listed_at": "2026-12-12T17:51:50.000Z",
-      "first_seen_at": "2026-12-14T23:20:33Z",
-      "status": "Available",
-      "url": "https://www.facebook.com/marketplace/item/1181928387722694",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t45.5328-4/953315068_1534478378584955_7160807484621625294_n.jpg?stp=c56.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=ac0cca&_nc_ohc=YbIZFUnVwgAQ7kNvwHyRaTv&_nc_oc=Ado6FEjeu5aAl3sGIyZgH9Dpj4v2G703y4bCUw8ylrWAa5jlluJdbvYeiV1KV2hpXuMDHZYymgbq3zVQgavJvd-7&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&_nc_gid=e87DIVAeHrPaePBch-byew&oh=00_AQUUFyfU5IZyR7WdHKWquoZ8mCaNhq9biKbgsSMbwXQwMg&oe=6B265AFD",
-      "description": "Mx5 hardtop \nRemoved from a gleneages mk1 \nMontego blue\nWill fit mk1/2/2.5 \n\nTiny chip out the edge \n\nCollection Keynsham Bristol",
-      "categories": [
-        "hardtops"
       ]
     },
     {
@@ -2153,32 +2021,10 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2181646332739258",
-      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.84726-6/953859223_2450994499038909_1604327759086717625_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=fee228&_nc_ohc=rfBdsPrtHpEQ7kNvwHT7nu0&_nc_oc=AdpUadP7TnDGLPxe30zLWaJmyxtPb4EBZTFISUE1FHNvihLYCsi97lwcYeUrH0pE0_ntSlxLVYo4NUJfSlIVTQ6y&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=ZKJDsAYD_4Psqj7u8JL_xQ&oh=00_AQVSyQJpoPiQnsJrHlJFk9clL2rxiUOaEszEeB92j3x_UQ&oe=6B267158",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/953859223_2450994499038909_1604327759086717625_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=fee228&_nc_ohc=rfBdsPrtHpEQ7kNvwEQBKtN&_nc_oc=AdqVV4c7o6uRYtJ4y-Dc3hFh7oCWSTUsojcJGkKp6IINBiibSQFNP1B8PPkm33akVHbHU1kRoZ8Mua4Q7VTmd7C8&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=p4vk-g2_64O2PYfircOjoA&oh=00_AQXV6RI5tuNxEIbAtLTgcG5JYrZnXSW1Liwwn5VdHNE8AA&oe=6B26E1D8",
       "description": "Never fitted (obviously).\nBit dirty and marked from storage but perfectly usable",
       "categories": [
         "body-panels"
-      ]
-    },
-    {
-      "id": "1159536630336388",
-      "category": "mk1-cars",
-      "title": "1989 Mazda MX5 EUNOS",
-      "price_gbp": 4450.0,
-      "price_text": "£4,450",
-      "location": "Baldock, Hertfordshire",
-      "distance": "470 km",
-      "condition": "Used",
-      "year": 1989,
-      "mileage": "63K km",
-      "transmission": "manual",
-      "listed_at": "2026-12-12T17:15:20.000Z",
-      "first_seen_at": "2026-12-14T23:20:33Z",
-      "status": "Available",
-      "url": "https://www.facebook.com/marketplace/item/1159536630336388",
-      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/935474105_30360524296899375_2062263728753107473_n.jpg?stp=c0.169.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=015a3b&_nc_ohc=l9itbWff3TwQ7kNvwEi8qh5&_nc_oc=Adr-v67NAf6r4RBXfZUvOeBcDNNFkX7T0FRXE7zXgu40IVyAd62DdaQP1Ta2f7SH11f6rH17gNbniqaJMmmk0nkq&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&_nc_gid=ChS4VD5CwXqfHxi0E_cR6w&oh=00_AQVmuYaBEuYaPrf5Ck6xpH6JRCERydIHdIN-O7OLQw1NKQ&oe=6B267242",
-      "description": "1989 Mazda MX-5 Eunos 1.6 – Manual – Hardtop – Classic Red - Jap Import \n\nA lovely example of the classic Mk1 Mazda MX-5 Eunos 1.6, finished in red with refurbished aftermarket wheels \n\n102,658 kilometres (speedo) \n63,800 miles \n\nFresh MOT until 08/12/2027 \n£20 road tax \n\n* 1989 Eunos 1.6 manual\n* Watertight black hardtop\n* Refurbished aftermarket alloy wheels\n* Pop-up headlights\n* Immobiliser\n* Battery isolator\n* Two keys\n* Spare wheel\n* Very clean interior\n* No Rust on exterior body or chassis \n* Professionally undersealed recently \n\nRecent maintenance:\n\n* Recent engine oil and oil filter ch",
-      "categories": [
-        "mk1-cars"
       ]
     },
     {
@@ -2197,32 +2043,10 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1041390139004627",
-      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.84726-6/922950564_1667826925034318_5775603892775169576_n.jpg?stp=c0.1.403.403a_dst-jpg_p403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=fee228&_nc_ohc=oyQoxFXBo2sQ7kNvwEy9By8&_nc_oc=AdpIeUSvcGyy9Of-MihDRTrQdTFFLYd7eYeOS_Hr4VbL1-6iOukNUVCCLO1Rjpaf4Z0v0BAjOqKGVOf7_5D-CkaC&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=ZKJDsAYD_4Psqj7u8JL_xQ&oh=00_AQVV_z8HXXAswfhNHiiE5mriOeD2DrQH1RJmL2sEUq4rGw&oe=6B267222",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/922950564_1667826925034318_5775603892775169576_n.jpg?stp=c0.1.403.403a_dst-jpg_p403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=fee228&_nc_ohc=oyQoxFXBo2sQ7kNvwFI7Liw&_nc_oc=Adrbb68AFsrQllYp_b1mkRtNYgpT5OBUNBNHgsbENYKxlTBsIOtaFIbLWzG_uB6n40KzBxq_7YFViusTf7RRji4m&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=p4vk-g2_64O2PYfircOjoA&oh=00_AQVMJRf9PLDyfJyqwymtu9Cy7Hq2jE35rGOlLqum6kALBQ&oe=6B26E2A2",
       "description": "Wing rusty near bottom but still holds shape and u won’t see the rust !",
       "categories": [
         "body-panels"
-      ]
-    },
-    {
-      "id": "1921613145919625",
-      "category": "interior",
-      "title": "MX5 NC 1 custom Leather Seats, door cards, gearknob and steering wheel.",
-      "price_gbp": 750.0,
-      "price_text": "£750",
-      "location": "Darlington, County Durham",
-      "distance": "180 km",
-      "condition": "Used – Like new",
-      "year": null,
-      "mileage": null,
-      "transmission": null,
-      "listed_at": "2026-12-12T14:01:41.000Z",
-      "first_seen_at": "2026-12-14T23:20:33Z",
-      "status": "Available",
-      "url": "https://www.facebook.com/marketplace/item/1921613145919625",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.84726-6/936038243_1514585543878085_1373078336144308153_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=fee228&_nc_ohc=CI0ZkjEjCWMQ7kNvwF1llqb&_nc_oc=Adp1W53LNmc6YaPRlgOvoeYgRAAlboCITW6szh0-ASJMKELhV9_mNK8s55yw1355MWFq7lzN6bGr1Nezqgg_uNBR&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=d8oTuT-GLjbcBXjk2nekvA&oh=00_AQV_58oeP0ihACeh4EsabIo9GGQDEh81RIvsWeBIv9owdQ&oe=6B264B72",
-      "description": "Mazda MX5 NC1 Custom trimmed leather seats with matching door cards, steering wheel and gearknob. Very good condition. Heated, fitting available at £50.",
-      "categories": [
-        "interior"
       ]
     },
     {
@@ -2241,7 +2065,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2110458543001565",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.84726-6/934956985_1854822052265171_8812042677255853978_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=fee228&_nc_ohc=pu4JdaDVF38Q7kNvwG2irxK&_nc_oc=AdpMgk9yo1RZHHA3UzZhFjda3ZDxm9sL8QEWfqp0-usjFjf_-NpeITE-OkuiyOW3mKFCRaIgIJ6Lv3rXfXWkNR5Y&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=ZKJDsAYD_4Psqj7u8JL_xQ&oh=00_AQVw0Ntfbz3_40-GI4s6UWq4lROhJscAjyeBnG4EYLnfHg&oe=6B266E47",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/934956985_1854822052265171_8812042677255853978_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=fee228&_nc_ohc=0uvNiwHJgXsQ7kNvwGdg00m&_nc_oc=Adpdj3TxhMymvoGjmew4ImNxRI52ZLKis5T0Mn0RVabNFckXAwoYaenG4oMLOuXCrEfatJDtXQQG1izEI_JD09Rz&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=p4vk-g2_64O2PYfircOjoA&oh=00_AQV9FMrKFU10qSxtHp5q54mXdTZrbjDWl3SJ7JRpZRZopw&oe=6B26DEC7",
       "description": "Came off a jasper conran\nCollection from billingshurst",
       "categories": [
         "body-panels"
@@ -2263,54 +2087,10 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1895167824833049",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.84726-6/926882325_1182653251153990_7932294039561171862_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=fee228&_nc_ohc=wwAlKaXpaDgQ7kNvwFnX9Lk&_nc_oc=AdrTUK0Pu3rSxebQXQviKncPSsjdZ-Bq4hFV4oSce7fCtKN4eWFuxgnhv4x0TovAsNyUm9zbwhN93mrWvfEc6Bbz&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=UzaTW17om2W1g5esmYcF1A&oh=00_AQV35AZOMpiiLBPRf1N6qab1_51DCvKWqdJaZl9Ddx3skg&oe=6B2642B8",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/926882325_1182653251153990_7932294039561171862_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=fee228&_nc_ohc=wwAlKaXpaDgQ7kNvwGpD755&_nc_oc=AdqYNl5T1hBj_WvuKwLvEByU5CQOGqaK1AubBZcAaRIck-_0CrYgA5nAYwD3nRF_67xQMKz4ENn21NtFeohEu4y5&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=VUiZu0pELZ8HazRercA1GA&oh=00_AQWcqHR1Jcr8t7n1PlQBRJ4vBOCqo3cnvFx7fP4-RLm70g&oe=6B26EB78",
       "description": "Selection of Mazda mx5 parts / pannels \n\n Mk1 door red\nAlso have 2 good black mk1 doors\nMk1 wing red\n2 X mk1 bonnets red\n1 x mk1 boot red\n3 X mk1 front bumpers red\n1 x mk1 grey rear bumper\n1 x mk1 red rear bumper\n1 x mk1 black front bumper possibly bomex needing work \n£200 Ono for the lot ",
       "categories": [
         "breaking"
-      ]
-    },
-    {
-      "id": "4685799188361077",
-      "category": "breaking",
-      "title": "1999 Mazda MX5 1.8 *breaking*",
-      "price_gbp": 500.0,
-      "price_text": "£500",
-      "location": "Tonbridge, Kent",
-      "distance": "570 km",
-      "condition": "Used – Good",
-      "year": null,
-      "mileage": null,
-      "transmission": null,
-      "listed_at": "2026-12-11T20:58:03.000Z",
-      "first_seen_at": "2026-12-14T23:20:33Z",
-      "status": "Available",
-      "url": "https://www.facebook.com/marketplace/item/4685799188361077",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.84726-6/923061786_1704148301108936_6751084897274669016_n.jpg?stp=c0.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=fee228&_nc_ohc=ITHSSB9g5TgQ7kNvwF7Spe-&_nc_oc=AdomWreNJehKdB3azcNYWkuQZ2gkbURq3OCYoemuzhTJeQoU2aLneR-vIbZB3CrSSaqHNymxn7TMYda5uh-77ua8&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=UzaTW17om2W1g5esmYcF1A&oh=00_AQXTmG4tlKxgjii3QpfVuC4vhWKQEHOXZTlUPy4XgpzM-A&oe=6B263FD5",
-      "description": "Here is my 1999 Mazda MX5 for breaking! All parts are available!\n\nThe spec is:\n\nHardtop: £500\nTein Street Advance Z Coilovers: £450\nOpen diff: £50\n1.8 VVT: £220\nMalian Headers: £200\nM2 Motorsports Midpipe: £140\nCobalt Backbox: SOLD\nEnkei Alloys + Toyo Proxes: £160\nRocket Bunny Ducktail: £80\nZSS Racing Steering Wheel: £60\nShort Intake: £40\nBoss Kit: £40\nWood Trims: £40\n\nAny questions please feel free to ask!!!",
-      "categories": [
-        "breaking"
-      ]
-    },
-    {
-      "id": "2728077830951151",
-      "category": "body-panels",
-      "title": "MX5 NA MK1 side skirts",
-      "price_gbp": 50.0,
-      "price_text": "£50",
-      "location": "Stafford, Staffordshire",
-      "distance": "350 km",
-      "condition": "New",
-      "year": null,
-      "mileage": null,
-      "transmission": null,
-      "listed_at": "2026-12-11T16:05:08.000Z",
-      "first_seen_at": "2026-12-14T23:20:33Z",
-      "status": "Available",
-      "url": "https://www.facebook.com/marketplace/item/2728077830951151",
-      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.84726-6/929691214_1461055839342144_583667888842856708_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=fee228&_nc_ohc=INGZnFkXfogQ7kNvwEUV6OF&_nc_oc=AdpXYD2FY8oWl5Yg4ZetxzVEyoqHBmKaYAiq22TNYOVXcwFm62XfzMQUFkorJ1ZpYxxq8ix7CUI4cgfZMSzIo5N-&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=ZKJDsAYD_4Psqj7u8JL_xQ&oh=00_AQWQZz7_CV11kmdaQ1DFhPbqB7Bi9YNRSgPDzQZ4gnFamg&oe=6B265383",
-      "description": "Fibreglass side skirts for Mazda MX 5 mk1\nNever been fitted on the car. \nCollection only from Stafford. ",
-      "categories": [
-        "body-panels"
       ]
     },
     {
@@ -2329,7 +2109,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1855107279133399",
-      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.84726-6/934771484_1672845374578863_3088741988965318427_n.jpg?stp=c0.235.403.403a_dst-jpg_p403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=fee228&_nc_ohc=OSl_NI8jSmQQ7kNvwGA24bX&_nc_oc=AdoMJUthUrVXBesc3ciXwOUXE8QqfxUn7ZqWGxinLLrL-kNeBs9AyfON8U_ryzJK_7WisqoaNnVnkmaX_rgFKAcg&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=1wrKqxrpa1YGrK0tmrwCaw&oh=00_AQW0_u68aevvR_cSQrOg1ePEwfuiGrS1eMs9ZPaY_paWew&oe=6B26617E",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/934771484_1672845374578863_3088741988965318427_n.jpg?stp=c0.235.403.403a_dst-jpg_p403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=fee228&_nc_ohc=OSl_NI8jSmQQ7kNvwEGw0y-&_nc_oc=AdoVPlYN0HW_vswKZIatJ0Aebxjwlr5rbBNfsjY-IuQ6sSL3tyfw7D8ZJmrOyZGPVlJPBguUWVGAulmV5dvH6gZW&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=OtGkq_w5fHKm_2o9HSqU-Q&oh=00_AQXaMlK5cUOvOWScetxsIM7_G49NNPtj9WNNNMc0nYG-5w&oe=6B270A3E",
       "description": "Bought for a project that never happened. Came from a reputable breaker of mx5s\n\nGot engine and box on 88k\nClocks\nKeys\nFull looms\nEverything thats needed for it to run. \n\nBeen in dry storage for about a year after these photos where taken so isnt as clean. Turns over by hand.\n\nPriced to sell quick £400",
       "categories": [
         "vvt-loom"
@@ -2351,7 +2131,7 @@
       "first_seen_at": "2026-12-14T21:39:17Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/30333368802932578",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-6/933241358_122158109931354858_4994180294987077693_n.jpg?stp=c0.169.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=015a3b&_nc_ohc=8EoKVINpZ3AQ7kNvwFtNy8l&_nc_oc=Adpa2yNKx7r2A5vVvtpyNihs47O2ygkdYzg5pl_BCeh3YfZqWKVU55HXxApodGzyx6BlWBfsHt_1ysWb0DOxMd1b&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&_nc_gid=enaN04UCuFukvk0oJ3J7mQ&oh=00_AQWs36HldlX155FMfiTSqhT9s8mvipH5X7o2EJgjTM0NkA&oe=6B267030",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/933241358_122158109931354858_4994180294987077693_n.jpg?stp=c0.169.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=015a3b&_nc_ohc=8EoKVINpZ3AQ7kNvwGbOO_M&_nc_oc=AdrkOLBIDaYib9ikDHwPQIObxC-LoFxxCOcxyq7fJWHKN1m5Na_Fe00A8zMy_ifBNcfDBMC0QAXUQmjchqu9O_Xr&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=HlSyl7Ok5NmTmLDfSkd8Gw&oh=00_AQWC7V4BHB5PbMgGKDvFppvhGBDH5rob_Xhd-e9v0YkTMw&oe=6B26E0B0",
       "description": "Mx5 track car with the desirable 1.8vvt engine. Runs and drives great, has a factory LSD which still locks up as it should. The car has bolt on rear arches fitted, I do have a pair of front arches to go with it. It also has an external killswitch fitted to the rear. The tyres are petty flat as it’s been sat for a little while but they will hold air when pumped up, also has EBC blue stuff brake pads with loads of life left in them. Also has front and rear tow straps\n\nBoth corners of the rear sills are crispy and would need doing if you plan on putting it back on the road, but never bothered me ",
       "categories": [
         "vvt-cars"
@@ -2373,7 +2153,7 @@
       "first_seen_at": "2026-12-14T21:39:17Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1126264847062500",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/939721960_10167972794178942_544388122161209484_n.jpg?stp=c0.416.1080.1080a_dst-jpg_s403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=015a3b&_nc_ohc=r3l6qYDpmrUQ7kNvwFIjf9o&_nc_oc=Adp4oXHAydu8ZBGJ91UPcIg4iWey83UZ20hWgiBVtbuA2JUvBMzWG-rFVaqpFKcYYNH4uW72shbFH23jJTehAnMN&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&_nc_gid=enaN04UCuFukvk0oJ3J7mQ&oh=00_AQUMpAnQ8Wn82v8dYplSGN5DaIREpuRR3QeFXO-3YWoeMg&oe=6B26511B",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/939721960_10167972794178942_544388122161209484_n.jpg?stp=c0.416.1080.1080a_dst-jpg_s403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=015a3b&_nc_ohc=VM2PKWkowqEQ7kNvwEzByRO&_nc_oc=AdqBY88XmIofgU5FcM8TT3s4PB7KVjipDvk9FE0KN4fhOKrMM6Bg7f8QsPyWH-Re3DaDZKQydolm6QfFkSZNYm09&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=HlSyl7Ok5NmTmLDfSkd8Gw&oh=00_AQXyX4zAsl26_WgkN66btV2tj9cMJdFyHNk7slCXcsHcsQ&oe=6B26F9DB",
       "description": "Mx5 1.8vvt\nHas no :\nWiring loom\nDrivers door or wing\nSteering columb\nRoof\nWheels are different\n\nWill sell complete for £200 need it gone this weekend !",
       "categories": [
         "vvt-cars"
@@ -2395,7 +2175,7 @@
       "first_seen_at": "2026-12-14T21:39:27Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1979213816377663",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.84726-6/916180695_1800363724528996_1179239382954925896_n.jpg?stp=c0.234.403.403a_dst-jpg_p403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=fee228&_nc_ohc=JzC39mgh37cQ7kNvwEAZmQl&_nc_oc=AdqGO9nAxoCxSMWj6RJBn6m0piTBjh6Z10uuBoj9u9mCnACIktNgDQTgd5rYprWmh_2CZOLfkks-ltjLsXwMcoGL&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=YZ_eoTpgpRQA3kJbxOuJVg&oh=00_AQXOnXOrPswh_lJdQF4njhHq_-BzTedC9Ikn4Lu6syC0fQ&oe=6B263D70",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/916180695_1800363724528996_1179239382954925896_n.jpg?stp=c0.234.403.403a_dst-jpg_p403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=fee228&_nc_ohc=JzC39mgh37cQ7kNvwG-gS7K&_nc_oc=Adr2szXMAf5SUR9NJmJhv7Tvz8gYPLxRx5GEO07lRDv0oOH6VWjZa7hbKHGxLaJUuxN49siE3aGru4fjbRaGYjjv&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=GZbJtZPSvL3HSduDcltHCQ&oh=00_AQU5wBjU9mpEIilEqOv1aOGbI0fO3XwuZcp9EQIEMDvFtA&oe=6B26E630",
       "description": "Removed from my mk1 mx5 they are very rare to purchase in very good condition they go in the the grill you just bolt them in ive taken them out to put a mesh grill in in excellent condition. Or give me a close offer.",
       "categories": [
         "mk1-fog-lights"
@@ -2417,7 +2197,7 @@
       "first_seen_at": "2026-12-14T21:39:17Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1126383309866054",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-6/934029009_2704100556727244_2358848465138266865_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=015a3b&_nc_ohc=FBRTczo3fSYQ7kNvwFIT3Kg&_nc_oc=Adr0U_miKgud4UE5hP47SXRk5ADWKdmz-cqZfGyYxxEecV7iNQM-hIgcYd9lXha7YJXrLuwCrw15gAkxem7NkvSb&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&_nc_gid=enaN04UCuFukvk0oJ3J7mQ&oh=00_AQXl41o2iHoxNHNQr3DlTtaU5cN80lF_Kx8JHNtecCDJCw&oe=6B265C6A",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/934029009_2704100556727244_2358848465138266865_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=015a3b&_nc_ohc=FBRTczo3fSYQ7kNvwE9Ctxw&_nc_oc=AdoG4r8ALWwSrKKORMslIG_2Rf153KAADiqArCQYO-GKfz3VjWPre5tO-0x9rSQAzuSxzQyJ5rG2vX7E1kgHKSOJ&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=HlSyl7Ok5NmTmLDfSkd8Gw&oh=00_AQXwaPiCKx8MzIeF8ZhwUZCWDCrdxcIjAG7NNHvoVZRuXg&oe=6B27052A",
       "description": "Selling for parts only..\nCollection only ..￼\nsad one here unfortunately we have lost another one due to rust.\nHere is my 2004 Mazda mx-5 nbfl 1.8vvt I’ve owned this one for almost 2 years, in my ownership it’s been on the road for 3 months before I took it off ,since it’s been of the road I’ve done \n. New clutch (not the flywheel tho)\n. New Thermostat \n. New japspeed radiator ..asking £180\n.new brembo  discs and pads ￼￼￼(all round)..asking £280\n.new clutch slave and master \n.new stony racing  pipes (all) \n.new spark plugs \n.new Leeds and packs \n.air mass sensor .asking £40 \nThere is also a bag",
       "categories": [
         "vvt-cars"
@@ -2439,7 +2219,7 @@
       "first_seen_at": "2026-12-14T21:39:17Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1700675494991475",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/886519415_1061351070287905_772956012911879991_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=06bf00&_nc_ohc=bqDuzijYg3oQ7kNvwFaZ82e&_nc_oc=AdpJ_kOAFpnjsRMd8WWJ26e4U5tTitjGZUfeAnkZP9SS5y7DUN4XMM2QbMkNGDCTg6xZ3_EuhJdiZqQ8DcT3-h8i&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&_nc_gid=enaN04UCuFukvk0oJ3J7mQ&oh=00_AQWy0YvVrIo2-gACAfih3vPtxkQ2kLq9Ed9dlJ-0LOp5MQ&oe=6B264952",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/886519415_1061351070287905_772956012911879991_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=06bf00&_nc_ohc=bqDuzijYg3oQ7kNvwFtTixT&_nc_oc=AdqTGO5Vqt26U2HSU4NOxioITIZZ5_o182Q_tdaVLPn4MW9YG_9c7vm6ziJ3ueIGKdX3_V0Ra2MOBjNZXbBt2ymC&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=HlSyl7Ok5NmTmLDfSkd8Gw&oh=00_AQWh-6_a-Mzkk93LJRtD_o7GVsTWDWWeR4wXanLOQVrNUA&oe=6B26F212",
       "description": "Here is my mk2 mx5 manual 1.8 vvt\nStarts on a jump start, sorn, no MOT, will need to be trailered.\n80k miles\nHARD TOP HAS SOLD\nSelling whole car\nWelded diff\nWas my project car until I didn’t have time for it and now downsizing house so must go.\nPut a 4000a booster on it and it jump starts, but because it hasn’t been driven it turns off after a while. Needs some bits doing but it’s a lovely car.\nBeen off the road for 2 years.\nComes with original spare wheel\nComes with rear differential bushings\nSmall dent on passenger side front arch but easily fixable\nComes with roll bar\nFew rusted arches but ",
       "categories": [
         "vvt-cars"
@@ -2461,7 +2241,7 @@
       "first_seen_at": "2026-12-14T21:39:17Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/4592532874348380",
-      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/935880576_122175975782676246_1691894633400257501_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=111&ccb=1-7&_nc_sid=015a3b&_nc_ohc=gaDS4-SKR8MQ7kNvwHNyGBw&_nc_oc=Ado-IAwGb_baoXoV7uGn1rlAvR4JVDcaXulFe8BXz3-kceilTlB6S5gfVSAHqYRqTYA3TCp-moba-wJCPQBbFg43&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&_nc_gid=enaN04UCuFukvk0oJ3J7mQ&oh=00_AQVs7H5bDixWYBJ_7u3ab9EOMDXSQbsMygeg_9fseJyvjA&oe=6B265ECB",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/935880576_122175975782676246_1691894633400257501_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=111&ccb=1-7&_nc_sid=015a3b&_nc_ohc=L67ohnLsBGoQ7kNvwE3oaCY&_nc_oc=AdrWDtb4lkhExU8R-_Le3TxpXV93jkA7YzM27x04TsG1Bv4fO9bC9ezyq4bWOMW6xRTMuJ0wyhy3mQkAg_x3eHMW&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=HlSyl7Ok5NmTmLDfSkd8Gw&oh=00_AQXlGi5qGIjWP6qWhcVjF86_chiRHgNqrQHQjN7Eo2XASQ&oe=6B27078B",
       "description": "Mazda Mx5 2004 1.8 Vvt Svt breaking\n\nAll parts available \n\n1.8 Vvt Engine does run but hunts on idle\n6 speed box-sold\nBilstein suspension \nFuji diff-sold\nHeated tombstone seats\nMohair hood with heated window\nSvt big brakes\nAlloy wheels\nDual exit stainless exhaust\nStyle/Rollbar\n\nDrivers wing and door sold",
       "categories": [
         "vvt-cars"
@@ -2483,7 +2263,7 @@
       "first_seen_at": "2026-12-14T21:39:17Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1587263846407865",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-6/767068692_27930315779955462_3898089668531453935_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=015a3b&_nc_ohc=Vyj1fftKFa8Q7kNvwGUAyWU&_nc_oc=AdoYF7gJ0aC-med2IzoCdjvRJt85w7pcPZTtL5ySNW3yUmDB7ZXu0qCaL1a0Vjf0l-ufIU5fSUvVKOKuth3R8c-3&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&_nc_gid=enaN04UCuFukvk0oJ3J7mQ&oh=00_AQV2QX96bs25rpE8DqXWP7zkUBOiEBoYlmCslFQw32YpBw&oe=6B26547A",
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/767068692_27930315779955462_3898089668531453935_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=015a3b&_nc_ohc=Vyj1fftKFa8Q7kNvwFA-f5y&_nc_oc=AdrfrpJOYaX5t8MysoeeZYwveBfOjYnGfyswXh6U742fG7WTZSwbAhq3oqHSZOx7FjrrkyqFuqI-DZYn13v6GDlv&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=HlSyl7Ok5NmTmLDfSkd8Gw&oh=00_AQV2AttDICWSjXw_1iJUERd4WlUoXihFtDI_EddLzyIWLw&oe=6B26FD3A",
       "description": "Breaking!!! \nAll parts avalive \n6 speed box \nLsd ans drive train \nStarts and drives \nvvt engine\nHard top/ soft top \nNo mot\nWill sell whole car for right price \n\nI also have spare 5 speed boxes and loads of other parts from previous strips  feel free to ask.",
       "categories": [
         "vvt-cars"
@@ -2498,7 +2278,7 @@
       "price_text": "£250",
       "status": "Sold",
       "url": "https://www.facebook.com/marketplace/item/1806029564860306",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t45.5328-4/933366848_4267308423403133_8032520349361973004_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=ac0cca&_nc_ohc=s9ZEg7jWSHQQ7kNvwFYHySQ&_nc_oc=AdqJTeIm_SHNeDS-8FTyHiB6uR-BmUhm58g6nwmDmjKZoEI3lhX67aj3Ju_UnqxCPff609wBEPrHrufCpm6joNMN&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&_nc_gid=DYv0cc7MLbxTNKUuOJlYOg&oh=00_AQXdCBMcFd-cxgUfwFQOsQ0RGMEnBLicMn6X7loWPNZgKA&oe=6B26586B"
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t45.5328-4/933366848_4267308423403133_8032520349361973004_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=ac0cca&_nc_ohc=s9ZEg7jWSHQQ7kNvwElxgMx&_nc_oc=AdpaCfQAue7xY8BOPCobRid17m6ibmOcbha2PgRPI11d3Bjz-Z6TpJhVCZQUOYMyFuT__6KwztNbKuVF1qaj7SjJ&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=3Rudhm6grJPX5FeomccXMA&oh=00_AQWABvs8umGbNXabvGBZ8_KdqzctQ_5Xjr2xpNPUQoAt9A&oe=6B27012B"
     },
     {
       "id": "2675088736250449",
@@ -2507,7 +2287,7 @@
       "price_text": "£500",
       "status": "Sold",
       "url": "https://www.facebook.com/marketplace/item/2675088736250449",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/910539669_2681931398909996_7561060354814892623_n.jpg?stp=c0.169.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=06bf00&_nc_ohc=ypSApNwbdCkQ7kNvwHFAqgj&_nc_oc=AdqS63qa8abH8t3UBesm8JOQjKLsvo2lyAMElLbUHMIjRu0yMkNonSRtrhNrq7KT8kSKZB-z3T0Y0MlMLscoqCdE&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&_nc_gid=DYv0cc7MLbxTNKUuOJlYOg&oh=00_AQUx2rrliSSPg9UH6nfzf5j6rHAhjsWimKiVUf8adcDPiQ&oe=6B266046"
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/910539669_2681931398909996_7561060354814892623_n.jpg?stp=c0.169.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=06bf00&_nc_ohc=ypSApNwbdCkQ7kNvwHvzm59&_nc_oc=AdoAFtKDaPhMePWHb1C9G0Fwx4izLmNFuZrhNb0ouiybKg4ybilnxTP_xMaMneoX-2QNTW8g9mpQJcOsUJ37ffo_&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=3Rudhm6grJPX5FeomccXMA&oh=00_AQUr7BE9UOsGRrnV5zQY06tdzJBow57sMAE_V3SAJuPUpA&oe=6B270906"
     },
     {
       "id": "1082032414691287",
@@ -2516,7 +2296,7 @@
       "price_text": "£300",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1082032414691287",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t45.5328-4/854827289_2572210193205886_7880702373388457175_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=ac0cca&_nc_ohc=Md01J7bfebMQ7kNvwGThwHS&_nc_oc=AdoZLCtdH9MWCcBsRJwFqlOwW6HFksXbjPeJFYpXyc_s7F5KNNMeqMPy2QBoPQ5-bOivYjtM0Cfg7iLRnx3s9C_8&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&_nc_gid=DYv0cc7MLbxTNKUuOJlYOg&oh=00_AQUhpA5pia60SZP9Vc69eB51yHlfJjHi5OqyvqbTv8wzsw&oe=6B265BF7"
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t45.5328-4/854827289_2572210193205886_7880702373388457175_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=ac0cca&_nc_ohc=qn549L5ihVMQ7kNvwFgik1s&_nc_oc=AdoKwJMW4nyp7XGbk-oVfZf3QwKWXZdzPQGThypY_kgaLL2OZXHmFkOFyVK6hKZUOo3_nTX_XDVKpXkPOTX6UWqK&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=3Rudhm6grJPX5FeomccXMA&oh=00_AQXIIJ8HrCcJDCrfee81FZYqhboDyl2y2ggUXkyd224CKQ&oe=6B2704B7"
     },
     {
       "id": "29102713029328974",
@@ -2525,7 +2305,7 @@
       "price_text": "£15",
       "status": "Sold",
       "url": "https://www.facebook.com/marketplace/item/29102713029328974",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t45.5328-4/784619247_1817337366108533_1213242952376078413_n.jpg?stp=c0.35.403.403a_dst-jpg_p403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=ac0cca&_nc_ohc=tX15dSClbJUQ7kNvwEsHKa3&_nc_oc=AdolgS1-E9qui3Z2k1j5TJIBukcVBSPT9o3R-mKmamcIzO_bJsJiXkp0baAsy8Ph3anCS0Amh9KOoew2koR48Zxj&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&_nc_gid=DYv0cc7MLbxTNKUuOJlYOg&oh=00_AQVUCSnNVLmSO4Rkg_CqcOlqGV3YX9EASIOAqmCwPKtc_A&oe=6B265C31"
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t45.5328-4/784619247_1817337366108533_1213242952376078413_n.jpg?stp=c0.35.403.403a_dst-jpg_p403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=ac0cca&_nc_ohc=tX15dSClbJUQ7kNvwGV5QCe&_nc_oc=AdogxTA6wM5m76f9ndYG-GhdTruRqSgtjgTCiDAPOUtshchmb1IG3IRxFlUSDaSUNVir91YrY1ap4vX2QsFGdGWD&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=3Rudhm6grJPX5FeomccXMA&oh=00_AQVdn0ieDx6gH8ZIJdoo6TJk63bN6szNhBmkE_QuIG-f_A&oe=6B2704F1"
     },
     {
       "id": "28337615035870849",
@@ -2534,7 +2314,7 @@
       "price_text": "£90",
       "status": "Sold",
       "url": "https://www.facebook.com/marketplace/item/28337615035870849",
-      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t45.5328-4/784431598_1078439571409578_5349989712860604812_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=109&ccb=1-7&_nc_sid=ac0cca&_nc_ohc=-ryyzm6oSMsQ7kNvwFAN0kZ&_nc_oc=AdqEdlc3ytghq8k4eNTleQZL44-btl52OZgodL_A7NmEPzI_7oAj33YuWBn0r79jyWzqx_42-zNlQWbt4A-80rZz&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&_nc_gid=DYv0cc7MLbxTNKUuOJlYOg&oh=00_AQUyUC7XLQzR67LFuxgDWF0kwHycLBeTxDVUxWlGfU1nAA&oe=6B266854"
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t45.5328-4/784431598_1078439571409578_5349989712860604812_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=109&ccb=1-7&_nc_sid=ac0cca&_nc_ohc=-ryyzm6oSMsQ7kNvwEnH1-W&_nc_oc=AdoJ74dSmQYleyxp-IV3PWNOINhSa8VYjjehYBGTcL8g_kzEFWqxFwAruZE2Xx_Ga12SBhvrpaf9IEjo2KToc66j&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=3Rudhm6grJPX5FeomccXMA&oh=00_AQVJfSTaCFM8dlqtlrTUaYej54Gz0lqzsX7GhdMj5DCsNg&oe=6B26D8D4"
     },
     {
       "id": "1413311720667704",
@@ -2543,7 +2323,7 @@
       "price_text": "£200",
       "status": "Sold",
       "url": "https://www.facebook.com/marketplace/item/1413311720667704",
-      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t45.5328-4/782570726_2286263092123576_8572945846831872497_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=ac0cca&_nc_ohc=YOVs8PXRhIgQ7kNvwHlylX_&_nc_oc=AdrNf2QIKP0dcch91MsLzQogSxI9BFY12Xw9kSOMD6-x-ExFf8tRYtjwNVchrLc8fjbsRnAzzoi_ktOh3AYzG-y9&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&_nc_gid=DYv0cc7MLbxTNKUuOJlYOg&oh=00_AQVLnCKcf0uMO1RT5ZeGLS63n6-S84lCHL3bb3M2kCR9IQ&oe=6B265F48"
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t45.5328-4/782570726_2286263092123576_8572945846831872497_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=ac0cca&_nc_ohc=YOVs8PXRhIgQ7kNvwEjbmE8&_nc_oc=AdoHMkrbdHYYBWtAwz86w-VZNQ82iybn1_yW9ijPqiNnZPlhU6hzezQ20G0qx0Jy_SQsTWHgcHI39lIouLPcg1tY&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=3Rudhm6grJPX5FeomccXMA&oh=00_AQUWBTwRnQE6VMML_zSVSKRbZppihsWOv2ZPc7F_bzq1Mg&oe=6B270808"
     },
     {
       "id": "28921926700727330",
@@ -2552,7 +2332,7 @@
       "price_text": "£5",
       "status": "Sold",
       "url": "https://www.facebook.com/marketplace/item/28921926700727330",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t45.5328-4/779090412_882365201395147_5886997599651415437_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=ac0cca&_nc_ohc=5GQ-WdA4nf4Q7kNvwGFzFjX&_nc_oc=AdoEObETdZmqsRZRkzNv8lvqfuMDjHp1nLcilz345S-C1V0JoM86sr9gEMZ4wDG8RrGXjANqEwmuuNo4dZA-9UxP&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&_nc_gid=DYv0cc7MLbxTNKUuOJlYOg&oh=00_AQV5MfGZGOfxz72dNMIFS7_OB57sW2s8Orb03djy3o6JeA&oe=6B267047"
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t45.5328-4/779090412_882365201395147_5886997599651415437_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=ac0cca&_nc_ohc=5GQ-WdA4nf4Q7kNvwFGX6xb&_nc_oc=Adr8rVEcQSIFgn10uexDuwzjvVS5X2MpZdWDy2a_ehwGEtfTnRgvxBamerq1b8Sby1-0L7k8iaiMSuYP_NOIZh05&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=3Rudhm6grJPX5FeomccXMA&oh=00_AQXVN39VgoNhb_abm4dchjhBm6JKSjTETL6V2Qfecg4fIw&oe=6B26E0C7"
     },
     {
       "id": "2915096808838514",
@@ -2561,7 +2341,7 @@
       "price_text": "£40",
       "status": "Sold",
       "url": "https://www.facebook.com/marketplace/item/2915096808838514",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t45.5328-4/775319916_1552728799945379_1829428435278716102_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=ac0cca&_nc_ohc=XIC1rsflyVEQ7kNvwEnMdA6&_nc_oc=AdpzBqbeGdmaseCXDehqMcBtshsjsofOKlkukKRdDEAdw4Bc21-lQyZVs4WN-xCgX2Cp5fCHhk-EyT3M2x6_aijg&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&_nc_gid=DYv0cc7MLbxTNKUuOJlYOg&oh=00_AQXRMVDGZ0Gcw5-5SHZWPoId5AXb4YN96nTtpnq_57y9Kg&oe=6B265952"
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t45.5328-4/775319916_1552728799945379_1829428435278716102_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=ac0cca&_nc_ohc=qGSlOo5ohxkQ7kNvwE7r4XB&_nc_oc=Adr4IpDE4qWFtf1vnXJbr4WvDsii4-oc-jPrX4a6BejIo2qGLnjqoioIOdur3SxQGccV9HrHbBkOuRccuXCZykAt&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=3Rudhm6grJPX5FeomccXMA&oh=00_AQXGj4OWJpSUCfYETSbGvMiEyST0QcuUMiDoaV-Y2rKzFw&oe=6B270212"
     },
     {
       "id": "2135123717333104",
@@ -2570,7 +2350,7 @@
       "price_text": "£400",
       "status": "Sold",
       "url": "https://www.facebook.com/marketplace/item/2135123717333104",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t45.5328-4/700712359_1223519006404326_4990726874121532466_n.jpg?stp=c0.66.403.403a_dst-jpg_p403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=ac0cca&_nc_ohc=EtCuK_fkJtkQ7kNvwFbRG1g&_nc_oc=Adoy6D85zd7q3DXmaEPZ30F1LxtRyDPSz4k0h8VAeu_OUkLoV-spXMOJ9Iu2Q1T0c2YgfbOv6FTstZCbwX88lrs3&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&_nc_gid=DYv0cc7MLbxTNKUuOJlYOg&oh=00_AQVYY2QJAlbPps2MaBe9zc_ZaawDRKYPf5DslDJ1eYHL0g&oe=6B264068"
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t45.5328-4/700712359_1223519006404326_4990726874121532466_n.jpg?stp=c0.66.403.403a_dst-jpg_p403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=ac0cca&_nc_ohc=EtCuK_fkJtkQ7kNvwEzQqOH&_nc_oc=AdrEVRQBJk8TQUBvzr2tkBOUydVHaY_MMvjUTdXtdFWew-DWL5B8hm_FBdzwyuytdx0RL9VbNOdwIpKWZ4qb01Yz&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=3Rudhm6grJPX5FeomccXMA&oh=00_AQXmtq_dug3TBW-gfWroIfytF64uH3RNtz5yt74J3eDLrw&oe=6B26E928"
     },
     {
       "id": "1651119579636385",
@@ -2579,7 +2359,7 @@
       "price_text": "£350",
       "status": "Sold",
       "url": "https://www.facebook.com/marketplace/item/1651119579636385",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t45.5328-4/639060610_1958968774969914_6897010974699785859_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=ac0cca&_nc_ohc=nCbckm7VlBwQ7kNvwFw4oGt&_nc_oc=AdrcAQyMX1weyQ0YSkKzp4F5NzZylgWfTZdkleuPVtnpiuB0FwdYHU8RKey9QyugbJ_8r_ruah5Kqi7JBnF1jWoz&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&_nc_gid=DYv0cc7MLbxTNKUuOJlYOg&oh=00_AQXYJ29ns-or9BJPaKziHrtq8NaYnrUmOwbQYoVkmCBORQ&oe=6B265534"
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t45.5328-4/639060610_1958968774969914_6897010974699785859_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=ac0cca&_nc_ohc=nCbckm7VlBwQ7kNvwFoGET3&_nc_oc=AdrpsiAVcJVNusCBGDUj_z-AURa7i42jIH_CGlzJpeQ0BVFflKn4qVgZRgVJ1mcRLN2AUJK7sljAIs-sV04HPKEj&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=3Rudhm6grJPX5FeomccXMA&oh=00_AQVm2UD7hlmfMbCcoov4Xu6kPSMBgKV2arvyc6KKMVI4Ng&oe=6B26FDF4"
     },
     {
       "id": "915038027578914",
@@ -2588,7 +2368,7 @@
       "price_text": "£40",
       "status": "Sold",
       "url": "https://www.facebook.com/marketplace/item/915038027578914",
-      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t45.5328-4/631986180_918778110533635_1070582668048983565_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=ac0cca&_nc_ohc=iGt_Sy4G4VIQ7kNvwFxACwq&_nc_oc=AdpQhmQHotpNn9aZO7S9bm3v9K23oW53NI_n6KaII4GPLDJK6lNGwiRndsWpNz0rH4v5ZWgGq0LW3XsAT7nVhLrd&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&_nc_gid=DYv0cc7MLbxTNKUuOJlYOg&oh=00_AQX_cqFTLsvxYCOKunnFYhMZBDXPGh_MVWSbzLB4j81Uog&oe=6B2653FD"
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t45.5328-4/631986180_918778110533635_1070582668048983565_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=ac0cca&_nc_ohc=iGt_Sy4G4VIQ7kNvwFR5GqL&_nc_oc=AdrWAl0eZwJXHR34vmTrR7VcgmPBG1o8idpxGM5K3PzZNNaY8yAuFgkWG88wFZJ9XYLVkIB-tuJZp3yecIV77uEq&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=3Rudhm6grJPX5FeomccXMA&oh=00_AQWAGUmaZNPO4bDY-Njfm5dcMqpsg9SHSGbT4FGOONrisg&oe=6B26FCBD"
     },
     {
       "id": "1376839057104503",
@@ -2597,7 +2377,7 @@
       "price_text": "£400",
       "status": "Sold",
       "url": "https://www.facebook.com/marketplace/item/1376839057104503",
-      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t45.5328-4/622781295_876384648648307_2936407559510378109_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=ac0cca&_nc_ohc=HVYwRGelfTwQ7kNvwEcrvub&_nc_oc=AdpN9bN1ROnxZdx1-f4XdIm3fbhgaLr76XnVY2za6hGSUihF04PErTpNPe6arR9FUeX8n0KJe5G4f9WyfY2SZ-eo&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&_nc_gid=DYv0cc7MLbxTNKUuOJlYOg&oh=00_AQV8dPiM_99zE7l8N4zsyDD4ofx4FmCJShdLIxrnbRdx7Q&oe=6B265D47"
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t45.5328-4/622781295_876384648648307_2936407559510378109_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=ac0cca&_nc_ohc=HVYwRGelfTwQ7kNvwF8pHTB&_nc_oc=AdonkWbq5HP7cBfBVlpz37qXW094-uMHhn3ehWa1fbVjD1QXQs2gfDC_IyAUpLCNhVgDOCZe56Jh950SafdwKSE-&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=3Rudhm6grJPX5FeomccXMA&oh=00_AQWYENs0W4Zr3Y_JD6jnMh0CvCQbFugCNiwDeSp8SwEY-A&oe=6B270607"
     },
     {
       "id": "28145122411776614",
@@ -2606,7 +2386,7 @@
       "price_text": "£50",
       "status": "Out of stock",
       "url": "https://www.facebook.com/marketplace/item/28145122411776614",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t45.5328-4/780672435_2012772879376147_3645396319125401137_n.jpg?stp=c66.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=ac0cca&_nc_ohc=_9iPjrMHgVoQ7kNvwFNg8Kf&_nc_oc=AdpLrYkdewua5-VN3r-U1ic7AzefSh7SEcToxwGVi73zu4Ws7p90fMKtOAYEjCrsMesLhn194-2FbtHmEaHQbL18&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&_nc_gid=DYv0cc7MLbxTNKUuOJlYOg&oh=00_AQVO1Fgf3ssCKOjUxlhhKdAy-4pXktyKZVmRn1izeuB16A&oe=6B263D45"
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t45.5328-4/780672435_2012772879376147_3645396319125401137_n.jpg?stp=c66.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=ac0cca&_nc_ohc=_9iPjrMHgVoQ7kNvwGhKE6L&_nc_oc=AdoVGgGiVsExhxNPMMsITgYhtMFMzWcGE3M4HwaCp3opWi33eq9VSyu2WrB46joywiJkNA3VXR--1jUs04cosQTQ&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=3Rudhm6grJPX5FeomccXMA&oh=00_AQVtLRU9Iv3lFi_niCL9v4Mmt5gru94B4HYzYxcEUpVrwA&oe=6B26E605"
     },
     {
       "id": "619629177718892",
@@ -2615,7 +2395,7 @@
       "price_text": "£250",
       "status": "Sold",
       "url": "https://www.facebook.com/marketplace/item/619629177718892",
-      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t45.5328-4/484494995_1402655777568915_910366296640379117_n.jpg?stp=c66.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=ac0cca&_nc_ohc=nk2nQqRLKpwQ7kNvwEhFJ92&_nc_oc=AdrAlObsChWOD2EpbjM1NmWfLb-trG4aCmz74p-4R98WxaNqnwoMux44F3tupF8eoVLYltQPSQjWgSRtBS-yNkVI&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&_nc_gid=DYv0cc7MLbxTNKUuOJlYOg&oh=00_AQVKVUyEXVq_nIkJxfwrSqAXVZZnmvyVm2MbEjRfq9upBA&oe=6B266C9C"
+      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t45.5328-4/484494995_1402655777568915_910366296640379117_n.jpg?stp=c66.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=ac0cca&_nc_ohc=nk2nQqRLKpwQ7kNvwGqEQW-&_nc_oc=AdoDP5vxEkq_NOwSbHu1WiXezYRw9Cnqy4B301fxetyKejSzkNEI8cp4XkhxZRxJq8VQCFnnHYkQhJMJT59fG6mU&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=3Rudhm6grJPX5FeomccXMA&oh=00_AQV7W4YBAOxcQC72beiSOIfq7gsogFaxRaDTvpCw4S7DXg&oe=6B26DD1C"
     }
   ]
 }
