@@ -1,7 +1,7 @@
 {
   "feed": "mx5-marketplace",
   "version": 2,
-  "generated_at": "2026-12-14T23:21:33Z",
+  "generated_at": "2026-12-15T00:13:43Z",
   "combined_url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/feed.json",
   "endpoints": [
     {
@@ -71,7 +71,7 @@
       "id": "hardtops",
       "label": "Hardtops",
       "description": "MX-5 hardtops, UK-wide.",
-      "count": 7,
+      "count": 8,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/hardtops.json"
     },
     {
@@ -120,7 +120,7 @@
       "id": "mx5-nearby",
       "label": "MX-5 posts near Bonnyrigg",
       "description": "General MX-5 listings within ~50 miles of Bonnyrigg EH19, newest first.",
-      "count": 3,
+      "count": 2,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/mx5-nearby.json"
     },
     {
@@ -132,7 +132,7 @@
     }
   ],
   "notes": [
-    "image_url values are signed Facebook CDN links: they expire. The feed is refreshed every 6 hours with fresh ones; apps should fall back to a placeholder if an image fails to load.",
+    "image_url values are signed Facebook CDN links: they expire. The feed is refreshed every hour with fresh ones; apps should fall back to a placeholder if an image fails to load.",
     "first_seen_at is when the feed first saw the listing; use it (or listed_at) for 'new' badges.",
     "vvt-cars only includes listings that mention VVT; prices over £600 are offer targets, not budget matches.",
     "Listings can appear in several categories; in feed.json each listing carries a `categories` array. Per-category endpoints live under api/."

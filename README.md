@@ -1,7 +1,7 @@
 # MX-5 Marketplace Feed / personal API
 
 JSON endpoints of Mazda MX-5 Facebook Marketplace listings (UK-wide),
-gathered and refreshed every 6 hours by Muse for Craig's MX-5 Marketplace
+gathered and refreshed every hour by Muse for Craig's MX-5 Marketplace
 Watch app.
 
 ## Endpoints
@@ -28,5 +28,5 @@ All endpoints serve `Access-Control-Allow-Origin: *`. Listing fields:
 `first_seen_at`, `status`, `url`, `image_url`, `description`.
 
 Note: `image_url` values are signed Facebook CDN links that expire; the
-6-hour refresh replaces them. Apps should fall back to a placeholder if an
+hourly refresh replaces them. Apps should fall back to a placeholder if an
 image fails to load.
