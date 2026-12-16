@@ -1,29 +1,10 @@
 {
   "category": "vvt-loom",
   "label": "Mk2.5 VVT engine looms (hunt)",
-  "description": "Craig's hunt: Mk2.5 1.8 VVT engine looms, plus VVT engine listings offering a full loom separately.",
-  "generated_at": "2026-12-15T10:50:52Z",
-  "count": 2,
+  "description": "Craig's hunt: Mk2.5 1.8 VVT engine looms (loom/harness in the title with VVT/Mk2.5 stated), plus VVT engine listings whose description offers a full loom. A VVT engine with no loom mentioned does not count.",
+  "generated_at": "2026-12-16T10:49:26Z",
+  "count": 1,
   "listings": [
-    {
-      "id": "1318651877091284",
-      "category": "vvt-loom",
-      "title": "MX5 NB 1.8VVT Engine",
-      "price_gbp": 200.0,
-      "price_text": "£200",
-      "location": "Tonbridge, Kent",
-      "distance": "570 km",
-      "condition": "Used – Good",
-      "year": null,
-      "mileage": null,
-      "transmission": null,
-      "listed_at": "2026-12-14T15:29:58.000Z",
-      "first_seen_at": "2026-12-14T23:20:33Z",
-      "status": "Available",
-      "url": "https://www.facebook.com/marketplace/item/1318651877091284",
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/938189538_2130351207595262_4254918444481488614_n.jpg?stp=c0.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=fee228&_nc_ohc=IeXmRpYDCkMQ7kNvwHlUqtB&_nc_oc=Ado9sGkST1mx6cUwloOCdBBkcPd1RbrmW-IUDE4Yjzktx_LPYlz5v-97WZA6ICCrwRoF0Ph8ucBLGiR5IIxLVBkx&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=OtGkq_w5fHKm_2o9HSqU-Q&oh=00_AQXFb2KOC1HDAg5jEMVRlXQuS3_TGT7j-UgtmtEA28Xovw&oe=6B26DEC6",
-      "description": "Runs well no issues apart from an oil leak (suspect valve cover). On 90k miles! Features silicone hoses!\n\nAny questions please feel free to ask!!!"
-    },
     {
       "id": "1855107279133399",
       "category": "vvt-loom",
@@ -40,7 +21,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1855107279133399",
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/934771484_1672845374578863_3088741988965318427_n.jpg?stp=c0.235.403.403a_dst-jpg_p403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=fee228&_nc_ohc=OSl_NI8jSmQQ7kNvwEGw0y-&_nc_oc=AdoVPlYN0HW_vswKZIatJ0Aebxjwlr5rbBNfsjY-IuQ6sSL3tyfw7D8ZJmrOyZGPVlJPBguUWVGAulmV5dvH6gZW&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=OtGkq_w5fHKm_2o9HSqU-Q&oh=00_AQXaMlK5cUOvOWScetxsIM7_G49NNPtj9WNNNMc0nYG-5w&oe=6B270A3E",
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.84726-6/934771484_1672845374578863_3088741988965318427_n.jpg?stp=c0.235.403.403a_dst-jpg_p403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=fee228&_nc_ohc=M_G5fqvFLYMQ7kNvwEKRYet&_nc_oc=AdrHFKbL4C-tsrq_M5YOyhtNwtAAqdEvVbBEFeE0nL64gqBT7L-IyW6Ay7jd_YfswhoCobFU1ioHr1yf5DvyRpFN&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=cpd0LxRqo70x4IHTuxsTnA&oh=00_AQU5s3LqKbBpOZyxAIGk97mxI90Dy9dGfmb0Ec9kPnmejw&oe=6B28237E",
       "description": "Bought for a project that never happened. Came from a reputable breaker of mx5s\n\nGot engine and box on 88k\nClocks\nKeys\nFull looms\nEverything thats needed for it to run. \n\nBeen in dry storage for about a year after these photos where taken so isnt as clean. Turns over by hand.\n\nPriced to sell quick £400"
     }
   ]

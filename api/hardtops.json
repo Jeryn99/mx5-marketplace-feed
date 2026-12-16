@@ -2,9 +2,47 @@
   "category": "hardtops",
   "label": "Hardtops",
   "description": "MX-5 hardtops, UK-wide.",
-  "generated_at": "2026-12-15T10:50:52Z",
-  "count": 6,
+  "generated_at": "2026-12-16T10:49:26Z",
+  "count": 7,
   "listings": [
+    {
+      "id": "2225854048336062",
+      "category": "hardtops",
+      "title": "Mk1/2/2.5 Mx5 Hardtop",
+      "price_gbp": 640.0,
+      "price_text": "£640",
+      "location": "Derby, Derbyshire",
+      "distance": "350 km",
+      "condition": "Used – Good",
+      "year": null,
+      "mileage": null,
+      "transmission": null,
+      "listed_at": "2026-12-15T23:34:29.000Z",
+      "first_seen_at": "2026-12-16T02:02:06Z",
+      "status": "Available",
+      "url": "https://www.facebook.com/marketplace/item/2225854048336062",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.84726-6/936558304_1175266124865677_3019542612155094905_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=111&ccb=1-7&_nc_sid=fee228&_nc_ohc=FvOW3WSw4rgQ7kNvwHxt0HV&_nc_oc=AdqTU4vvE_t0BbCFg7mKUYA_UC57At3nwG1J-u20tqSsVYcJf9CVVPdzZqFssJbdORGRVp1caPumOOKlW06tM1k9&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=VkUpsfYfL8XbIPLk2QGbzA&oh=00_AQXMbNDL95Ttts_JmsU4XxHwWgEJIGDj8Nss9BrbFiyqjw&oe=6B283193",
+      "description": "£640\n\nSeal needs sorting or replacing on the rear. Extremely common now they’re getting to this age"
+    },
+    {
+      "id": "1552522273377798",
+      "category": "hardtops",
+      "title": "Mx5 na/nb hardtop",
+      "price_gbp": 470.0,
+      "price_text": "£470",
+      "location": "Wakefield, West Yorkshire",
+      "distance": "270 km",
+      "condition": "Used – Good",
+      "year": null,
+      "mileage": null,
+      "transmission": null,
+      "listed_at": "2026-12-15T14:25:10.000Z",
+      "first_seen_at": "2026-12-15T15:40:54Z",
+      "status": "Available",
+      "url": "https://www.facebook.com/marketplace/item/1552522273377798",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.84726-6/930285090_4760027547655259_672513319004225283_n.jpg?stp=c66.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=fee228&_nc_ohc=0G8MS1W77cQQ7kNvwF3whC6&_nc_oc=AdpYHzEPCUMU6lKaGW1P8-xdMjNNjOPB69yGjQ0IraQeSW5oPksER_7ZkFE1T22WzV3ZakbVIIQJIq994Y4eoSuK&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=VkUpsfYfL8XbIPLk2QGbzA&oh=00_AQXP7j31Uac8D18x4jk3VuAO-p9hnSRlXa7A11mUSVsFSA&oe=6B284C19",
+      "description": "watertight, has rear heated screen, It looks like Supreme / Midnight Blue Mica (Code 22A)"
+    },
     {
       "id": "2160093581541431",
       "category": "hardtops",
@@ -21,7 +59,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2160093581541431",
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/963596792_1151535277481985_2197155914501406574_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=fee228&_nc_ohc=ECNKyxDQsysQ7kNvwFphYcA&_nc_oc=AdqPqT61kcFHuFVds2t12E-Ia3Nu0NgOVDyBVVO9A0xTBoIAXyytLhQtG5s2ALCwqTPk-Eau7T1ZnSyqg1eB4jVz&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=0xwH1KSTI47BwAXfDHQoWw&oh=00_AQVjUsqmOPN59k7rF3Qg440NIWoIcItzT--68slmfwmd6g&oe=6B26D809",
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.84726-6/963596792_1151535277481985_2197155914501406574_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=fee228&_nc_ohc=uWn4BSg1aE0Q7kNvwH636oW&_nc_oc=Adq_dLDyjyDGU0FTf2KMpfILZvU1lyHbRVXwONgeapPRRqoVylkLYpOFUsqHhJD5litAulFkN1tPyViwsb7etx6R&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=VkUpsfYfL8XbIPLk2QGbzA&oh=00_AQUSJnlT6RPgzZYFsNajjIw-DGMt_y6xDhhdCOWvNs56hQ&oe=6B282989",
       "description": "£525"
     },
     {
@@ -40,7 +78,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/4747272175517982",
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/922120541_1640895481386091_1813953640446696082_n.jpg?stp=c0.234.403.403a_dst-jpg_p403x403_tt6&_nc_cat=111&ccb=1-7&_nc_sid=fee228&_nc_ohc=gOFp8R8KBBQQ7kNvwEULtIp&_nc_oc=Adr_NiLuZfXU8Fpc2vEySuKpCyEkYrGKiS1J6sWyoiH6f2N8mtAU2fShBwPChCqse5h-5FM0efVH83dMHc9JYH2q&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=0xwH1KSTI47BwAXfDHQoWw&oh=00_AQXCfSDyTIuxG2FIWutEzvB63rIPX25sfX-hKB90RW2apg&oe=6B26F9D6",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.84726-6/922120541_1640895481386091_1813953640446696082_n.jpg?stp=c0.234.403.403a_dst-jpg_p403x403_tt6&_nc_cat=111&ccb=1-7&_nc_sid=fee228&_nc_ohc=gOFp8R8KBBQQ7kNvwHJDrHW&_nc_oc=AdpfhCKTbdVti0Y1PlA5OzpO4ZAzz_pcNkyWKarYK_iezU0biYhgjRBM1ErgWvu0khtzZMWIDPHkEN_cL6iSfiuV&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=VkUpsfYfL8XbIPLk2QGbzA&oh=00_AQWvzKL6E9kN5mxt2L0haOIaumE7A_rAhsH3rDA4ZLAUCQ&oe=6B284B56",
       "description": "Great condition silver hardtop heated rear screen\nIm in need of a gloss black one with heated screen\n\nMessage if you open to swaps must be same or similar condition"
     },
     {
@@ -59,7 +97,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1862497855009067",
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/963883100_990430960529906_6039138581745174663_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=fee228&_nc_ohc=kYTtReBxUecQ7kNvwFToGbe&_nc_oc=Adq1ZB_nAGHwpOBWgWHBxySzB96Bjt0FWZ_xOH4hYwDXPImw5evb5fHb522zeUATDK5Z88_WoK3rqsBrXZrimz30&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=0xwH1KSTI47BwAXfDHQoWw&oh=00_AQWMeys_1ahaGQFVqcf23vhafBZ8l-01PZPPgutsi_0jsg&oe=6B26E6B9",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.84726-6/963883100_990430960529906_6039138581745174663_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=fee228&_nc_ohc=kYTtReBxUecQ7kNvwEmfL46&_nc_oc=AdpvnPg_fjTNvi4JdtNU5bHRYV0NhftMDoE8rcf4C3lnBZukCx76xxk9uwdtkj_xyuySG_sa2-BB0EasbybpbjjP&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=VkUpsfYfL8XbIPLk2QGbzA&oh=00_AQXcZHbKW4BBPmFvHHcPeZZAGKOl8HOfv3Y_Mpf2gVx8WA&oe=6B283839",
       "description": "Black hardtop in great condition with normal wear and tear. Has a heated glass rear window and comes with the hardtop mounts and a storage cover.\n\n£600. Collection from Dunsfold, Surrey."
     },
     {
@@ -78,7 +116,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1176899818322573",
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/939744397_1692763142308203_8729864338959952670_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=fee228&_nc_ohc=pJUmQ7ntv6QQ7kNvwGWc039&_nc_oc=Adpj2g4pbbie6HjfyjFxCWtyA2drYgR29fTCHD0RLA8_SKB8N2aLQubsE8Rm7CJtxYzPNBVnBvc7R75PwRATrYls&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=0xwH1KSTI47BwAXfDHQoWw&oh=00_AQUYGhsv1G1pISDFbESo2wbfMLuYoFaeZTzWRcr95yFZ2w&oe=6B26E9B0",
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.84726-6/939744397_1692763142308203_8729864338959952670_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=fee228&_nc_ohc=Ik63fNxhPpsQ7kNvwEmnMHO&_nc_oc=AdoDdYVSUrZBLPD5JObbcKQjVCUehl2dLbP2R_pSVsJzH-qRFgdREZAt7I9s-7pAYM53QvjXjlJWEjukVbjSSR_k&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=VkUpsfYfL8XbIPLk2QGbzA&oh=00_AQXhwZ56z6DGfSdgv53ucxoVuSOuviMk5GRx5BQoeuji6A&oe=6B283B30",
       "description": "Mazda mx5 mk1/2/2.5 hardtop \n\nIn black \n\nSeals are good \n\nLatch is good \n\nHeated rear screen \n\nOverall good condition\n\nSmall paint mark on front edge but not on the main top \n\nCollection from Manchester m13\n\n£700 or nearest offer"
     },
     {
@@ -97,27 +135,8 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1134854739158658",
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/936173488_2737607283363978_8501659364313546638_n.jpg?stp=c66.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=fee228&_nc_ohc=b3fFJZVDbaQQ7kNvwH4K9mG&_nc_oc=AdrsKQMW7Bf8QyM7gc0GCawuh58Kk9XfHrkpi2ZOu2HWDVKXnBNe35d-GoN2INcnGmnbes-DvozTxmXJWWZEk4kk&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=0xwH1KSTI47BwAXfDHQoWw&oh=00_AQVQ8G0d85Kx8ykIhJXJnXLPpS0Zv57D4O97FktxAgR0FA&oe=6B26FA11",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.84726-6/936173488_2737607283363978_8501659364313546638_n.jpg?stp=c66.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=fee228&_nc_ohc=b3fFJZVDbaQQ7kNvwHYuQHY&_nc_oc=Adr6l9qb4_Zn6Z-ZGHnMY8gSjDdTI5OFhabWg2YnQayxyNqajJVuDvkLZBoqBRMzd7oXaU00uHDtQZ5tsvmrwzzD&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=VkUpsfYfL8XbIPLk2QGbzA&oh=00_AQXsIHJcUgmv87ECRZ5bnDpnRyx6RVSADgtYpf_y4wB-Ow&oe=6B284B91",
       "description": "Mazda mx5 mk1/2/2.5 hardtop \nIn white\nSeals are good \nOverall good condition \nWants a good clean \nCollection from sy13 "
-    },
-    {
-      "id": "1631614111587701",
-      "category": "hardtops",
-      "title": "Mx5 Hardtop",
-      "price_gbp": 600.0,
-      "price_text": "£600",
-      "location": "Stockton-on-Tees, Cleveland",
-      "distance": "190 km",
-      "condition": "Used – Like new",
-      "year": null,
-      "mileage": null,
-      "transmission": null,
-      "listed_at": "2026-12-13T10:19:44.000Z",
-      "first_seen_at": "2026-12-14T23:20:33Z",
-      "status": "Available",
-      "url": "https://www.facebook.com/marketplace/item/1631614111587701",
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/933673492_2144445182858174_4705022136675163038_n.jpg?stp=c0.156.403.403a_dst-jpg_p403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=fee228&_nc_ohc=FDh6NlNZ47sQ7kNvwG1VZGx&_nc_oc=Ado8hb612Aaao8CIAiQDhCjOO_HnAeXnWO9lp41fGiBSHuWfsrKwYsHVDfeY0v1BwI7TIUzPU4h2yXUehfjbAt8P&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=0xwH1KSTI47BwAXfDHQoWw&oh=00_AQUvnKLGoDlPqOiupqpf06KtAFiEulaEwjJTHCvwNYNopw&oe=6B26FC7D",
-      "description": "Mint condition mx5 hardtop with hardtop lip/spoiler \n\nOpen to negotiations"
     }
   ]
 }

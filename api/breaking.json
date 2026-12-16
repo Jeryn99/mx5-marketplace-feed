@@ -2,9 +2,28 @@
   "category": "breaking",
   "label": "Breaking & spares",
   "description": "Cars being broken and spares-or-repairs listings, UK-wide.",
-  "generated_at": "2026-12-15T10:50:52Z",
-  "count": 8,
+  "generated_at": "2026-12-16T10:49:26Z",
+  "count": 10,
   "listings": [
+    {
+      "id": "1167544412837586",
+      "category": "breaking",
+      "title": "Mx5 nc breaking",
+      "price_gbp": 12345.0,
+      "price_text": "£12,345",
+      "location": "Ely, Cambridgeshire",
+      "distance": "450 km",
+      "condition": "Used – Good",
+      "year": null,
+      "mileage": null,
+      "transmission": null,
+      "listed_at": "2026-12-15T17:58:26.000Z",
+      "first_seen_at": "2026-12-15T19:53:51Z",
+      "status": "Available",
+      "url": "https://www.facebook.com/marketplace/item/1167544412837586",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.84726-6/957166883_1357414573132871_9125511719515008049_n.jpg?stp=c0.66.403.403a_dst-jpg_p403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=fee228&_nc_ohc=K-gbNbxyM9IQ7kNvwHfn0Qa&_nc_oc=Adrt23TzKwAsb9nl2QdBcMbmw3IpCabbVQm5z2uzK2eiQYoidMWcIKzY-lryHQM8E_J6cnZ86KZGxJEtBUX46_fJ&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=O4Z0DA2QZBG3GHdBvA7H5g&oh=00_AQXszHpqqXGHm6BrjhKKKCi-rlOUs-vnHuJHBBM6V9ajWg&oe=6B283A91",
+      "description": "Mx5 nc 1.8 in for breaking \nall parts available \nGood running engine"
+    },
     {
       "id": "1900923594418373",
       "category": "breaking",
@@ -21,7 +40,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1900923594418373",
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/939768558_1487367670194085_1159410586513343100_n.jpg?stp=c156.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=fee228&_nc_ohc=vRa3RlUiVJcQ7kNvwEN2Fgx&_nc_oc=Adr2G_xA0p_3yO2td5rmsKgrdPUKs3eG89ODkMyK5tn2cZmmGhzm_dJ79iUG60_FlnAIvBVxhpNLBng6EtHL4JeW&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=VUiZu0pELZ8HazRercA1GA&oh=00_AQUxZC4-BbUt2wxxALnmNOKMSVUSzMc04ORNevDIer-20w&oe=6B26FE69",
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.84726-6/939768558_1487367670194085_1159410586513343100_n.jpg?stp=c156.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=fee228&_nc_ohc=vRa3RlUiVJcQ7kNvwG4mc8i&_nc_oc=AdqbGBZTrecZYvc_YhmdeF7WjcsBYCoRvwRGrnf0iQaOJacYufaX5EsGRUAkFYCV4DAdDRhhz8L5pMHTwW-W0ZoR&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=O4Z0DA2QZBG3GHdBvA7H5g&oh=00_AQUCWp03_DhyqnlBcQiRViMDmjqN22KlWuGoFcVl17mmuA&oe=6B284FE9",
       "description": "We run a number of mx5 mk1 race cars and strip cars beyond repair for spares we have extensive stock of spares if anyone is looking for something for your mk1  NA"
     },
     {
@@ -40,7 +59,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1188321430212276",
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/934327136_1601612298376482_6920215169634875341_n.jpg?stp=c66.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=fee228&_nc_ohc=20jjcC1R99gQ7kNvwFXMPV5&_nc_oc=Adp0HsRSMfcNZLOO1TOSh1CCmHabvEV0iB2QllyxahKYXLBepvv_F5KorPHJNuER-u0BQ_773bNLKqSxNoNu5hJ3&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=VUiZu0pELZ8HazRercA1GA&oh=00_AQV2gvIi_Lw3D0xJNJm81L4xUcRdeTtL3ZFeEVHL9Lg2jQ&oe=6B26F55B",
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.84726-6/934327136_1601612298376482_6920215169634875341_n.jpg?stp=c66.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=fee228&_nc_ohc=fmwT1IGw14gQ7kNvwEEDYN2&_nc_oc=Adp1U-L9L6_LSeuT3-dboRBE4ie6TTF8pn4k8mx8fgmyljEgeQ3gxBUWXe_EGpjfqoNaWvauqZG13kL4VwSmTs4U&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=O4Z0DA2QZBG3GHdBvA7H5g&oh=00_AQWndKvVtY1HcHPk2OFXhWu7ptnSrzbHlhAeI8DO6vJPEQ&oe=6B2846DB",
       "description": "Open to offers \n\nOr will separate\n\n\nComplete MX-5 Mk2 1.6 2004 long nose crank \n\nconversion kit\n\nMazda MX-5 Mk2 1.6 engine, gearbox and full conversion package\n\nEngine has been rebuilt with photos to prove \n\nSelling a complete MX-5 Mk2 1.6 drivetrain and ancillaries. It's ideal for a kit car, track build or engine conversion. I bought it for a project, but my plans have changed.\n\nThe engine has been cleaned and painted green (cam cover, inlet manifold and some ancillaries). It's been stored indoors and turned over periodically. I can turn it over for you on viewing.\n\nENGINE AND DRIVETRAIN\n\n- 1"
     },
     {
@@ -59,8 +78,27 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1045010581988931",
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/939601826_1607519351132336_3507618457165415873_n.jpg?stp=c0.66.403.403a_dst-jpg_p403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=fee228&_nc_ohc=DCz_sjmOYN0Q7kNvwG6FB4K&_nc_oc=AdqcTf76mWo3YTRCijXHAfP6BneHpHMT4E08TXVGI-yO2S2y-c-zL8bInNXr8stuWv3tJwTKQ6MF9UgZkibpqTNf&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=VUiZu0pELZ8HazRercA1GA&oh=00_AQUdUrqUJeBq1a7y42yRBAhENX4K9bsKQnFCKMeSGyGuPg&oe=6B26D648",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.84726-6/939601826_1607519351132336_3507618457165415873_n.jpg?stp=c0.66.403.403a_dst-jpg_p403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=fee228&_nc_ohc=DCz_sjmOYN0Q7kNvwGXKQMv&_nc_oc=AdqUl_-KJzqmqwJLvHNm2vcJFpB7TXUIN8RpX-BmeWTBgz1SAKAUyaPwQLZCbM4TZrYi9A-Qr2kzt7JY949VgB-p&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=O4Z0DA2QZBG3GHdBvA7H5g&oh=00_AQXdDXqDIzjTmseGVv_JX_IKotDOczzWzKe_SdjgxIq53w&oe=6B2827C8",
       "description": "Seats and harnesses-60.                                Gearbox-£40.                                                    Clockspring-£15.                                              Clocks-£25 also have a set in blue                B6ML 1.6 Ecu -£120.                                         Exhaust manifold -£40.                                        Centre console-£15.                                         Brake booster-£20.                                          Abs pump-£40.                                               Located Stevenage "
+    },
+    {
+      "id": "994882040048208",
+      "category": "breaking",
+      "title": "Nb2 mk2 mx5 parts Check description",
+      "price_gbp": 1234.0,
+      "price_text": "£1,234",
+      "location": "Longfield, Kent",
+      "distance": "550 km",
+      "condition": "Used – Like new",
+      "year": null,
+      "mileage": null,
+      "transmission": null,
+      "listed_at": "2026-12-14T11:06:12.000Z",
+      "first_seen_at": "2026-12-16T10:49:26Z",
+      "status": "Available",
+      "url": "https://www.facebook.com/marketplace/item/994882040048208",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.84726-6/933423765_2053424298703595_4903119380277789441_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=fee228&_nc_ohc=AvsQ3vIpA2QQ7kNvwGkEtj3&_nc_oc=AdpQ5fxiS_qdqGY0X2pvv0dRIg5ibNVB4gj18CXRsAoWFo2CH4DeCeOskdQhoU-qDHtII0bCHRw2gDRIPnpNLFqJ&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=O4Z0DA2QZBG3GHdBvA7H5g&oh=00_AQVLfL2ViEARL-z9Mh40Ml9y3ZvvSj9fLhqz5Ts3AKnYHQ&oe=6B2843C2",
+      "description": "All spare parts I had bought for my previous mx5 but never got round to using \n\nM2 motorsport front upper arms brand new- £250\nM2 motorsport exhaust nb1 no o2 sensor port brand new- £120\nMax speeding rod coil overs used- £30"
     },
     {
       "id": "1488107126767960",
@@ -78,7 +116,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1488107126767960",
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/939720874_1166252922958494_3569297416394498257_n.jpg?stp=c66.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=fee228&_nc_ohc=TyPPUsVm8DwQ7kNvwEpNyze&_nc_oc=Adr6RXR4EyKA2k56jvCoNiTtsua0K41e9V4XKS05N14xqLdzto7oK3sRKbdiPxg4GwrsZbq7-EPKSPpyC0GCdVIp&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=VUiZu0pELZ8HazRercA1GA&oh=00_AQWDOcW9nE5Yi8-rmYr5qaiqeCC-TFvZXZYZM7BytJV_VQ&oe=6B26F2E6",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.84726-6/939720874_1166252922958494_3569297416394498257_n.jpg?stp=c66.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=fee228&_nc_ohc=TyPPUsVm8DwQ7kNvwEJkAXE&_nc_oc=AdqrI47-EaK12URi3DHIOt3qusUv5UwpZSImHBZ7-D3NBaE0crSDugAQeZrwLZ2_de7QM-RDxRIZuQP52Mm2Cp-K&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=O4Z0DA2QZBG3GHdBvA7H5g&oh=00_AQXRr3s-_7wq6A1EWRgO2Z8nI-H8kWrUAiDESEd7Vy8Z-Q&oe=6B284466",
       "description": "1.8 supercharged mx5 for breaking.\n\nMk1 1.8 engine £300\n\nJackson mp45 supercharger, dual throttle bodies, with Jackson racing 4-2-1 manifold, all boost pipes and intercooler. £1500\n\nFlyin’ Miata Dual exit exhaust £250\n\nGV Rear panel and LED lights £300\n\nHardtop £450\n\nMegan racing coilovers £350\n\nVented headlight cover £50\n\nMomo steering wheel £80\n\nMk2 leather seats £100\n\nTorsen diff £450\n\nAnything else please ask thanks"
     },
     {
@@ -97,7 +135,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2226130021666495",
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/938251602_4090594901247101_5393350162517382990_n.jpg?stp=c0.66.403.403a_dst-jpg_p403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=fee228&_nc_ohc=lTGXJw48JmsQ7kNvwF9p6ss&_nc_oc=AdqXVK-XAlRs1bZ74OcValOupD-D0QZaMkSCtRswl1XWRs-E1xi85HRvTevqW2wBui2IBgVrv-2uA4b3qiZd2FQK&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=VUiZu0pELZ8HazRercA1GA&oh=00_AQXmciIKvieT4aQxqSmWXOa2WRvGIDe55TgfzeNu9m68Ug&oe=6B26F79E",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.84726-6/938251602_4090594901247101_5393350162517382990_n.jpg?stp=c0.66.403.403a_dst-jpg_p403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=fee228&_nc_ohc=lTGXJw48JmsQ7kNvwF-g8Io&_nc_oc=AdrmhTmL0gjdYHO2gLCziUaHfmh7C_sHMwy6p4xZUAFLvSFpMjGR8znreDM-shkgYszg3IYd6xPEC1bH0nq08N_X&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=O4Z0DA2QZBG3GHdBvA7H5g&oh=00_AQVR0KnSNzfYndybA8VBIgJhtmZ5vJX5RNqAGF1RjqfhMg&oe=6B28491E",
       "description": "Mazda mx5 mk1 breaking\n\n1.6 engine with 79k on the clock (runs and drives) £250 \n5 speed £50 \nVlsd £120 \nHardtop £550 \nBumpers £50 each \nLeather tombstone seats £150 \nMomo steering wheel with horn button £120 \nSparco gear knob £20 \n\nThe whole car will be going to bare shell so anything you need drop me a message. \n\nCollection from sy13 \nDelivery available "
     },
     {
@@ -116,7 +154,7 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1183705611026538",
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/935314820_1375396044670221_4890033378064888844_n.jpg?stp=c223.0.403.403a_dst-jpg_p843x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=fee228&_nc_ohc=peQpz7LQTrgQ7kNvwGEYZHH&_nc_oc=AdoxTIaz_Rzqh5VPmZoG0ySGs8Gl6FdlzRfyNLv5Tz1XHez9-fO5rOKNyRU7S6hoNktsUwb9rUkyNwQY5PwSXVSJ&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=VUiZu0pELZ8HazRercA1GA&oh=00_AQVXOxsO3RqhDzGIu6RSInldZV4T6NForNUzEkDkORN2ZA&oe=6B26F19F",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.84726-6/935314820_1375396044670221_4890033378064888844_n.jpg?stp=c223.0.403.403a_dst-jpg_p843x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=fee228&_nc_ohc=peQpz7LQTrgQ7kNvwFdXTs_&_nc_oc=Adq94ulIpGg5LtSgKp6m6xMkA9KPhxPwCKF8eUWJYIE9CP8a7L6P1sf1dc7-z4G8GBJRloSYOXZkwSX5JNLy4KyJ&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=O4Z0DA2QZBG3GHdBvA7H5g&oh=00_AQWQiSDWtiEVIo_qUd-FGOOPIzHvPDfIsozhZGsJbEsLcw&oe=6B28431F",
       "description": "Various parts from a car I broke months ago. \n\ninterior trim, behind seats trim and parcel shelf. \nEngine under tray \nRear wheel arch liners \nFull set of boot trim. \nWiper mechanism complete \nIntake pipes \nStandard manifold x2 \nFront hubs \nEcu \nLSD 3:7   \nStandard strut brace \nWasher bottle \nRadiator\n\nBare engine block nc1 out of another car. (rings gone) \n\nMessage for a price or if I’ve not listed and I may have it. \n\nCollection on most things due to size"
     },
     {
@@ -135,27 +173,27 @@
       "first_seen_at": "2026-12-15T08:47:35Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1178222431348103",
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/936575382_1479116323587875_1395629011283001892_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=fee228&_nc_ohc=vFs1pkj0L5IQ7kNvwGxI15H&_nc_oc=Ado-r1S0Cz2P0mGi9byGxae5N-WXAgi0SQYyw2qgV14_ht2eXvruGDMyZU24MMA64eionSZZuXJapMsVzZqaD_Si&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=VUiZu0pELZ8HazRercA1GA&oh=00_AQX3NQxQnj8a_UHbkuQjM0-1hna7OcZiDO8ia6Cp7zOnvg&oe=6B26EAD8",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.84726-6/936575382_1479116323587875_1395629011283001892_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=fee228&_nc_ohc=vFs1pkj0L5IQ7kNvwEoiyrC&_nc_oc=AdqlwyT6aQukm00d1u9JjRFKzTfgESzpKIS-nqcPuGLtp_7OKKMoqKxgjp7lM5jVVfjbXA3ux5i_hX7tFbV8m5s0&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=O4Z0DA2QZBG3GHdBvA7H5g&oh=00_AQX2hwJu3u0gyqG5HvU08f9jk6RzPEUN6DZFjjxTFrNW5Q&oe=6B283C58",
       "description": "Few parts for sale off my 1.6 MK1 MX5\n\n- Team Dynamics Wheels - 6.5J x 15\n- Exhaust\n- Under tray\n- Front Crash Bar\n- Red Front Bumper\n- Red Rear Bumper - recently painted\n- Front grille \n\nOpen to offers on all"
     },
     {
-      "id": "1895167824833049",
+      "id": "1422909766584820",
       "category": "breaking",
-      "title": "Mazda mx5 mk1 parts",
-      "price_gbp": 200.0,
-      "price_text": "£200",
-      "location": "Prestonpans, East Lothian",
-      "distance": "16 km",
-      "condition": "Used – Good",
+      "title": "Mazda mx5 stripping for parts",
+      "price_gbp": null,
+      "price_text": "FREE",
+      "location": "Leiston, Suffolk",
+      "distance": "510 km",
+      "condition": "Used – Fair",
       "year": null,
       "mileage": null,
       "transmission": null,
-      "listed_at": "2026-12-12T10:40:52.000Z",
-      "first_seen_at": "2026-12-14T23:20:33Z",
+      "listed_at": "2026-12-13T13:04:09.000Z",
+      "first_seen_at": "2026-12-16T10:49:26Z",
       "status": "Available",
-      "url": "https://www.facebook.com/marketplace/item/1895167824833049",
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/926882325_1182653251153990_7932294039561171862_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=fee228&_nc_ohc=wwAlKaXpaDgQ7kNvwGpD755&_nc_oc=AdqYNl5T1hBj_WvuKwLvEByU5CQOGqaK1AubBZcAaRIck-_0CrYgA5nAYwD3nRF_67xQMKz4ENn21NtFeohEu4y5&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=VUiZu0pELZ8HazRercA1GA&oh=00_AQWcqHR1Jcr8t7n1PlQBRJ4vBOCqo3cnvFx7fP4-RLm70g&oe=6B26EB78",
-      "description": "Selection of Mazda mx5 parts / pannels \n\n Mk1 door red\nAlso have 2 good black mk1 doors\nMk1 wing red\n2 X mk1 bonnets red\n1 x mk1 boot red\n3 X mk1 front bumpers red\n1 x mk1 grey rear bumper\n1 x mk1 red rear bumper\n1 x mk1 black front bumper possibly bomex needing work \n£200 Ono for the lot "
+      "url": "https://www.facebook.com/marketplace/item/1422909766584820",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t45.5328-4/956297095_1884900736114092_3718517848043045491_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=ac0cca&_nc_ohc=Gi0yUexc5SIQ7kNvwEjZnIN&_nc_oc=Adq-3kH2mKh6I3FziuBD7Wx2SAWql-LDoJAtm5m-tA0UJtXVL6Sp1D-pxMFxrHlJb-K9ppPNB_HzaINuvBg-omH6&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&_nc_gid=O4Z0DA2QZBG3GHdBvA7H5g&oh=00_AQXbSSlS6v_0Z1OJ52BcPyAECAhh4N5omJ369S8ixGigdA&oe=6B2823BF",
+      "description": "Not free\nNot all in the pictures\nStripping whats left\nMazda mx5 mk2 NB\nfront bumper £15\nRear bumper £20\nBoot £10\nBonnet £20\nPassenger door £50\n4x 14\" alloys £100\nfront bumper reinforcement bar £10\nFront lamps pair £30\nRear lamps £50 pair\nSide wings pair £30 \n\nCome grab a bargin before it goes to scrap"
     }
   ]
 }
