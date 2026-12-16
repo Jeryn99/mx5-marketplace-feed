@@ -1,7 +1,7 @@
 {
   "feed": "mx5-marketplace",
   "version": 2,
-  "generated_at": "2026-12-16T10:49:26Z",
+  "generated_at": "2026-12-16T13:34:02Z",
   "combined_url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/feed.json",
   "endpoints": [
     {
@@ -15,7 +15,7 @@
       "id": "mk1-cars",
       "label": "Mk1 (NA) cars",
       "description": "Mk1/NA MX-5s and Eunos Roadsters, 1989–1998, UK-wide.",
-      "count": 9,
+      "count": 10,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/mk1-cars.json"
     },
     {
@@ -29,7 +29,7 @@
       "id": "mk3-cars",
       "label": "Mk3 (NC) cars",
       "description": "Mk3 MX-5s, 2005–2015, UK-wide.",
-      "count": 0,
+      "count": 1,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/mk3-cars.json"
     },
     {
@@ -50,14 +50,14 @@
       "id": "engines-gearboxes",
       "label": "Engines & gearboxes",
       "description": "MX-5 engines and gearboxes, UK-wide.",
-      "count": 9,
+      "count": 8,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/engines-gearboxes.json"
     },
     {
       "id": "suspension-brakes",
       "label": "Suspension & brakes",
       "description": "Coilovers, suspension, dampers, brakes, UK-wide.",
-      "count": 6,
+      "count": 7,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/suspension-brakes.json"
     },
     {
@@ -78,14 +78,14 @@
       "id": "body-panels",
       "label": "Body panels",
       "description": "Bumpers, bonnets, wings, doors and panels, UK-wide.",
-      "count": 8,
+      "count": 9,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/body-panels.json"
     },
     {
       "id": "interior",
       "label": "Interior",
       "description": "Seats, steering wheels, dashboards and trim, UK-wide.",
-      "count": 7,
+      "count": 8,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/interior.json"
     },
     {
