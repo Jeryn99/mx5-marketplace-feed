@@ -1,7 +1,7 @@
 {
   "feed": "mx5-marketplace",
   "version": 2,
-  "generated_at": "2026-12-16T13:34:02Z",
+  "generated_at": "2026-12-16T14:52:45Z",
   "combined_url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/feed.json",
   "endpoints": [
     {
@@ -71,7 +71,7 @@
       "id": "hardtops",
       "label": "Hardtops",
       "description": "MX-5 hardtops, UK-wide.",
-      "count": 7,
+      "count": 8,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/hardtops.json"
     },
     {
