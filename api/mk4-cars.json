@@ -2,7 +2,27 @@
   "category": "mk4-cars",
   "label": "Mk4 (ND) cars",
   "description": "Mk4 MX-5s, 2015 onwards, UK-wide.",
-  "generated_at": "2026-12-16T14:52:45Z",
-  "count": 0,
-  "listings": []
+  "generated_at": "2026-12-16T21:46:10Z",
+  "count": 1,
+  "listings": [
+    {
+      "id": "1154324550533465",
+      "category": "mk4-cars",
+      "title": "2021 Mazda MX5",
+      "price_gbp": 16250.0,
+      "price_text": "£16,250",
+      "location": "Uckfield, East Sussex",
+      "distance": "590 km",
+      "condition": "Used",
+      "year": 2021,
+      "mileage": "19K km",
+      "transmission": "manual",
+      "listed_at": "2026-12-16T18:03:02.000Z",
+      "first_seen_at": "2026-12-16T21:46:10Z",
+      "status": "Available",
+      "url": "https://www.facebook.com/marketplace/item/1154324550533465",
+      "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.84726-6/938548469_30534243812839534_4300102263429985036_n.jpg?stp=c1.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=111&ccb=1-7&_nc_sid=fee228&_nc_ohc=wzkTQyhzcEcQ7kNvwEA1TCd&_nc_oc=AdrRCnuLouKk22l-EX2OWmN9X6AUSnj7q0Lxkb9kEDtGNh84XHihuuSdjy4a9Tccyc_8a7uH13eQ9Nqqa_x5ra37&_nc_zt=14&_nc_ht=scontent-sea5-2.xx&_nc_gid=PFs_KVLsxrqD-aq-m9U3Ng&oh=00_AQUyVrQxaug7UaKxdB9pe_vDDybr2nRefeHlalzf88t93A&oe=6B28C389",
+      "description": "An almost pristine condition Mazda MX5 in a really nice glowing dark red. This MX5 has been owned by an elderly gentleman since new, comes with two keys and a range of included extras. A couple of light scrapes, most will come out with some T Cut.\n- 6 Speed Manual\n- 1.5 Litre Naturally Aspirated Petrol\n- IRO 45 MPG\n- Wireless Apple CarPlay\n- Cruise Control/Speed Limiter\n- Cup Holders\n- Functioning cool air con\n- Spacious Boot for a car this size\n- Hard top roof works perfectly\n- 19,000 Miles approx\n- Full Main Dealer Service History\n- MOT until end of September 2027\nThis lightweight roadster i"
+    }
+  ]
 }
