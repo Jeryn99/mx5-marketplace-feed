@@ -1,7 +1,7 @@
 {
   "feed": "mx5-marketplace",
   "version": 2,
-  "generated_at": "2026-12-16T21:46:10Z",
+  "generated_at": "2026-12-17T08:12:19Z",
   "combined_url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/feed.json",
   "endpoints": [
     {
@@ -43,7 +43,7 @@
       "id": "wheels",
       "label": "Wheels (4x100)",
       "description": "Wheels and alloys in MX-5 fitment, UK-wide.",
-      "count": 18,
+      "count": 19,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/wheels.json"
     },
     {
@@ -71,7 +71,7 @@
       "id": "hardtops",
       "label": "Hardtops",
       "description": "MX-5 hardtops, UK-wide.",
-      "count": 8,
+      "count": 9,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/hardtops.json"
     },
     {
