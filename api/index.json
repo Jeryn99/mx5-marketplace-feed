@@ -1,42 +1,42 @@
 {
   "feed": "mx5-marketplace",
   "version": 2,
-  "generated_at": "2026-12-17T11:44:21Z",
+  "generated_at": "2026-12-18T20:08:49Z",
   "combined_url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/feed.json",
   "endpoints": [
     {
       "id": "vvt-cars",
       "label": "MX-5 1.8 VVT cars (hunt)",
       "description": "Craig's hunt: NB 1.8 VVT cars that actually mention VVT, up to £900. £600 budget — over that is an offer target.",
-      "count": 7,
+      "count": 8,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/vvt-cars.json"
     },
     {
       "id": "mk1-cars",
       "label": "Mk1 (NA) cars",
       "description": "Mk1/NA MX-5s and Eunos Roadsters, 1989–1998, UK-wide.",
-      "count": 11,
+      "count": 12,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/mk1-cars.json"
     },
     {
       "id": "mk2-cars",
       "label": "Mk2/Mk2.5 (NB) cars",
       "description": "Mk2 and Mk2.5 MX-5s, 1998–2005, UK-wide.",
-      "count": 13,
+      "count": 8,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/mk2-cars.json"
     },
     {
       "id": "mk3-cars",
       "label": "Mk3 (NC) cars",
       "description": "Mk3 MX-5s, 2005–2015, UK-wide.",
-      "count": 1,
+      "count": 6,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/mk3-cars.json"
     },
     {
       "id": "mk4-cars",
       "label": "Mk4 (ND) cars",
       "description": "Mk4 MX-5s, 2015 onwards, UK-wide.",
-      "count": 1,
+      "count": 2,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/mk4-cars.json"
     },
     {
@@ -71,35 +71,35 @@
       "id": "hardtops",
       "label": "Hardtops",
       "description": "MX-5 hardtops, UK-wide.",
-      "count": 8,
+      "count": 11,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/hardtops.json"
     },
     {
       "id": "body-panels",
       "label": "Body panels",
       "description": "Bumpers, bonnets, wings, doors and panels, UK-wide.",
-      "count": 7,
+      "count": 6,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/body-panels.json"
     },
     {
       "id": "interior",
       "label": "Interior",
       "description": "Seats, steering wheels, dashboards and trim, UK-wide.",
-      "count": 8,
+      "count": 7,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/interior.json"
     },
     {
       "id": "lighting",
       "label": "Lighting",
       "description": "Headlights, tail lights and lamps, UK-wide.",
-      "count": 4,
+      "count": 6,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/lighting.json"
     },
     {
       "id": "breaking",
       "label": "Breaking & spares",
       "description": "Cars being broken and spares-or-repairs listings, UK-wide.",
-      "count": 9,
+      "count": 5,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/breaking.json"
     },
     {
@@ -120,7 +120,7 @@
       "id": "mx5-nearby",
       "label": "MX-5 posts near Bonnyrigg",
       "description": "General MX-5 listings within ~50 miles of Bonnyrigg EH19, newest first.",
-      "count": 4,
+      "count": 3,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/mx5-nearby.json"
     },
     {
