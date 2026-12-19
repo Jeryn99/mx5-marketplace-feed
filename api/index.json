@@ -1,14 +1,14 @@
 {
   "feed": "mx5-marketplace",
   "version": 2,
-  "generated_at": "2026-12-18T22:06:07Z",
+  "generated_at": "2026-12-19T12:22:29Z",
   "combined_url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/feed.json",
   "endpoints": [
     {
       "id": "vvt-cars",
       "label": "MX-5 1.8 VVT cars (hunt)",
       "description": "Craig's hunt: NB 1.8 VVT cars that actually mention VVT, up to £900. £600 budget — over that is an offer target.",
-      "count": 8,
+      "count": 7,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/vvt-cars.json"
     },
     {
@@ -22,21 +22,21 @@
       "id": "mk2-cars",
       "label": "Mk2/Mk2.5 (NB) cars",
       "description": "Mk2 and Mk2.5 MX-5s, 1998–2005, UK-wide.",
-      "count": 9,
+      "count": 8,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/mk2-cars.json"
     },
     {
       "id": "mk3-cars",
       "label": "Mk3 (NC) cars",
       "description": "Mk3 MX-5s, 2005–2015, UK-wide.",
-      "count": 6,
+      "count": 0,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/mk3-cars.json"
     },
     {
       "id": "mk4-cars",
       "label": "Mk4 (ND) cars",
       "description": "Mk4 MX-5s, 2015 onwards, UK-wide.",
-      "count": 2,
+      "count": 0,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/mk4-cars.json"
     },
     {
@@ -50,7 +50,7 @@
       "id": "engines-gearboxes",
       "label": "Engines & gearboxes",
       "description": "MX-5 engines and gearboxes, UK-wide.",
-      "count": 4,
+      "count": 3,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/engines-gearboxes.json"
     },
     {
@@ -64,28 +64,28 @@
       "id": "exhausts",
       "label": "Exhausts",
       "description": "MX-5 exhausts and manifolds, UK-wide.",
-      "count": 4,
+      "count": 2,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/exhausts.json"
     },
     {
       "id": "hardtops",
       "label": "Hardtops",
       "description": "MX-5 hardtops, UK-wide.",
-      "count": 10,
+      "count": 7,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/hardtops.json"
     },
     {
       "id": "body-panels",
       "label": "Body panels",
       "description": "Bumpers, bonnets, wings, doors and panels, UK-wide.",
-      "count": 6,
+      "count": 7,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/body-panels.json"
     },
     {
       "id": "interior",
       "label": "Interior",
       "description": "Seats, steering wheels, dashboards and trim, UK-wide.",
-      "count": 6,
+      "count": 7,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/interior.json"
     },
     {
@@ -99,7 +99,7 @@
       "id": "breaking",
       "label": "Breaking & spares",
       "description": "Cars being broken and spares-or-repairs listings, UK-wide.",
-      "count": 5,
+      "count": 4,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/breaking.json"
     },
     {
@@ -113,14 +113,14 @@
       "id": "vvt-loom",
       "label": "Mk2.5 VVT engine looms (hunt)",
       "description": "Craig's hunt: Mk2.5 1.8 VVT engine looms (loom/harness in the title with VVT/Mk2.5 stated), plus VVT engine listings whose description offers a full loom. A VVT engine with no loom mentioned does not count.",
-      "count": 1,
+      "count": 0,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/vvt-loom.json"
     },
     {
       "id": "mx5-nearby",
       "label": "MX-5 posts near Bonnyrigg",
       "description": "General MX-5 listings within ~50 miles of Bonnyrigg EH19, newest first.",
-      "count": 3,
+      "count": 2,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/mx5-nearby.json"
     },
     {

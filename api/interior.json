@@ -2,9 +2,28 @@
   "category": "interior",
   "label": "Interior",
   "description": "Seats, steering wheels, dashboards and trim, UK-wide.",
-  "generated_at": "2026-12-18T22:06:07Z",
-  "count": 6,
+  "generated_at": "2026-12-19T12:22:29Z",
+  "count": 7,
   "listings": [
+    {
+      "id": "1718473986589709",
+      "category": "interior",
+      "title": "Mx5 mk1 Harvard edition red leather seats they have a few rips",
+      "price_gbp": 100.0,
+      "price_text": "£100",
+      "location": "Mountain Ash, Mid Glamorgan",
+      "distance": "470 km",
+      "condition": "Used – Fair",
+      "year": null,
+      "mileage": null,
+      "transmission": null,
+      "listed_at": "2026-12-19T10:57:53.000Z",
+      "first_seen_at": "2026-12-19T12:22:29Z",
+      "status": "Available",
+      "url": "https://www.facebook.com/marketplace/item/1718473986589709",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.84726-6/936380401_996475123248621_9212436075383567063_n.jpg?stp=c0.66.403.403a_dst-jpg_p403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=fee228&_nc_ohc=PTURIyO1eUMQ7kNvwEJ_PA3&_nc_oc=AdoW4HiMrVYol56UugQqIFpVROScwF7fZFJMMndQXDVexha40m3PPjPy4GqrWf5eGs8PYJodvPZnZKMEHUjER63b&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=PO46NaE2a5wcoS85C2qiZA&oh=00_AQX9ZDioWTUUr4U0WLSIesDtAyoZaQ_OweWNdKhwvsuf1A&oe=6B2C64E7",
+      "description": "Selling as I wasn’t a fan of the look"
+    },
     {
       "id": "1568209428691947",
       "category": "interior",
@@ -21,7 +40,7 @@
       "first_seen_at": "2026-12-18T10:45:26Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1568209428691947",
-      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.84726-6/933353352_1663202954958591_5174399366878810102_n.jpg?stp=c0.156.403.403a_dst-jpg_p403x403_tt6&_nc_cat=109&ccb=1-7&_nc_sid=fee228&_nc_ohc=i1AmwgY55q8Q7kNvwF31FYE&_nc_oc=Adp8qmEvqcaK6ZZP3Uz3K_DvfWb1HALA3AzWGleXulLKjmE2OadRxXgn3z-HjGdEVfSKjijrLUHlXoP49XTIldO7&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=tb5c0HVzzAXtQcoi2MQB1w&oh=00_AQWPmzyiIDoq4EkW4IBZTcTXliMbIaLiXqIMZUPuY76E0Q&oe=6B2B6A40",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.84726-6/933353352_1663202954958591_5174399366878810102_n.jpg?stp=c0.156.403.403a_dst-jpg_p403x403_tt6&_nc_cat=109&ccb=1-7&_nc_sid=fee228&_nc_ohc=i1AmwgY55q8Q7kNvwFXg421&_nc_oc=AdpuPn-q3x0HQbB36TEq2JfYls8p1lMvDbjkWqkC8jtjs72mVIp9FpwX-7AmCqUyi8hF9RjsCgkkMGqwsoY3ki_I&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=PO46NaE2a5wcoS85C2qiZA&oh=00_AQXFi2ifk1NGwn31Da71UOcBm9d6yAe4CD5n1gz4ahfjjw&oe=6B2C4B40",
       "description": "Collection only from Chesterfield Derbyshire s45 "
     },
     {
@@ -40,7 +59,7 @@
       "first_seen_at": "2026-12-17T18:17:16Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/28977880051890275",
-      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.84726-6/937322833_1575500107671374_4904197012239341586_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=fee228&_nc_ohc=eDdUry4TJawQ7kNvwEQ4AtP&_nc_oc=Adrkng4fsddrj7UXN0V_dGOs3d8Jjjg--XbJhQdwOBAXOfL9fdAYIEuDHv0RKY8Mg2urfFd6GOFC_Jmvte-sXHdN&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=tb5c0HVzzAXtQcoi2MQB1w&oh=00_AQXd6mMToC4-9PjcuMlNgIg5Kh7UcxvauRjjgYokEPI_bQ&oe=6B2B88E0",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.84726-6/937322833_1575500107671374_4904197012239341586_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=fee228&_nc_ohc=eDdUry4TJawQ7kNvwFnJjf4&_nc_oc=AdrGIIMsQTJ53EnARG3hc2vtmMBMpkZgS68onF2BkI3-kN5x_oeUpfEI-Tt3aAlgibB0hjOqEAGu_8Cf7rQhgwrd&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=PO46NaE2a5wcoS85C2qiZA&oh=00_AQUWr2gpp3JLVXtOWsetnJZiFOBWhUBvpiNq1bm9uvnkGg&oe=6B2C31A0",
       "description": "Momo Steering wheel complete with an MX5 Steering boss and horn adapter plus 2 airbag resistors."
     },
     {
@@ -59,7 +78,7 @@
       "first_seen_at": "2026-12-17T13:44:45Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1501295248611373",
-      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.84726-6/936028427_1945392500174640_6965778568362992391_n.jpg?stp=c3.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=fee228&_nc_ohc=aP3V60luYVYQ7kNvwFu3yCo&_nc_oc=AdoqEVT1I6TS8K9Lm-t3rim3dQ_8i9S-5DzZNbE-TS1g-BzSTwt6TOz-IavtSGfew7wiITvgnz2-VJmSCg1wS9gO&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=tb5c0HVzzAXtQcoi2MQB1w&oh=00_AQUw-Gf4lR0NKOubEhmc4dLiOGVTCwOOW0tHCxJ50HjiGw&oe=6B2B7CB0",
+      "image_url": "https://scontent-sjc3-1.xx.fbcdn.net/v/t39.84726-6/936028427_1945392500174640_6965778568362992391_n.jpg?stp=c3.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=fee228&_nc_ohc=aP3V60luYVYQ7kNvwFGBI2S&_nc_oc=AdpGt6qpqeiA3n4Edkb6bzNdfrHCbHXAM-KrF2Nywk57DEzqo1W9c_79-0td7fj0FUMLzUENtZDyZD_7YC0KcFxY&_nc_zt=14&_nc_ht=scontent-sjc3-1.xx&_nc_gid=PO46NaE2a5wcoS85C2qiZA&oh=00_AQXFluJYTmHm_9Gx7-v0TsHbRdK9y1N1DdGXfxkqk6xIaw&oe=6B2C5DB0",
       "description": "Bought it but took to long so I got one sooner It's from China. Open to sensible offers\n\nCompatible with:（ONLY FIT FOR Steering Wheel Hole Diameter 70mm）\n\nFor Hyundai Accent     1995-2005 \n\nFor Hyundai Tiburon   1997-2001 \n\nFor Kia         Rio          1999-2005 \n\nFor Kia         Rondo     1999-2006 \n\nFor Kia         Optima    2001-2010 \n\nFor Mazda   Miata      1990-1997 \n\nFor Mazda 626          ALL\n\nFor Mazda Protege   ALL\n\nFor Mazda RX-7        ALL\n\nFor Mazda RX-8        ALL\n\nFor Mazda Miata/MX-3  NA NB  1989-2005\n\nFor Mazda MX-6       ALL"
     },
     {
@@ -78,7 +97,7 @@
       "first_seen_at": "2026-12-18T09:44:25Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1635003444588326",
-      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.84726-6/932672345_3088279858181460_4566728327163543996_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=109&ccb=1-7&_nc_sid=fee228&_nc_ohc=ubAzQDeqGG0Q7kNvwHy3UdV&_nc_oc=AdqO_k29C7C82lAg_mogx0aZk8T7A1URLk7H3BYuogQnpcTud2ZSm1-m6phUZK8W6NFoR8g2DOv3Y2TY8Xtgl-VT&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=tb5c0HVzzAXtQcoi2MQB1w&oh=00_AQV-DHISkgR5y3U9qVraf1ImsOhDjmaDzxu3nunJEqnKsQ&oe=6B2B8994",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.84726-6/932672345_3088279858181460_4566728327163543996_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=109&ccb=1-7&_nc_sid=fee228&_nc_ohc=ubAzQDeqGG0Q7kNvwEX_Me-&_nc_oc=AdpE2P64KmCNQWZoxNVj3rGRC1syOJNx348ErW113joUSWCZF4E3qwxduBP5fp3oGfFDxYdNahgHEm6bC3S3dVom&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=PO46NaE2a5wcoS85C2qiZA&oh=00_AQU5nZA7E9pcQ7TO0DJNXxx-qjleiWRkymQMQ0yGX-X-fw&oe=6B2C3254",
       "description": "£70\n\nCan post "
     },
     {
@@ -97,7 +116,7 @@
       "first_seen_at": "2026-12-16T13:34:02Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1695559372104698",
-      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t45.5328-4/958124188_1892390278423357_444900235359872002_n.jpg?stp=c66.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=ac0cca&_nc_ohc=GWFSIPT9cSEQ7kNvwE1Mjfb&_nc_oc=AdoMECeWjfrlB_7Lw_bv1BhvdsBTlaiqN_Dvquh2qIMn25dnJx8E1rnJ2Bhpg3X60nGYJdSudF-ERhx-eD5nzDHw&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=tb5c0HVzzAXtQcoi2MQB1w&oh=00_AQUsdmi_Y3_mjOljcd-4dK4jHVi0w53fbNMSVB8A-CtLGA&oe=6B2B8CBC",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t45.5328-4/958124188_1892390278423357_444900235359872002_n.jpg?stp=c66.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=ac0cca&_nc_ohc=GWFSIPT9cSEQ7kNvwG3qc2L&_nc_oc=Adr6LdKNI9XmDyQC8rAj56PpXP6H_oxKmMe_AtBMyk38LysDq6KHr5FLp1Le6c0lP0eqy4hBSBC2JV5o6QKrs_7Z&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&_nc_gid=PO46NaE2a5wcoS85C2qiZA&oh=00_AQUKfynzKtgxUFaHLSCdEmrrQEJ1s_zeR3agneOcIV9AGQ&oe=6B2C357C",
       "description": "A pair of seats from a Mazda MX5 complete with seat runners. \nThese are the rarer seats with removable headrests and are a popular upgrade to replace the standard seats in a MGB"
     },
     {
@@ -116,7 +135,7 @@
       "first_seen_at": "2026-12-16T02:02:06Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1711638374008522",
-      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.84726-6/930623361_1030261569503665_2859373807181055234_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=fee228&_nc_ohc=tzw1SKoBA2kQ7kNvwE29KDm&_nc_oc=AdpE-7FS4wpL28ncinNDUandmy3j-24yyLVZtmLPnjxcYq8ziDKycxYqxrTp69nZ5DkeDJQr_EegTeeZFS8Kdss2&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=tb5c0HVzzAXtQcoi2MQB1w&oh=00_AQU3IfI4gsjI25iAlR2kSf5RkgCOns7TXYLsFJB0wdviVA&oe=6B2B7ADD",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.84726-6/930623361_1030261569503665_2859373807181055234_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=fee228&_nc_ohc=tzw1SKoBA2kQ7kNvwHgUPI0&_nc_oc=AdrndY24noYw1jvljDvsiHvPRMqdTglYHkBwyqEEpJ2bgtkpHFak8_cFp4Beq4t83SZEcMAoUQhjnzsLrVMj2Mpn&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=PO46NaE2a5wcoS85C2qiZA&oh=00_AQXTwzDziwX5z4_7FFb48QvfiGjjXfVOWXOYd7GHWQxapA&oe=6B2C5BDD",
       "description": "Pair of mx5 tombstone seats with runners \nSpeakers in headrests \nGood condition. \nNeed a clean\nSlight ware on drivers bolster "
     }
   ]
