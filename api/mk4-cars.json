@@ -2,7 +2,27 @@
   "category": "mk4-cars",
   "label": "Mk4 (ND) cars",
   "description": "Mk4 MX-5s, 2015 onwards, UK-wide.",
-  "generated_at": "2026-12-19T12:22:29Z",
-  "count": 0,
-  "listings": []
+  "generated_at": "2026-12-20T12:10:20Z",
+  "count": 1,
+  "listings": [
+    {
+      "id": "1668952977571043",
+      "category": "mk4-cars",
+      "title": "2017 Mazda MX-5 Arctic",
+      "price_gbp": 13000.0,
+      "price_text": "£13,000",
+      "location": "Atherstone",
+      "distance": "290 km",
+      "condition": "Used",
+      "year": 2017,
+      "mileage": "29K km",
+      "transmission": "manual",
+      "listed_at": "2026-12-19T16:25:19.000Z",
+      "first_seen_at": "2026-12-19T18:02:59Z",
+      "status": "Available",
+      "url": "https://www.facebook.com/marketplace/item/1668952977571043",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.30808-6/938308145_30532925509644083_2651259528721108632_n.jpg?stp=c0.169.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=015a3b&_nc_ohc=vmu_e7A8NFwQ7kNvwH7HWxh&_nc_oc=AdpBfyJz1DMskWSXX0894gd8XhlW1JqI0-80UlFJjMnzbUy781RISb16JElyfSFVWLl0P1rAPL8Yl7F65IOXD_-A&_nc_zt=23&_nc_ht=scontent-sjc6-1.xx&_nc_gid=dErhjgzZEvxuogs92g7koQ&oh=00_AQVq1N4nkJBMBv0T3Qx1bM8PrNHOm3iD6_CDwV8QeaRrIQ&oe=6B2D7F5A",
+      "description": "Mazda MX-5 Arctic limited edition 52 of 400\n\nSelling on behalf of neighbour.\n\nOn a low 29k miles. Drives great, paint is in great condition. Recently had a new battery and a full service, engine oil, coolant, gearbox oil spark plugs etc. Recently had 4 brand new Falken ZE320’s. 13k Ono. Any questions give us a message. "
+    }
+  ]
 }
