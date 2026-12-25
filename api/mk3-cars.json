@@ -2,27 +2,65 @@
   "category": "mk3-cars",
   "label": "Mk3 (NC) cars",
   "description": "Mk3 MX-5s, 2005–2015, UK-wide.",
-  "generated_at": "2026-12-25T00:19:41Z",
-  "count": 9,
+  "generated_at": "2026-12-25T22:08:12Z",
+  "count": 11,
   "listings": [
     {
-      "id": "2006758844041002",
+      "id": "1746371493490814",
       "category": "mk3-cars",
-      "title": "2010 Mazda MX-5 20th Anniversary Edition",
-      "price_gbp": 4950.0,
-      "price_text": "£4,950",
-      "location": "Newton-le-Willows, Merseyside",
-      "distance": "270 km",
+      "title": "2006 Mazda MX-5",
+      "price_gbp": 4995.0,
+      "price_text": "£4,995",
+      "location": "Chelmsford, Essex",
+      "distance": "520 km",
       "condition": "Used",
-      "year": 2010,
-      "mileage": "99K km",
+      "year": 2006,
+      "mileage": "68K km",
       "transmission": "manual",
-      "listed_at": "2026-12-24T19:42:02.000Z",
-      "first_seen_at": "2026-12-24T20:44:30Z",
+      "listed_at": "2026-12-25T17:31:47.000Z",
+      "first_seen_at": "2026-12-25T20:16:42Z",
       "status": "Available",
-      "url": "https://www.facebook.com/marketplace/item/2006758844041002",
-      "image_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.30808-6/971093356_10176858369480727_2201631387376472557_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=015a3b&_nc_ohc=JIOvOGtEMKIQ7kNvwG5fxjP&_nc_oc=AdpUZfNdgI3epzanDcjcO-q3nZuOrrO01rbgjXkXxsN_0k_CS9DEMvaBzTJtT8ISrjn9qna6ERpT99buYYGZ5Fpn&_nc_zt=23&_nc_ht=scontent-lax3-1.xx&_nc_gid=99b3dTVQaSIt_Cvv_3_GQQ&oh=00_AQXYNRAn4eZEUoO7mux6x0sVPgnksKIcOrg6ok92nQMIvg&oe=6B3383C8",
-      "description": "About Us:\nDrive away with confidence.\nAt Vanacar, Every vehicle leaves us with 12 months MOT (all advisories rectified) or minimum 8 months MOT, PDI Inspection, Engine service and Valet for peace of mind.\n\n2010 MAZDA MX-5 I 20TH ANNIVERSARY\n\n1.8L Petrol Manual Roadster in Crystal white pearl, 99k miles, Fully HPI clear, 2 x keys, Service History x 10 stamps\n\nSpecification including – Alloys, Sat Nav, DAB, Full Leather Interior inc heated seats, Cruise, Air con, Bluetooth, Electric windows & mirrors & much more!\n\nPrior to sale car will be supplied with a Pre Delivery Inspection & Service, Full "
+      "url": "https://www.facebook.com/marketplace/item/1746371493490814",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/981122572_2648539832293926_1378431176948966588_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=015a3b&_nc_ohc=vosMcQrf3-cQ7kNvwHcGnif&_nc_oc=Adr9pIn5VFJH0MxpQqv-cPdGv42YAVVmLbcorO4MTh4VN6HrDAd1Z8HlWaRDHAcAIqwVqhqpZiXUS0bNQMd_OKJg&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=5uRg2XtcSlHiLat7tfV_Tg&oh=00_AQV0S3g1x4H6_qoamfieYUFjaN8mvBsZ1vi30z0YC5DgDA&oe=6B34C023",
+      "description": "2006 Mazda MX-5 NC1 PRHT. \n\n6-Speed manual transmission, leather heated seats, genuine refurbished mats, hardtop convertible. \n\nOnly done 68,474 miles, and never missed a beat on me in over a year of ownership. Starts on the button every time with no mechanical issues. \n\nHas 6 months MOT and very clean historymaintenance work done including:\n- Brand new GoodYear tyres all round only done 1k miles on them\n- Replaced Front and Rear brake pads and discs  \n- Thermostat replaced \n- New battery \n\n- Starts first time, every time. It has been my daily for over a year and never had any issues with mech"
+    },
+    {
+      "id": "4723618807899904",
+      "category": "mk3-cars",
+      "title": "2006 Mazda MX-5",
+      "price_gbp": 750.0,
+      "price_text": "£750",
+      "location": "Slough, Berkshire",
+      "distance": "510 km",
+      "condition": "Used",
+      "year": 2006,
+      "mileage": "138K km",
+      "transmission": "manual",
+      "listed_at": "2026-12-25T15:48:13.000Z",
+      "first_seen_at": "2026-12-25T20:16:42Z",
+      "status": "Available",
+      "url": "https://www.facebook.com/marketplace/item/4723618807899904",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/930500678_1957856628928204_2555153762293931064_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=015a3b&_nc_ohc=FiPukSCk4Q0Q7kNvwH2eKfz&_nc_oc=AdooklEzdNZ70x7Vqc-suyl01hoorcDS_0pcuWaj2q_mQoPX0wam4GazFW7Df1c9uTD6j3Zis1m3vE-hkAUGmwql&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=5uRg2XtcSlHiLat7tfV_Tg&oh=00_AQXXudmY-BWNs677OlKykE1HYAeKIA-lVRtZmDrMKwxu8w&oe=6B34B089",
+      "description": "Drives ok 6speed gearbox LSD. Was advised about rust at last MOT. MOT until September no rips in roof"
+    },
+    {
+      "id": "2262208614335580",
+      "category": "mk3-cars",
+      "title": "2007 Mazda MX-5",
+      "price_gbp": 123.0,
+      "price_text": "£123",
+      "location": "Doncaster, South Yorkshire",
+      "distance": "310 km",
+      "condition": "Used",
+      "year": 2007,
+      "mileage": "1K km",
+      "transmission": "manual",
+      "listed_at": "2026-12-25T10:02:44.000Z",
+      "first_seen_at": "2026-12-25T12:17:14Z",
+      "status": "Available",
+      "url": "https://www.facebook.com/marketplace/item/2262208614335580",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939769130_1684466440044143_4837265220743496628_n.jpg?stp=c223.0.725.725a_dst-jpg_s403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=015a3b&_nc_ohc=eicV5M9Dn4oQ7kNvwH9vO1d&_nc_oc=Adr86wbS2hMlKA_KwWxyHvLaqDU-WtHlcuHQWyiBz2jXq2MDUpw9qk7dVFd8vsl3349Z6BENVPmLLHvisjNtD9fJ&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=5uRg2XtcSlHiLat7tfV_Tg&oh=00_AQUfT_VLS7Re9f25H4mZPvn59hFftBYKmQQ-q_wUVZu8Xg&oe=6B34B774",
+      "description": "Mk3 mx5 hardtop for breaking \nAll parts are available message me for prices \nCan deliver parts for cost \n"
     },
     {
       "id": "1163509179780072",
@@ -31,7 +69,7 @@
       "price_gbp": 1990.0,
       "price_text": "£1,990",
       "location": "Barnstaple, Devon",
-      "distance": "540 km",
+      "distance": "530 km",
       "condition": "Used",
       "year": 2005,
       "mileage": "68K km",
@@ -40,7 +78,7 @@
       "first_seen_at": "2026-12-24T16:35:42Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1163509179780072",
-      "image_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.84726-6/938485150_3099897163677112_4906489639635332649_n.jpg?stp=c0.0.244.244a_dst-jpg_tt6&_nc_cat=102&ccb=1-7&_nc_sid=fee228&_nc_ohc=EAWXu2KrnpkQ7kNvwEwSzMJ&_nc_oc=AdpO7KeT7x-kfR8FvIu_gRfoJzM2wKy8E65ng4NJPoGrXPIK6iJDQ-2keoW0qReSDQOvNKF9F0LpayEVrfmkSL8A&_nc_zt=14&_nc_ht=scontent-lax3-1.xx&_nc_gid=99b3dTVQaSIt_Cvv_3_GQQ&oh=00_AQVESMK9GgGVp5qNdusYxnZmRAFxwpxOF_bKDCPbUpFcKA&oe=6B3388AE",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.84726-6/938485150_3099897163677112_4906489639635332649_n.jpg?stp=c0.0.244.244a_dst-jpg_tt6&_nc_cat=102&ccb=1-7&_nc_sid=fee228&_nc_ohc=YfibyQs64s8Q7kNvwHUkDNh&_nc_oc=AdrztAVMMzCioNl8401_rMxJTpRvEUJmLtY0P-HyihKYX7AyJOej78xwGKkoWMFetj_VqnhyXFRfaILDxc_Jl8Xl&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=5uRg2XtcSlHiLat7tfV_Tg&oh=00_AQXVY1qD_UMUNaP9-JI69QaHZeEtUViIiAgY7WCGjyELLw&oe=6B34A1EE",
       "description": "Vehicle: Low-mileage, completely stock Mazda MX-5 (64,000 miles) with no modifications.\n\nMOT: Valid until April 2027.\n\nBackground: Originally bought for a road trip.\n\nCondition & Issues: Age-related paint scratches and typical surface rust. The driver's side window does not currently work."
     },
     {
@@ -59,8 +97,8 @@
       "first_seen_at": "2026-12-24T16:35:42Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1564466052398901",
-      "image_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.30808-6/981436148_1836755260775219_3886484462969350908_n.jpg?stp=c0.341.887.887a_dst-jpg_s403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=015a3b&_nc_ohc=6gVP0rs1qC0Q7kNvwFVmE_4&_nc_oc=AdraWlP6FmURkZtVSEXOWFhGFCegdl14_lOTrb385ZBfGqXRI-VBDgTRJJBnsCxM3ND7Ygx1TXjIMfDG1JyOg8Fc&_nc_zt=23&_nc_ht=scontent-lax3-2.xx&_nc_gid=99b3dTVQaSIt_Cvv_3_GQQ&oh=00_AQXmc7w5FTCwA9Fw9qzIVm6KhLk0evgxdaMdUOzLQH2umQ&oe=6B3395FD",
-      "description": "Mazda mx5 nc3 hard top, \nProfessionally painted about 6 months ago in black, no scratches nocks or marks and in perfect condition, comes with the full Mazda fitting kit as shown in the pics"
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/981975945_1836755267441885_1564974577219741331_n.jpg?stp=c517.0.887.887a_dst-jpg_s403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=015a3b&_nc_ohc=KOuCTSopX68Q7kNvwEDnWI6&_nc_oc=AdowTjmGKk8XuGPgFchHnLHwoyKAjPxHQNHrFysX-VPCR5RRej6HHjRZJ0wsrm3UFG8vCRkjKkiDuPHigpZcNpzT&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=5uRg2XtcSlHiLat7tfV_Tg&oh=00_AQVxqqpde_qH0vfuZUZTtwJ45oxIZ4f5DYgwtOnlnEYE0Q&oe=6B34AA36",
+      "description": "Mazda mx5 nc3 hard top, \nProfessionally painted about 6 months ago in black, no scratches nocks or marks and in perfect condition, comes with the full genuine Mazda fitting kit as shown in the pics"
     },
     {
       "id": "1159813026856799",
@@ -69,7 +107,7 @@
       "price_gbp": 1250.0,
       "price_text": "£1,250",
       "location": "Basildon, Essex",
-      "distance": "540 km",
+      "distance": "530 km",
       "condition": "Used",
       "year": 2005,
       "mileage": "70K km",
@@ -78,7 +116,7 @@
       "first_seen_at": "2026-12-24T16:35:42Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1159813026856799",
-      "image_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.30808-6/984500309_1163353243113234_5029654536629843195_n.jpg?stp=c200.0.1200.1200a_dst-jpg_s403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=015a3b&_nc_ohc=o3_leneq8psQ7kNvwGFare0&_nc_oc=AdpHLhPnswEmSLMQCnrr0N7eaamT_0LJMajIuvuiunJRk363cZaq3B7p4paUVv_8timctsQHlzQJ72BWNQWgmYcH&_nc_zt=23&_nc_ht=scontent-lax3-1.xx&_nc_gid=99b3dTVQaSIt_Cvv_3_GQQ&oh=00_AQWMDe3giF6vc1NqAqBYUFjN5fWxU6ytdwhFnKd0LM9wfg&oe=6B33946B",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/984500309_1163353243113234_5029654536629843195_n.jpg?stp=c200.0.1200.1200a_dst-jpg_s403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=015a3b&_nc_ohc=K44ZkZyhqeAQ7kNvwFFxAUl&_nc_oc=Adp5QWmNOTga0yU0RrRbHWXp8RFZU3-qrdsX9oFB8PLIFjgADwzpSZoFONQYmV0Vmsq6gxKbENeQul1qX654RBYe&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&_nc_gid=5uRg2XtcSlHiLat7tfV_Tg&oh=00_AQU-eYItya3AjmcG0hN_KSFfa1Bgwa6cLplQiQk4axInMA&oe=6B34ADAB",
       "description": "The car is in great condition inside and out for its age. \n\nBodywork is clean, interior is tidy and everything works exactly as it should. \n\nIt’s been reliable and never let me down.\n\nOnly selling as I’ve changed my circumstances and no longer need it.\n\n70,000 Miles on the clock. \n\nFull service history. \n\nHeated seats (TOP SPEC) \n\nSpare wheel and changing wheel equipment. \n\nUpgrades:\n\nJVC - Bluetooth radio fitted. Original radio comes with.\n\n💷 Asking £1,250\n\nSensible offers welcome\n\nViewing welcome\n\nLocated in Basildon Essex \n\nMessage me if you want any more photos or info!"
     },
     {
@@ -88,7 +126,7 @@
       "price_gbp": 1450.0,
       "price_text": "£1,450",
       "location": "Inverness, Inverness-Shire",
-      "distance": "190 km",
+      "distance": "200 km",
       "condition": "Used",
       "year": 2005,
       "mileage": "69K km",
@@ -97,7 +135,7 @@
       "first_seen_at": "2026-12-24T16:35:42Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1207677394933149",
-      "image_url": "https://scontent-lax7-1.xx.fbcdn.net/v/t39.30808-6/938250578_30670212462580838_2804411480418418260_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=015a3b&_nc_ohc=V8GptfY7MakQ7kNvwHVUUpx&_nc_oc=Ado-iZ6I8NS1XQm_eVWbxH2A6h7fCPgfS6PZ-qjg-JpH6EhyobhcletPQjL6KfeQ5ubod3Vp0sdWH8D8fd70nakf&_nc_zt=23&_nc_ht=scontent-lax7-1.xx&_nc_gid=99b3dTVQaSIt_Cvv_3_GQQ&oh=00_AQUKas1ggjJ54dKQ8WQeYNloRbKSOsANhSCAQWyD2PoTCQ&oe=6B339523",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/938250578_30670212462580838_2804411480418418260_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=015a3b&_nc_ohc=FBZh8LlcmhAQ7kNvwHMWHZi&_nc_oc=AdrHk_1QTLaEHj5EEgz5pni8dwfkOkXtEa_LvzTgKTnqjIPQtWyAfKtbbQqxNICr8oT9pxlNLcBGKPeFAn4biudC&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=5uRg2XtcSlHiLat7tfV_Tg&oh=00_AQVfMHgB8ll6MWBJ454yw7mSzyxyqr-fPUIDaB5d3wJrzA&oe=6B34AE63",
       "description": "MX5 ICON \nThe best fun car ever made \nMot till 20th Feb \nHas had lots of work in past \nBody work needs some TLC \nDrives well \nLeather Seats \nRWD fun for little Money \nDrive away \nIdeal restore project \nMake great cheap Motorsport Car \nMay swap for 4x4"
     },
     {
@@ -116,7 +154,7 @@
       "first_seen_at": "2026-12-24T16:35:42Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1489835606687050",
-      "image_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.30808-6/936558319_10177189210590601_8575493436091366589_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=015a3b&_nc_ohc=a1KxjPhGgYkQ7kNvwEMaGfL&_nc_oc=Adq1t_GJ1PTey6ju5BnwCFLHHSYp1t_dgQcMdUNsU1DOSR9kyMTHwEqlHpjz08nI-5C1RhFcNu-FGzBizxdueexZ&_nc_zt=23&_nc_ht=scontent-lax3-1.xx&_nc_gid=99b3dTVQaSIt_Cvv_3_GQQ&oh=00_AQWmzzlX-vi7LJo4PG72RdXV6jqF5Lisyi72hgnvBnKvdw&oe=6B33A005",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/936558319_10177189210590601_8575493436091366589_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=015a3b&_nc_ohc=a1KxjPhGgYkQ7kNvwHacX5K&_nc_oc=AdozKkU_-Clmm0oWNVvINjUD3sqWrbOjtbQec9kVj7G-Ifj96VruvfVv-HJFSoqdEal5nwoQURFVjj_Hn1CZkCJh&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=5uRg2XtcSlHiLat7tfV_Tg&oh=00_AQUKMtmD7NHp4ureli3IbA6HBtJmqiZYdx6O1mt07B0ZIw&oe=6B34B945",
       "description": "2006 Mazda MX5 Mk3/NC 2.0\nHave owned for a few years, been serviced regularly. Has had the sills repaired and new brake discs and pads recently. \nNice cheap toy for the spring if anyone wants it. \nSold as seen."
     },
     {
@@ -135,7 +173,7 @@
       "first_seen_at": "2026-12-24T16:35:42Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1872319983972633",
-      "image_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.30808-6/928400146_10163034493155378_6198572468334441628_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=015a3b&_nc_ohc=bv7bWX_yJtwQ7kNvwH3M8ma&_nc_oc=AdqY0eZ6F8EJYNFCF6-jg-zx3Afg1WSRAF6UxSZrNE3YAJg8TdTNiL0KzCiymXFPVsCTvO6imMlLSJd-xLCKEzLf&_nc_zt=23&_nc_ht=scontent-lax3-2.xx&_nc_gid=vIJGilsUmhE-DxwqcTQgkg&oh=00_AQUxlbykp_vXe-4ssVYLymRi8YNRXZpeRW9gawOqbr-1_w&oe=6B33998A",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/928400146_10163034493155378_6198572468334441628_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=015a3b&_nc_ohc=bv7bWX_yJtwQ7kNvwG8g5PQ&_nc_oc=AdoCfBJgPIEDDffo1nTAtQBn9tgq6w2NYDs5gvRUsJ1H8Cvuo1f5ZTn5vK5Q0xxhy9JSCRo7abBxPV1JisDfcuHV&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=zodVlI23ipo5LB518mZ_2w&oh=00_AQWAo7v1CnelKRUaKT4QCEMDL9ayYfaBt4qVgktwMByjQQ&oe=6B34B2CA",
       "description": "Selling my daughter's MK5, that she had as a stop gap between travelling.  I bought this as an MOT fail, fixed it, it's been great since. \n\nThe important bits:\nVery recent clutch\nGood service history \n2 keys\nNon of the occasional oil useage issues. \nAndroid/car play head unit\n\nThe bad bits:\nWhilst not in terrible condition there are quite a few dings and scratches, which you can see in the photos. \n\nPerfect last minute Christmas present or new years resolution! Fun times. \n\n\nThis 2008 Mazda MX-5 i offers a straightforward driving experience powered by a 1.8 litre petrol engine. As a well-known"
     },
     {
@@ -154,7 +192,7 @@
       "first_seen_at": "2026-12-24T08:10:50Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1483164454028937",
-      "image_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.30808-6/939739421_122335568300218102_531481305079339191_n.jpg?stp=c628.0.1076.1076a_dst-jpg_s403x403_tt6&_nc_cat=111&ccb=1-7&_nc_sid=015a3b&_nc_ohc=inMqeQW1NycQ7kNvwGN9j99&_nc_oc=Adqdo0pqV-0ifBdUWFdzhAMDAcuOkmME73b8iHEFO1cYtc673yGE43YVhGDoS4SXehw0kV5TwOXIFIqBnRNMmorc&_nc_zt=23&_nc_ht=scontent-lax3-2.xx&_nc_gid=vIJGilsUmhE-DxwqcTQgkg&oh=00_AQU0lC5ptfTER3XSXR37L8CgWeQWHLKcmQg_qoAXnAildQ&oe=6B339E2D",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939739421_122335568300218102_531481305079339191_n.jpg?stp=c628.0.1076.1076a_dst-jpg_s403x403_tt6&_nc_cat=111&ccb=1-7&_nc_sid=015a3b&_nc_ohc=L6u_urEkdyUQ7kNvwE97kML&_nc_oc=AdoT8cHSXsbnRBeyPY_deOBmtKilajOxQmPSZ-OLT5cR_Y3fAxmvBBITMvlegRuP286x1DHtGysxwcg1VbwTMRWd&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&_nc_gid=zodVlI23ipo5LB518mZ_2w&oh=00_AQXKRxhlKePB1NuZZRkZJ9ddfn6KG5ecYG-xmX7G5drvQQ&oe=6B34B76D",
       "description": "2009 Mazda MX-5 1.8 – SPARES OR REPAIR\n\nMazda MX-5 convertible, silver.\n\n89,192 miles\n\nEngine starts and runs.\nNo MOT\n\n\nRecently had:\n\n- New clutch kit\n- New clutch master cylinder\n- New clutch slave cylinder\n\nCar is being sold as SPARES OR REPAIR.\n\nIdeal project for someone with the time to put it back on the road, or suitable for breaking for parts.\n\nBodywork as pictured. \n\nPriced to sell. Any questions, please message.\n\nSold as seen, spares or repair."
     },
     {
@@ -173,7 +211,7 @@
       "first_seen_at": "2026-12-24T00:14:49Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/3066989686975072",
-      "image_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.30808-6/939744794_1744914706990857_6772360706580515663_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=015a3b&_nc_ohc=Ar25R5jD6toQ7kNvwEhw6Pk&_nc_oc=AdrIN8dHKIoFHca8CW0bn1qD4Y7ziz8_EJkYnozsP5It5mN1C-Ju4DnyYaXoB2L0u37pUiQ7Fz6wRh4QJ3ysAQS7&_nc_zt=23&_nc_ht=scontent-lax3-2.xx&_nc_gid=vIJGilsUmhE-DxwqcTQgkg&oh=00_AQV04WOi6OCNw6_uK29hKHgVkBrmMu51o0qKQECTC8uFmA&oe=6B33700D",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/939744794_1744914706990857_6772360706580515663_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=015a3b&_nc_ohc=Ar25R5jD6toQ7kNvwEFy6Oj&_nc_oc=AdpWeGpFyES1xd1w0vxtFlwNOO53LMcyh35xQJANqqE45hbIgBaTHsWb0eoVg84BURhCc_z4E2Q0ZrVcszy9aPiz&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&_nc_gid=zodVlI23ipo5LB518mZ_2w&oh=00_AQWWn7j0wOu1aaNIGoF4B_q9XJfE8DUU-czERzRo_BCvnQ&oe=6B34C18D",
       "description": "Breaking my Mazda mx5 2006 \nEngine blew up \nToo much to fix \nMessage me for any parts and prices\n\nIt has heated leather seats \nEverything else works except engine \nLittle rust \n"
     }
   ]

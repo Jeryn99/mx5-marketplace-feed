@@ -2,8 +2,8 @@
   "category": "vvt-loom",
   "label": "Mk2.5 VVT engine looms (hunt)",
   "description": "Craig's hunt: Mk2.5 1.8 VVT engine looms (loom/harness in the title with VVT/Mk2.5 stated), plus VVT engine listings whose description offers a full loom. A VVT engine with no loom mentioned does not count.",
-  "generated_at": "2026-12-25T00:19:41Z",
-  "count": 2,
+  "generated_at": "2026-12-25T22:08:12Z",
+  "count": 4,
   "listings": [
     {
       "id": "1855107279133399",
@@ -21,8 +21,46 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1855107279133399",
-      "image_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.84726-6/934771484_1672845374578863_3088741988965318427_n.jpg?stp=c0.235.403.403a_dst-jpg_p403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=fee228&_nc_ohc=2uWUPMNNVqAQ7kNvwGCiSv1&_nc_oc=AdoqaZRv8Bf48dP4OEcMlsFRIePTRWimiky2X7TfCPT718s4B1gCvaMVHP1zRTsO4mrMqTw7nqk14uqaLdxT4Xik&_nc_zt=14&_nc_ht=scontent-lax3-2.xx&_nc_gid=FCRQVku9CA-0_8hxajdksQ&oh=00_AQUFcyJGY31EEF1kcwnKbnD1gcZ7bqbyPpPOcvxIM2ULwg&oe=6B33907E",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.84726-6/934771484_1672845374578863_3088741988965318427_n.jpg?stp=c0.235.403.403a_dst-jpg_p403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=fee228&_nc_ohc=BMMtPRmPF9YQ7kNvwFgwQmh&_nc_oc=AdrBCtX83xFrtrv4Ec542rtSYia0M9Uh4-r_Izk4jNlRJ75D25v5w_cOnpLncsYhBdqZJ4KRIeL1dlHMcTjOGNNW&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=hwElLWzU1Ygal1FFnQJIRw&oh=00_AQX5El1t4rpxUZmdDcl2LvexryibMnb0vYPzLsIsx0NqAQ&oe=6B34A9BE",
       "description": "Bought for a project that never happened. Came from a reputable breaker of mx5s\n\nGot engine and box on 88k\nClocks\nKeys\nFull looms\nEverything thats needed for it to run. \n\nBeen in dry storage for about a year after these photos where taken so isnt as clean. Turns over by hand.\n\nPriced to sell quick £400"
+    },
+    {
+      "id": "1188927507147241",
+      "category": "vvt-loom",
+      "title": "MK2.5 Mx5 VVT Engine Loom",
+      "price_gbp": 30.0,
+      "price_text": "£30",
+      "location": "Derby, Derbyshire",
+      "distance": "340 km",
+      "condition": "Used – Good",
+      "year": null,
+      "mileage": null,
+      "transmission": null,
+      "listed_at": "2026-11-25T07:15:03.000Z",
+      "first_seen_at": "2026-12-14T21:39:17Z",
+      "status": "Available",
+      "url": "https://www.facebook.com/marketplace/item/1188927507147241",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.84726-6/928178641_1141587411929766_5428018726647942536_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=fee228&_nc_ohc=ek6LNY68Y9EQ7kNvwHiW07A&_nc_oc=Adp4DnPEaZ41-hGenlOg0rVCHk9Qp5Gcvrc_Gdpyew7rARbTX7xj1dycHQrTRWBuy2LdUdlHO2WgZf6zvKI7QlVQ&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=P7PMLXX2FXPIbpqsUI0gtQ&oh=00_AQUXhCazKfwMX3IcwNGzj3iimO_AldjRhlNdS21NdCOxTg&oe=6B34B5BE",
+      "description": "£30\n\nCan post\n\nLoom is cut, ideal for a engine swap"
+    },
+    {
+      "id": "1114832171247771",
+      "category": "vvt-loom",
+      "title": "2000 Mazda MX-5",
+      "price_gbp": 1500.0,
+      "price_text": "£1,500",
+      "location": "Swindon, Wiltshire",
+      "distance": "490 km",
+      "condition": "Used",
+      "year": 2000,
+      "mileage": "68K km",
+      "transmission": "manual",
+      "listed_at": "2026-10-31T14:48:29.000Z",
+      "first_seen_at": "2026-12-25T00:44:12Z",
+      "status": "Available",
+      "url": "https://www.facebook.com/marketplace/item/1114832171247771",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/934326303_2358919504928094_6216719425130289096_n.jpg?stp=c256.0.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=111&ccb=1-7&_nc_sid=015a3b&_nc_ohc=Vk2KgM-Aq6wQ7kNvwHo3gg_&_nc_oc=AdoHKGYNlRvqJWeaAROHPr8hXLbu-9PMZHYvoORyogkiPzUqbG4XFbENz8IEUr2y5vMz6K6vJhm21J7E8NY_HfDk&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&_nc_gid=KPil_IkcUX78sM0Z2kLPcw&oh=00_AQVYWApbg4UlqZ27vonGN423AuwIyXprBS6LFROvFP-0WA&oe=6B34D09B",
+      "description": "Mazda MX5 MK2.5 NB Competition Shell With 1.8VVT complete loom\nReg is X91 JOV\nFull Weld in Cage with Door Bars \nTubular Front End \nTubbed Rear Arches \n\nCar is absolutely mint underneath. Has had new inner and outer sills, battery tray etc. Have all pics of underside and its restoration. Needs NO welding! Has been tubbed for wide wheels and over-fenders on the rear. Tubular front end with mounts for lights, rad and oil cooler . Reinforced front struts. Partially smoothed engine bay. Comes with 1 key and V5. Non rolling bare shell can assist with loading on trailer. Cage has hard mounting points"
     },
     {
       "id": "1723351948870354",
@@ -40,7 +78,7 @@
       "first_seen_at": "2026-12-25T00:19:41Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1723351948870354",
-      "image_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.84726-6/757481511_908308095664900_4705773485040592631_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=fee228&_nc_ohc=njCpt_CP8iMQ7kNvwGca0ki&_nc_oc=AdpBIFNNkwE5jH7_JZFbJ7XV1507NHq5vSpxmNHSVECPIi4BS7K1-zQ4n8DYpw3R2scyr9Yv8_F40k30u4oGxJ_2&_nc_zt=14&_nc_ht=scontent-lax3-2.xx&_nc_gid=texBhcEsaiiBtF7tlnlkiA&oh=00_AQUraAm3uJATowPUnYb0YRqM3lDrJ72cA0rg0yi8P-zowg&oe=6B337CF2",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.84726-6/757481511_908308095664900_4705773485040592631_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=fee228&_nc_ohc=njCpt_CP8iMQ7kNvwElkmJ9&_nc_oc=AdryqZaXHrHMMGHml_nueZoy3_VQ5B0UJ2HP5z4_dQZ3fXCBbtUy0gD0-v1ekHBoTs1lrGn2cFhaGxMV6d54MLBZ&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=f0Wn6b1BpkjVKUCuMUPRIQ&oh=00_AQV7Wjqe4c7CW59kT_kctd3ASIlJzTBIpbJtEJbsunRndw&oe=6B34CE72",
       "description": "Here we have lots of engine looms removed from different engines from MK2 and MK2.5 Mazda MX5s. \n\nPlease ask which ones we have in stock as this frequently changes. \n\nBased in Rugby, can post within mainland UK at buyer's cost. \nOpening hours 10am-5pm Monday-Friday"
     }
   ]

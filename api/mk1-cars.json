@@ -2,9 +2,28 @@
   "category": "mk1-cars",
   "label": "Mk1 (NA) cars",
   "description": "Mk1/NA MX-5s and Eunos Roadsters, 1989–1998, UK-wide.",
-  "generated_at": "2026-12-25T00:19:41Z",
-  "count": 23,
+  "generated_at": "2026-12-25T22:08:12Z",
+  "count": 22,
   "listings": [
+    {
+      "id": "1655039852585108",
+      "category": "mk1-cars",
+      "title": "1994 Mazda MX-5",
+      "price_gbp": 1900.0,
+      "price_text": "£1,900",
+      "location": "Birmingham, West Midlands",
+      "distance": "390 km",
+      "condition": "Used",
+      "year": 1994,
+      "mileage": "160K km",
+      "transmission": "manual",
+      "listed_at": "2026-12-25T16:10:52.000Z",
+      "first_seen_at": "2026-12-25T20:16:42Z",
+      "status": "Available",
+      "url": "https://www.facebook.com/marketplace/item/1655039852585108",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/982298428_4712039309064545_5122402469316620687_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=015a3b&_nc_ohc=MmOphiKr1AgQ7kNvwGXTjkf&_nc_oc=Adpic0-WtbhDAR_V7EnjHWWJqpwXmfqAJOwsMXb0s5WAEG_qRIKLUdj0k3Re-gwL2njRrWByUnmIjcu_AzP_DEH2&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=FJtCGZGzwGbKz8WfUvbi2g&oh=00_AQV7zbgyVBsUeYp-6iiUfXPv6RBY-hEM7MrXlACRTCPoNw&oe=6B34D14D",
+      "description": "Mk1 mx5 project for sale. Needs tlc\nEngine runs sweet \n1.8\nHas an LSD which I believe is from factory\nMileage is in km\nMot till Feb but will need the arches sorted before then \nMostly undersealed \nDrove for almost a year had plenty of fun in it but onto the next\n\n\nNeeds a new master cylinder clutch is weak.\nUsual rust in arches \nPaintwork needs sorting \n£1900 bid me\n"
+    },
     {
       "id": "4692330297692636",
       "category": "mk1-cars",
@@ -21,7 +40,7 @@
       "first_seen_at": "2026-12-24T00:14:49Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/4692330297692636",
-      "image_url": "https://scontent-lax7-1.xx.fbcdn.net/v/t39.84726-6/974580763_4593609694226901_4773114050007809864_n.jpg?stp=c0.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=fee228&_nc_ohc=hdgsVe6EMgEQ7kNvwGGAs2d&_nc_oc=AdqkER8MnZZv4r_LQZAitgtcvsT3JTLj70R4WGto_apFHh-hxanMDF3QWcv2c1MPo1YD73pycxvbCRzb8VaYCFRm&_nc_zt=14&_nc_ht=scontent-lax7-1.xx&_nc_gid=JVhT9Oh0bYKjhjm1un3-9g&oh=00_AQWDEW5ePChoCsfSsxxbGrTStf10MXxT3GxceZw7S6M-KA&oe=6B337EDF",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.84726-6/974580763_4593609694226901_4773114050007809864_n.jpg?stp=c0.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=fee228&_nc_ohc=hdgsVe6EMgEQ7kNvwHyTHl6&_nc_oc=AdqDAaAuGXhnwiVgXzEsk4uhBWT7Ciqs-zk8Ur7J3333tHVpCZinwRvVcdHXwbaNhnkHPVzYb6N7KoL0na3WHrG1&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=FJtCGZGzwGbKz8WfUvbi2g&oh=00_AQVic99wElVUnEHy7ZflWpaxbvXgPZ0Fc-jpMVa0G--yXA&oe=6B34D05F",
       "description": "1990 Mazda MX-5 · Convertible · Driven 696,969 kilometres\n\n🔵 BREAKING – 1990 Mazda MX-5 MK1 1.6 Eunos Roadster (Japanese Import)\n\nBreaking my 1990 MK1 Eunos Roadster due to no longer having space for two MX-5s.\n\nThe car has been dry stored for approximately 6 years and is in pretty good condition for its age. Body panels are generally in good shape.\n\n✅ Notable parts available\n\n* Viscous limited-slip differential (VLSD)\n* Red seats in good condition with no rips or tears, although the driver’s seat does show slight signs of wear.\n* Red interior carpet\n* Wide rear arches\n\nThe rear arches have be"
     },
     {
@@ -31,7 +50,7 @@
       "price_gbp": 123456.0,
       "price_text": "£123,456",
       "location": "Birkenhead, Merseyside",
-      "distance": "280 km",
+      "distance": "270 km",
       "condition": "Used",
       "year": 1990,
       "mileage": "95K km",
@@ -40,15 +59,15 @@
       "first_seen_at": "2026-12-23T03:10:34Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1046028508541868",
-      "image_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.30808-6/979042842_10168655598674392_489116987859987087_n.jpg?stp=c153.0.753.753a_dst-jpg_s403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=015a3b&_nc_ohc=V6Kx74wUqPsQ7kNvwG8s7Nb&_nc_oc=AdqXck1aH4Ui_EzbjCtWPxAOuO8WMzV45SQY2wslxap2m3-5dM91a9nKAdgRYKtGibNGnmHCU1nBnVGQs-Riw5jz&_nc_zt=23&_nc_ht=scontent-lax3-1.xx&_nc_gid=JVhT9Oh0bYKjhjm1un3-9g&oh=00_AQUwXoIR1ShVenc6u4tQABviPmuMQupWiNM3glxIhoGrSg&oe=6B33717A",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/979042842_10168655598674392_489116987859987087_n.jpg?stp=c153.0.753.753a_dst-jpg_s403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=015a3b&_nc_ohc=V6Kx74wUqPsQ7kNvwFGP0Lu&_nc_oc=Ado7MxCFJacEotvVTz9FRUoRsrtupoQKo-G91VTswozbSbi8BHmHqVF-PB4hnW-sYYzK7Ze5lQUZlr0xzBXP8Ou5&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=FJtCGZGzwGbKz8WfUvbi2g&oh=00_AQXTNGx14agOiZuQ3ZvJJI0wa--h6FZxouYFBVoC1ks8Lg&oe=6B34C2FA",
       "description": "Mazda mk1 mx5 wanted. I don’t mind if it needs a small amount of work or is already on the road. Looking to spend between £500-£1500. And hopefully not to far from Merseyside "
     },
     {
       "id": "1737266994579487",
       "category": "mk1-cars",
       "title": "1991 Eunos roadster 1.6",
-      "price_gbp": 10000.0,
-      "price_text": "£10,000",
+      "price_gbp": 9500.0,
+      "price_text": "£9,500",
       "location": "Maidstone, Kent",
       "distance": "570 km",
       "condition": "Used",
@@ -59,7 +78,7 @@
       "first_seen_at": "2026-12-22T13:09:29Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1737266994579487",
-      "image_url": "https://scontent-lax7-1.xx.fbcdn.net/v/t39.30808-6/969052968_10175853282255411_2710880720330861378_n.jpg?stp=c159.0.749.749a_dst-jpg_s403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=015a3b&_nc_ohc=1ABG46jN-xIQ7kNvwGBJqIM&_nc_oc=AdqzhJY-5MOQW0x_hZz6WE5cPnmORFedPPrbRRdL7ZKj9Vh8zabXhzqLZXiPGsOV7vA7xSv-6R2X63qTu7W746Hj&_nc_zt=23&_nc_ht=scontent-lax7-1.xx&_nc_gid=JVhT9Oh0bYKjhjm1un3-9g&oh=00_AQVa_uNVzJLEP1yecW9AGpxfZKHk7cFUeJ4BzvcBpWwFKQ&oe=6B337123",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/969052968_10175853282255411_2710880720330861378_n.jpg?stp=c159.0.749.749a_dst-jpg_s403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=015a3b&_nc_ohc=2obc_S2DHOkQ7kNvwFmdi1S&_nc_oc=AdrXbSQZ1AE3l61zH_JmuEaETOrgwJ6DvPBY84pf72-6CQwuQohsHHKHGZfJnN_xm6MVI61sTDsUtx6zzPd0TI3F&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=FJtCGZGzwGbKz8WfUvbi2g&oh=00_AQUvniy1_vkdzh6bTyOBmCSy1NZBImIvoE_3BKRst5RJFw&oe=6B34C2A3",
       "description": "Finished in white with gold alloys, featuring rare period Japanese bodywork and genuine Mazdaspeed accessories.\n\nOnly 78,000km so about 46,000 miles. Truly a well kept garaged car from a private collector.\n\nGenuine Garage 1001 front bumper with Hella fog lights\nMazdaspeed rear spoiler\nMazdaspeed red bucket seats\nMazdaspeed steering wheel, professionally retrimmed\nMazdaspeed chrome style bar\nMazdaspeed front and rear strut braces\nMazdaspeed HT leads and oil cap with original box\nMazdaspeed walnut gear knob\nWalnut door card inserts and vent rings\nTEIN adjustable coilovers\nRSR mid-pipe and Mazdas"
     },
     {
@@ -78,7 +97,7 @@
       "first_seen_at": "2026-12-21T23:44:22Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1463966615444118",
-      "image_url": "https://scontent-lax7-1.xx.fbcdn.net/v/t39.30808-6/972154756_10243159990032198_2116546326630457385_n.jpg?stp=c0.363.947.947a_dst-jpg_s403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=015a3b&_nc_ohc=fldAjIcSbukQ7kNvwHv9pDW&_nc_oc=Adob_UOsUj4OfPQsfmOojOmL5_HsBrrtgUHVQcPn6QgHrKTtPNsPlwdE6dwZP2XvHpDMsOBJvz3W2lqPHnstc9oB&_nc_zt=23&_nc_ht=scontent-lax7-1.xx&_nc_gid=JVhT9Oh0bYKjhjm1un3-9g&oh=00_AQW2Bll_bMjd7t4SCMUat3iNjhSPnK_4fYU0aJp0CmZaJA&oe=6B337F37",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/972154756_10243159990032198_2116546326630457385_n.jpg?stp=c0.363.947.947a_dst-jpg_s403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=015a3b&_nc_ohc=fldAjIcSbukQ7kNvwHFucrm&_nc_oc=Adpqno_IJcJQmbGX4juh-kpiwxhMjUTGnpS-yMgN_7Y-i5eMTs26RzHYnuXFbW2MJWp0yVcjNsjq5xHBvX0Cnf1L&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&_nc_gid=FJtCGZGzwGbKz8WfUvbi2g&oh=00_AQUNGIzruCXQK8ntqXixTx1fdVf8sP1Xy0q_9tfyARiOTA&oe=6B34D0B7",
       "description": "Non runner, no mot, no logbook"
     },
     {
@@ -97,7 +116,7 @@
       "first_seen_at": "2026-12-21T16:29:36Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1171254235271270",
-      "image_url": "https://scontent-lax7-1.xx.fbcdn.net/v/t39.84726-6/939049117_3701192583371657_6331029583468600235_n.jpg?stp=c58.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=fee228&_nc_ohc=8AKitoTuVMwQ7kNvwHTguU-&_nc_oc=Ado8u40MQRn7Jt-BzyzrwU5UKeVWcuNZNZEMW8Q6Pun1ixa8XtF4ToKUFASfreO1cin5XaHa64mgB1RIGTYeBxfP&_nc_zt=14&_nc_ht=scontent-lax7-1.xx&_nc_gid=JVhT9Oh0bYKjhjm1un3-9g&oh=00_AQXsoYYE1tC4B6dOMzvoVejmdDLmB70FeEApxAAaTTUnzg&oe=6B338595",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.84726-6/939049117_3701192583371657_6331029583468600235_n.jpg?stp=c58.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=fee228&_nc_ohc=8AKitoTuVMwQ7kNvwEQLwhE&_nc_oc=AdpGzmoXsKSVcgIM4cOh2Cqz2I3dbe7UrEDXngiAG8PsqJJke-IX0VUFFhPuLVDkiI43OdZAqeyKZa7XwZGYp_om&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=FJtCGZGzwGbKz8WfUvbi2g&oh=00_AQXruYqpb2WibOFp1pkDOpPRqfqzcEENmQxAtZFntqIagw&oe=6B34D715",
       "description": "For sale is my 1991 UK-market Mazda MX-5 Limited Edition, Number 132 of only 250 produced. Built to capture the traditional British roadster aesthetic, this model pairs British Racing Green paintwork with a Tan leather interior—a factory specification otherwise exclusive to the Japanese-market Eunos \"V\" Special.\n\nGenuine 105,655 miles on the clock, this example boasts a comprehensive service history from 1991 to 2011 (90% Mazda main dealer, backed by a stamped service book and receipts). Stored off the road between 2011 and 2026, it has just undergone a thorough mechanical recommissioning and "
     },
     {
@@ -116,7 +135,7 @@
       "first_seen_at": "2026-12-21T12:24:44Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1812000430030916",
-      "image_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.84726-6/975267120_1767567768267564_8143067931072915374_n.jpg?stp=c66.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=fee228&_nc_ohc=gBHFiNw8NcIQ7kNvwH1zZWH&_nc_oc=Adq8qEt2AKdV4wL2hUzLDMHXdHl3bm7nYG37SAmoDiPqBflmBno555whNsUatm8Y66o9redF69ERPk1IGt1HJwD7&_nc_zt=14&_nc_ht=scontent-lax3-2.xx&_nc_gid=JVhT9Oh0bYKjhjm1un3-9g&oh=00_AQVVlh5WrjI7AiuivpXiP8SZlnME5yYuqsADFtJeTXquiQ&oe=6B337A0D",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.84726-6/975267120_1767567768267564_8143067931072915374_n.jpg?stp=c66.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=fee228&_nc_ohc=gBHFiNw8NcIQ7kNvwHmwTVV&_nc_oc=AdpQd9H4D4DypQXvS9DMP5Vn6GN-AwGx96XN7SxV5CMJ88bFY4nhHgnKA-_D4Nh7WwQQd2CNJqmfutAo1PYCYye_&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=FJtCGZGzwGbKz8WfUvbi2g&oh=00_AQWFZCuJ8pm4tlLwMyVgpMB1rfVJ2a-zV8tUvKGocJFjlg&oe=6B34CB8D",
       "description": "1998 Mazda MX-5 · Convertible · Driven 102,970 kilometres\n\nMazda mx5 1.8 Berkeley 199/400\n102970 miles \nMot failure \nTegiwa alloy radiator \nEnkei rep alloy wheels \nMomo snap off steering wheel\nQuick shifter\nComes with sparco sprint bucket seat and 4 point harness \nRuns, moves, stops\nNo offers or swaps\nLocated Loddon Norfolk \nCan deliver for a fee if needed\n£1350"
     },
     {
@@ -135,7 +154,7 @@
       "first_seen_at": "2026-12-21T10:45:01Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1210574188322899",
-      "image_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.84726-6/927542653_1683768983760398_7260313758992756494_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=109&ccb=1-7&_nc_sid=fee228&_nc_ohc=mSWqNY6A2rkQ7kNvwHB0T69&_nc_oc=Adp8Sg_bAgdGMOFSRApriUgGUZT8rWp0PrlOygDumEtTNhwAUx4NVq0NVDtDqkRDwUPoHoEiMy7NuYF8n8hI6288&_nc_zt=14&_nc_ht=scontent-lax3-1.xx&_nc_gid=JVhT9Oh0bYKjhjm1un3-9g&oh=00_AQVGVqnQFlavINZiHpRxhBew0-48RRKVYdA0BqDwsyQUUQ&oe=6B3388A3",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.84726-6/927542653_1683768983760398_7260313758992756494_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=109&ccb=1-7&_nc_sid=fee228&_nc_ohc=E1pwg7ZHXc0Q7kNvwEQFS5d&_nc_oc=AdpHQijjdiSWXMIPknN_GGMp8t8-mBCef74tApj4BiDyfp6bI5ScsgNhZDO7PpNJ7wFm4j2ZwdPQvHXqa7jCk_UQ&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=FJtCGZGzwGbKz8WfUvbi2g&oh=00_AQUErWksSHF8ONf8j3EoYfOLpCX27Sogp2IxaOCbNvraaA&oe=6B34A1E3",
       "description": "Stunning MK1 MX5 freshly resprayed in metallic black, which looks incredible against the clean, tan leather interior. MOT to November 2027.\n\nRare automatic V Special model with electric windows, power steering (yes, power steering) and air con.\n\nEngine runs fine and the car drives well.\n\nUnusually solid underside in great condition.\n\nBrand new mohair black soft top with glass heated window.\n\nMatching metallic black hard top.\n\nNew brake discs and pads all over with new fluid. New rear calipers. New camber bolts all over and wheel alignment.\n\nPart exchange considered. Contact me on [hidden infor"
     },
     {
@@ -154,7 +173,7 @@
       "first_seen_at": "2026-12-20T22:11:20Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2200053890599065",
-      "image_url": "https://scontent-lax7-1.xx.fbcdn.net/v/t39.30808-6/928221026_1023415250826692_1687075763506963020_n.jpg?stp=c0.119.1440.1440a_dst-jpg_s403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=015a3b&_nc_ohc=m8YFGSf6IpoQ7kNvwEvV7HM&_nc_oc=AdoB0P4Y9alLoXsCFhFTnJP_2xVUJ6UT8zLtHasixH4wLlmITZtHzjN56tw5TVuxHW0gV-Agz6qkNelVYvo0Ns9m&_nc_zt=23&_nc_ht=scontent-lax7-1.xx&_nc_gid=JVhT9Oh0bYKjhjm1un3-9g&oh=00_AQUZkcMbo9nqizZwQjLFrM3FQjJ3N3mQVtvIRvQ0RmJ3nQ&oe=6B336EAE",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/928221026_1023415250826692_1687075763506963020_n.jpg?stp=c0.119.1440.1440a_dst-jpg_s403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=015a3b&_nc_ohc=m8YFGSf6IpoQ7kNvwGQdb2p&_nc_oc=Adoq8SxrgcSDY4iW5k3__j0_q5F-bbM-6ARsehM2ohXUVezIpxYMOHwR345FWypgV-opAadDKBkxXcdvgEvpyLKD&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&_nc_gid=FJtCGZGzwGbKz8WfUvbi2g&oh=00_AQW_mS-3qqieRK5jYr5eJGhaathvuAPFVvFLqq6n8GIUNw&oe=6B34C02E",
       "description": "Mk1 Mx5 1991 Japanese import \nCar has had 3 owners including myself \nCategory N (non structural damage)\nCar has wear & tear with the soft top roof\nCar will have original daisy wheels which are currently in storage \nHornet exhaust is currently on the car\nHappy to negotiate price but the additional set of original daisy wheels is included \nFresh MOT recently done \nJust looking to have a more practical car now. \nMore photos of inside & outside the car will be attached shortly. \nHappy to answer any questions & flexible with viewings.  "
     },
     {
@@ -173,7 +192,7 @@
       "first_seen_at": "2026-12-20T12:44:03Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1788329168923847",
-      "image_url": "https://scontent-lax7-1.xx.fbcdn.net/v/t39.30808-6/938690760_29803861485891935_1743705067901787627_n.jpg?stp=c0.132.1200.1200a_dst-jpg_s403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=015a3b&_nc_ohc=j_Rve0IBRW0Q7kNvwEh8aTD&_nc_oc=AdpsXTRCD4wNesUxhv2ueZMDTEfjS6FL8pSKuspdHOstI5PW-g_WqtvsGJr3nMrNjXgr8JVSv0PcfN5twYEU4zIF&_nc_zt=23&_nc_ht=scontent-lax7-1.xx&_nc_gid=JVhT9Oh0bYKjhjm1un3-9g&oh=00_AQVVfOQL_nmBW2bqDLClQttxyvPMzEkzYy4cFlyi9U0p6w&oe=6B339D7E",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/938690760_29803861485891935_1743705067901787627_n.jpg?stp=c0.132.1200.1200a_dst-jpg_s403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=015a3b&_nc_ohc=j_Rve0IBRW0Q7kNvwE-n0DV&_nc_oc=Adp84cqftaBZcOmhWItidJJgK-Rvth_rIA8lcmvr_l7PHSl86PuZIbJOrrkKTcw7dcN5qp9bflR8P9JZODGOt4mJ&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&_nc_gid=FJtCGZGzwGbKz8WfUvbi2g&oh=00_AQU4uKZzNq68eh_EvtUain4dXJ-Jxmp3XZo9Y8fLgYJdLw&oe=6B34B6BE",
       "description": "1991 MAZDA EUNOS ROADSTER 1.6 – BRITISH RACING GREEN\n\nFor sale is this 1991 Mazda Eunos Roadster (NA), finished in a beautiful British Racing Green with a contrasting tan interior and tan convertible soft top.\n\nA lovely classic Japanese roadster with plenty of character and a great colour combination.\n\nVehicle highlights:\n\n* 1991 Mazda Eunos Roadster 1.6\n* British Racing Green exterior\n* Tan/brown interior\n* Tan convertible soft top\n* Wooden aftermarket steering wheel\n* Rear boot spoiler\n* Alloy wheels\n* Aftermarket red suspension springs\n* Manual gearbox\n* some  rust in place thats needed to "
     },
     {
@@ -183,7 +202,7 @@
       "price_gbp": 5250.0,
       "price_text": "£5,250",
       "location": "Peterborough, Cambridgeshire",
-      "distance": "410 km",
+      "distance": "400 km",
       "condition": "Used",
       "year": 1993,
       "mileage": "84K km",
@@ -192,7 +211,7 @@
       "first_seen_at": "2026-12-20T12:10:20Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2625787084589542",
-      "image_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.30808-6/939742040_1193965819640021_3173543469506741068_n.jpg?stp=c0.169.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=015a3b&_nc_ohc=7RlayKAOJZUQ7kNvwEz1Qsy&_nc_oc=Adqdhj8BFydxLUDnvz18Mxp-_ztSARVSw374AJ6OH9dOZpFf5yaGST5k0oqyqjbmrljqHQB30ISkk9n_c5FTxKsq&_nc_zt=23&_nc_ht=scontent-lax3-2.xx&_nc_gid=JVhT9Oh0bYKjhjm1un3-9g&oh=00_AQUnRgMJkJYj7cg1WGt2ExptOaXX3R_wFzvR74N9_s2VdA&oe=6B337506",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939742040_1193965819640021_3173543469506741068_n.jpg?stp=c0.169.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=015a3b&_nc_ohc=7RlayKAOJZUQ7kNvwHJAf0Z&_nc_oc=AdqyZ9euxijtbL2PEBK3oHjWQKt_0Cgks0T0tSn5BnATEYTzwEnNtss6aV4b7_T8i0QlALv7s2LNcEm7GxbD-_L2&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=rRGLBBrLdovMnHGxPlUJbQ&oh=00_AQVyVGUGxRkVmcu8sRdRWH-e9wQxAUQh5G9uR-DgJTr2CA&oe=6B34C686",
       "description": "MK1 MAZDA MX-5 / EUNOS ROADSTER – TURBO – TESTING THE WATERS\n\nTesting the waters with my MK1 MX-5. A great little car with plenty of money and work invested into the engine and modifications.\n\nThe engine has had a substantial rebuild, including the head and bottom end. Lots of work carried out at 130,500 km.\n\nENGINE / REBUILD:\n* Rebuilt bottom end\n* Rebuilt and cleaned cylinder head\n* New lifters\n* Maxspeedingrods rods\n* Full set of new engine seals\n* New gaskets throughout\n* New timing belt\n* New water pump\n* New spark plugs\n* All engine work completed at 130,500 km\n* Turbocharged setup\n* RX-"
     },
     {
@@ -202,7 +221,7 @@
       "price_gbp": 2250.0,
       "price_text": "£2,250",
       "location": "Peterborough, Cambridgeshire",
-      "distance": "410 km",
+      "distance": "400 km",
       "condition": "Used",
       "year": 1991,
       "mileage": "131K km",
@@ -211,7 +230,7 @@
       "first_seen_at": "2026-12-20T12:10:20Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1145235725077430",
-      "image_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.30808-6/938216266_1193930272976909_3183480612188056023_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=109&ccb=1-7&_nc_sid=06bf00&_nc_ohc=_7tjXKIMxpYQ7kNvwGzOyky&_nc_oc=AdpdTAl2vlzusjsft_1RsFku8MFG0fRkSiVSsNMyYtTRFYPumdtWRyJSGJup2TyN5vsuiQIMcE_E20hTYRQZ0-qT&_nc_zt=23&_nc_ht=scontent-lax3-1.xx&_nc_gid=JVhT9Oh0bYKjhjm1un3-9g&oh=00_AQWG9MeWWn-CmW8ZNmPkAROrUo9A7HQk4cbN1o3cmmboqw&oe=6B33936B",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/938216266_1193930272976909_3183480612188056023_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=109&ccb=1-7&_nc_sid=06bf00&_nc_ohc=_7tjXKIMxpYQ7kNvwEcYJSJ&_nc_oc=Adp2xlG2rlwRKPBN3cqc6U4x6Pc3tLIZdS6dtO_IqlKEKfeTaqym_bqjFLDa1nuA3kfyCNKxyCUo5cQwjNyVtx05&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&_nc_gid=rRGLBBrLdovMnHGxPlUJbQ&oh=00_AQWW0jTrPQbQ3N7WhizDW4bVpWn29xW3iEQQWNJPrmYyBQ&oe=6B34ACAB",
       "description": "1991 MAZDA EUNOS ROADSTER 1.6 – BRITISH RACING GREEN\n\nFor sale is this 1991 Mazda Eunos Roadster (NA), finished in a beautiful British Racing Green with a contrasting tan interior and tan convertible soft top.\n\nA lovely classic Japanese roadster with plenty of character and a great colour combination.\n\nVehicle highlights:\n\n* 1991 Mazda Eunos Roadster 1.6\n* British Racing Green exterior\n* Tan/brown interior\n* Tan convertible soft top\n* Wooden aftermarket steering wheel\n* Rear boot spoiler\n* Alloy wheels\n* Aftermarket red suspension springs\n* Manual gearbox\n* Minimal rust, none on the sills \n\nA "
     },
     {
@@ -221,7 +240,7 @@
       "price_gbp": 8250.0,
       "price_text": "£8,250",
       "location": "Bradford, West Yorkshire",
-      "distance": "250 km",
+      "distance": "240 km",
       "condition": "Used",
       "year": 1994,
       "mileage": "85K km",
@@ -230,7 +249,7 @@
       "first_seen_at": "2026-12-20T02:02:52Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1712609843830738",
-      "image_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.84726-6/938252547_4279121315670741_3707502477414905425_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=fee228&_nc_ohc=Kmo454UpDP0Q7kNvwFFLwGO&_nc_oc=Adrf2nNdDMBhNaBHuUoNvFUV5qFtYWnTWfrjgNq_aMGYEeqS8Jslw50V5VhKZ4A6vNpxtqwcVlXQiEi3gPmZQbbh&_nc_zt=14&_nc_ht=scontent-lax3-2.xx&_nc_gid=II-1-oeitESP7mik884omQ&oh=00_AQXtmQUPRFTljRtH6almnq1tniMDF-OL6N--UvXTuoyhiQ&oe=6B3394EA",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.84726-6/938252547_4279121315670741_3707502477414905425_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=fee228&_nc_ohc=Kmo454UpDP0Q7kNvwFJC0e7&_nc_oc=Adq4URyKzGSI07nNEEepxArurv__DlVwuydlqFJ-Vc2tHdmitFEQpxo4mIoW8vtXMzYfCkK28VHfqHJCxWhurlOQ&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=rRGLBBrLdovMnHGxPlUJbQ&oh=00_AQUFeR52MoR3jyeEK1GTb1X54uUNEehO3iVRouPJYXgyTQ&oe=6B34AE2A",
       "description": "1994 Mazda MX-5 · Convertible · Driven 85,000 kilometres\n\nMAZDA EUNOS ROADSTER \n1.6cc, \"V-SPECIAL\"\n\nThe V-Special is highly desirable among enthusiasts for combining the nimble handling of the Mk1 Roadster!\n\n★ ONLY 85,000 UK MILES !!! ★\n(139,000 Japanese kilometres)\n\n★LAST OWNED FOR 14-YEARS & REGULARLY GARAGE STORED★\n\n★ LONG MOT  - SEPTEMBER 2027 ★\n\n★ Presented in - NEO GREEN ★\n\n★ ALLOY WHEELS FRESHLY REFURBISHED wrapped in x4 Matching tyres ★\n\n1995 L- REG - Electric windows/power steering/AirCon, Long nose crank, x2 Keys. \n\nMechanically Starts & Drives great & very reliable. Regularly servic"
     },
     {
@@ -240,7 +259,7 @@
       "price_gbp": 4750.0,
       "price_text": "£4,750",
       "location": "Hatfield, Hertfordshire",
-      "distance": "500 km",
+      "distance": "490 km",
       "condition": "Used",
       "year": 1990,
       "mileage": "80K km",
@@ -249,7 +268,7 @@
       "first_seen_at": "2026-12-25T00:19:41Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1166286259340693",
-      "image_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.30808-6/937277047_1748056099986372_3591047306097725568_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=015a3b&_nc_ohc=NOZ3kgH1cSUQ7kNvwGn4aAB&_nc_oc=Adq4lSjRHfcA6ISE_6WwtrZWl6S2h79P1zxKieBr6A35eZrSQWNBQVw4KQB3GWs-jhkjSmH1Towi21tTr45p9j1k&_nc_zt=23&_nc_ht=scontent-lax3-2.xx&_nc_gid=II-1-oeitESP7mik884omQ&oh=00_AQX1vBDO4kOKZIR2EuM352IsOi5oh-ka2b-NCagH9cp8pw&oe=6B3377D5",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/937277047_1748056099986372_3591047306097725568_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=015a3b&_nc_ohc=paNu7DoM6BoQ7kNvwGRe5_I&_nc_oc=AdoozV2q4KJODeAkCqMCpuNlw4LMBKbrgfoJRs-x6UnibAKlL0rLnntGPlGNY-jWdiKve145EmjXEQuvrpqk6lB7&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&_nc_gid=rRGLBBrLdovMnHGxPlUJbQ&oh=00_AQW7f5gwS7LMJU2Q6wu6YFRdURBvhlP-26Lv1f_YhqDHlA&oe=6B34C955",
       "description": "1990 Mazda MX-5 (Mk1/NA) 1.6 – White | ~80k Miles | 11 months MOT\n\nReluctantly selling my much-loved 1990 MX-5. It’s my daily driver and runs smoothly, but I’m at uni and want something sportier and more modern.\nLow mileage for its age (~80,000, will rise slightly). Only ever run on premium fuel.\n\nGood bits:\n• 1.6 manual (UK edition) in classic white\n• 11 months MOT\n• Full service history + oil change last week\n• LED Halo headlights\n• Purple interior & rear plate lights\n• Pioneer wireless Apple CarPlay unit\n• Original Momo wheel & spare tyre\n• RARE original MX-5 first aid kit (worth good money"
     },
     {
@@ -268,7 +287,7 @@
       "first_seen_at": "2026-12-18T22:06:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/988756934098684",
-      "image_url": "https://scontent-lax7-1.xx.fbcdn.net/v/t39.30808-6/938709636_10166196992922812_1098768693225492061_n.jpg?stp=c0.167.1542.1542a_dst-jpg_s403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=015a3b&_nc_ohc=0ek3DvRBCSUQ7kNvwHeZKzw&_nc_oc=AdqQji48Pq2kAS9VOV3RRXs9vzabB4FG3AK9LZEhboYDFbjWo4Im0hUlQMBYQLbC10L-muY0wOoLo8DIc64eWlW9&_nc_zt=23&_nc_ht=scontent-lax7-1.xx&_nc_gid=II-1-oeitESP7mik884omQ&oh=00_AQV9klCECM5mJGa5x4llIG8l0Plhkmm3ePjZ-QX4-ZEvhA&oe=6B339436",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/938709636_10166196992922812_1098768693225492061_n.jpg?stp=c0.167.1542.1542a_dst-jpg_s403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=015a3b&_nc_ohc=mdXdnUufqJ0Q7kNvwGi2NWg&_nc_oc=AdpkUNhu0sgenhc7EwcLXpVpycLLxM23PY1-zCrfhMxYVD6sEH5Rud7wfibSv06rOTgWWQuWzN66ptWBrOcZJZxl&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=rRGLBBrLdovMnHGxPlUJbQ&oh=00_AQX8W9LC4S7tyiBmB7XjtEqrhlNgzqMLGYLrPyE7lsjixA&oe=6B34AD76",
       "description": "Breaking for parts before being scrapped"
     },
     {
@@ -278,7 +297,7 @@
       "price_gbp": 7000.0,
       "price_text": "£7,000",
       "location": "Bristol, Avon",
-      "distance": "490 km",
+      "distance": "480 km",
       "condition": "Used",
       "year": 1992,
       "mileage": "999K km",
@@ -287,7 +306,7 @@
       "first_seen_at": "2026-12-18T13:42:17Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2961331257577256",
-      "image_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.84726-6/938842383_1699740114994784_8186360163062722203_n.jpg?stp=c0.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=fee228&_nc_ohc=ea9fTpWUC5cQ7kNvwGKj4RW&_nc_oc=Adqdue5bwg4aYWDvdV0ST6tB9uTXyFDAMrTWq0ly-ehfXTqWUyIxu8eZHlB2f2nNlQI8l3etfcylJM7Z1yWpK24s&_nc_zt=14&_nc_ht=scontent-lax3-2.xx&_nc_gid=II-1-oeitESP7mik884omQ&oh=00_AQUKX_pXG3dkHkipj-h8X98iSdMT0587Tis0IJll_Gdlrg&oe=6B339EF0",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.84726-6/938842383_1699740114994784_8186360163062722203_n.jpg?stp=c0.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=fee228&_nc_ohc=SHcrdxOBmLQQ7kNvwGK80AZ&_nc_oc=Adp437_wEZV254GaKqgQbOuUqzid68lghsSHyRDxBEI2l_m0Tub2x6EXxG8d1BgZWVye56S8OmC6bgdpWcE2hXjv&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=rRGLBBrLdovMnHGxPlUJbQ&oh=00_AQUPDqx7fqhaAu8ROmg-G-xCpE9tYIPE-Db36M_mIlKcRQ&oe=6B34B830",
       "description": "WTB :1992 Mazda MX-5 · Convertible · Driven 999,999 kilometres\n\nIn search of well sorted turbo mk1 mx5, have a budget of up to £7000 can push higher for a forged car .Would prefer a more track oriented car opposed to a drift/showcar\n\nPreferred:\n\nNo rust\nWell sorted turbo setup\nBritish racing green or mica blue\n6 speed \nTorsten type 2 3.6 ratio\nDecent coilovers\nSoft top and hardtop\nCage and door bars\n\nLocated in Bristol but willing to travel a reasonable distance"
     },
     {
@@ -306,7 +325,7 @@
       "first_seen_at": "2026-12-18T01:34:24Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1142981718363013",
-      "image_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.30808-6/936173655_1673627371167184_3583618152578159240_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=015a3b&_nc_ohc=9YnY1VGzKI8Q7kNvwFlclrl&_nc_oc=AdrBiuLQBeR8-L3UVTptxkq5Lkm4nFaVOQswiD5HattOAvNub1GwQw_iAIpucloOw9sevi3UqEzmBYo7NcSmtSlk&_nc_zt=23&_nc_ht=scontent-lax3-2.xx&_nc_gid=II-1-oeitESP7mik884omQ&oh=00_AQUfVVBJuIe40Bi6LBGN_EHcfv3AL9kJyqenODVVdM8B1g&oe=6B33A333",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/936173655_1673627371167184_3583618152578159240_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=015a3b&_nc_ohc=9YnY1VGzKI8Q7kNvwFFptzm&_nc_oc=Adp85UY4t2C1qdZC7JLReZ_tWxp9Ik5E6U0R4nf2RHG8CeiHCe1aFsSPCg4M2435yJztIh958DV7m3K4wquEXROK&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&_nc_gid=rRGLBBrLdovMnHGxPlUJbQ&oh=00_AQVfXlbXQGK5B5CzUbhexsfYQtOFajk9gZlktgUSpUjBgQ&oe=6B34BC73",
       "description": "Eunos roadster breaker. Will be taking last parts we want to keep off of this car the week before new year. \nIf anyone is interested in any oem parts just dm me your interest. Similarity if anyone wants the whole remaining car, (it will be on 4 “spare low speed” small tires and soft top is very damaged at back) just make me an offer. Happy to show more pics and details of the vehicle, actual mileage ect, and what parts I will be taking if you drop me a message! \n\nCollection only for most larger parts! I can ship smaller one for extra! \n\n1990 1.6 auto imported. \nCurrently non-runner. \n\nParts so"
     },
     {
@@ -325,8 +344,8 @@
       "first_seen_at": "2026-12-17T00:39:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2619713325120582",
-      "image_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.30808-6/929768212_4491111337804869_5148209452477824030_n.jpg?stp=c0.296.1152.1152a_dst-jpg_s403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=015a3b&_nc_ohc=tBFh9TS_alAQ7kNvwFBHFv_&_nc_oc=AdplX0KN-2y7YfVDGh59L1RsnVHce9NOc9jUDUmSPaD9m_W6iifsg73MpqPFAHmZM0uonEs6CKjIU4pI4NN_dPzD&_nc_zt=23&_nc_ht=scontent-lax3-1.xx&_nc_gid=II-1-oeitESP7mik884omQ&oh=00_AQXhsWMLXAGxBli0viLrCOnFhva_ggtTSFcKmTgpuvKO9w&oe=6B3395F3",
-      "description": "BREAKING!! MAZDA MX5 HARVARD EDITION\n\nIt has had a new windscreen, if anyone is interested in windscreen please message\n\nAll parts available \nNo time wasters please \nWhole car is for breaking only not for sale. \nWill hold parts at a non refundable deposit of £10 \nCollection Grimsby or Corby, or postage at buyers expense.\n\nCan deliver parts at extra cost"
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/929768212_4491111337804869_5148209452477824030_n.jpg?stp=c0.296.1152.1152a_dst-jpg_s403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=015a3b&_nc_ohc=tBFh9TS_alAQ7kNvwFAzPTd&_nc_oc=AdqG-klzgR0n6NKdpAXXafcjKw0VzVEj_C4AR7V7Q6g4fWDxp1GxA49150Y5836DzaTz8YiBl3X5hAyRF8THG2iW&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=rRGLBBrLdovMnHGxPlUJbQ&oh=00_AQUpvwP2SpnLoIfVBk9_4QU-BXH851JkNNODmrpKdcKvSQ&oe=6B34AF33",
+      "description": "BREAKING!! MAZDA MX5 HARVARD EDITION\n\n1.8L \nEngine and gearbox available \nDifferential available \n\nIt has had a new windscreen, if anyone is interested in windscreen please message\n\nAll parts available \nNo time wasters please \nWhole car is for breaking only not for sale. \nWill hold parts at a non refundable deposit of £10 \nCollection Grimsby or Corby, or postage at buyers expense.\n\nCan deliver parts at extra cost"
     },
     {
       "id": "1767528491011542",
@@ -344,7 +363,7 @@
       "first_seen_at": "2026-12-16T21:46:10Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1767528491011542",
-      "image_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.30808-6/939738226_30089310273999672_4098645204134957567_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=015a3b&_nc_ohc=dFT_0LITP6MQ7kNvwETdgVi&_nc_oc=Adpwi-QaWOeCKZGLcd-7jHaUD5boNhMJt_BKgdW9yC_c8iHXpeBjdLy2mPw_QJke9sbwzezYVmPyBySafM5TwRgw&_nc_zt=23&_nc_ht=scontent-lax3-1.xx&_nc_gid=II-1-oeitESP7mik884omQ&oh=00_AQWxuFev39SrFvAC2F48AoNBz1PFDa9KPRorEqL_b_wdsg&oe=6B3394FC",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/939738226_30089310273999672_4098645204134957567_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=015a3b&_nc_ohc=dFT_0LITP6MQ7kNvwGxL9kw&_nc_oc=AdokzyLDkM7nrNO1IToutgUZm5LFyFsehLogec4YycKZgdUEooBKzMk3WoCIvt_7cujxDje8yZCGPlLAVQzrH55Z&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=rRGLBBrLdovMnHGxPlUJbQ&oh=00_AQV8P-i3vDecEA2raKJ4PwoZsoQs5UVxIVcOZ8yrgqS4ZA&oe=6B34AE3C",
       "description": "RELISTED WITH MORE INFO AND PICS couldn’t reply to everyone asking for it!\n\n1990 mx5 import\nThis is a fully running, driving and road legal PROJECT. House purchase forces sale we just don’t have the funds or time for this anymore otherwise we’d keep it. Its just sat on the drive unused. Car is very clean on exterior with a respray but tatty on the interior. Needs door jams spraying as mismatch of colours and interior needs a good clean. Would benefit from rocker gasket (included in sale) and a wheel bearing. Underside has surface corrosion across components and tiny scab on rear arch. MOT unti"
     },
     {
@@ -363,7 +382,7 @@
       "first_seen_at": "2026-12-16T13:34:02Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1697496221766209",
-      "image_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.84726-6/934732177_1900150091699985_4942225149711998842_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=fee228&_nc_ohc=2NWxdW5aXZsQ7kNvwFlgoB-&_nc_oc=AdoARjRZ3a8HrgZF67lQXwpn5arLrv5pvgNUJ8qfI_BpbyXT-i1fJGKJbXzneAN37SdMPrKX3AaRiCqRHRTCe4nH&_nc_zt=14&_nc_ht=scontent-lax3-1.xx&_nc_gid=II-1-oeitESP7mik884omQ&oh=00_AQUSUuMAmZRDydgzAxGlPj9XQ_Cr4gO4qeTsRF-dgkgb-A&oe=6B33780A",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.84726-6/934732177_1900150091699985_4942225149711998842_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=fee228&_nc_ohc=2NWxdW5aXZsQ7kNvwGOvDuP&_nc_oc=Adof8BjFqSMXkuNHCf_AW7wW65BpC7_1JVrpdIjMfnWDK7499WOEsh3bXh2GczGLJ96q6r8kJPnwVTt1meVq8sVq&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=rRGLBBrLdovMnHGxPlUJbQ&oh=00_AQUCpCKLcIiCV7Ml_7xO9NjlVknGKaZy4Kd9aWoueCPkyA&oe=6B34C98A",
       "description": ""
     },
     {
@@ -382,7 +401,7 @@
       "first_seen_at": "2026-12-15T08:47:35Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1751020443407252",
-      "image_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.30808-6/932672086_1551834711339637_1421735339016442110_n.jpg?stp=c256.0.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=015a3b&_nc_ohc=_o_d4VUorhkQ7kNvwEwUsJH&_nc_oc=Adoxq7JBY-eyAIL_3mujTyn54_1m_TfBtrusBme_FT5EvN9TIHQ_tdalrXU91aHrlDv7f967sCHrMs5tvAJBz7B1&_nc_zt=23&_nc_ht=scontent-lax3-1.xx&_nc_gid=II-1-oeitESP7mik884omQ&oh=00_AQXZluuP6xLrkgU5aAZ2WwXASVyIqUmF8YMRy2IzmHgdxg&oe=6B33910C",
+      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.30808-6/932672086_1551834711339637_1421735339016442110_n.jpg?stp=c256.0.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=015a3b&_nc_ohc=_o_d4VUorhkQ7kNvwG7nPIr&_nc_oc=AdoegC00tB9pL8VdlCmtMrAMOMEu3WtF5QXiRda-E7BkDJOvcLALCu2U7YDJrpJ-Z1V2dz40fEWFM-Pi6KmJdwQ6&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&_nc_gid=rRGLBBrLdovMnHGxPlUJbQ&oh=00_AQXBEMSn_eCzQCxtfu8eDRSF5jYogfAHLty_k9mts0eJSw&oe=6B34AA4C",
       "description": "Mx5 mk2 1.6 1998\n\nOffers/swaps welcome \nMot til June \nTwo keys\n111k miles\nNew soft top in August\nTein Coilovers fitted last year\nHad a few issues with clutch-new master,slave and clutch line seem to have sorted for now \nSlightly rusty on rear arches as all of these are but the worst was plugged, underside still decent for a car of its age, only advisory on MOT\nNew soft top, plastic screen is slightly clouded but sorting asap \nSadly feel as though I’m not a great enough mechanic with enough time to keep this car on the road and in the condition she deserves, I know an enthusiast could sort her "
     },
     {
@@ -401,46 +420,8 @@
       "first_seen_at": "2026-12-14T23:20:33Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/3660787974098914",
-      "image_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.30808-6/932397367_2672397223200600_4032552956540974246_n.jpg?stp=c0.169.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=015a3b&_nc_ohc=17Dl2Bxt0HcQ7kNvwHxWEba&_nc_oc=AdpGNk-LjAvTlVO2EZivONkEJ5d8GxedZwm3dMcRL2bdvcf2xjIhFVZq7Dtw9YEeSTBs8s4mDxzBxPK6Wu_5Db1Z&_nc_zt=23&_nc_ht=scontent-lax3-1.xx&_nc_gid=II-1-oeitESP7mik884omQ&oh=00_AQUyIH58ZM6-Kr4GLh2crPZDEAONHlB7TBC6K9QnpAf8cA&oe=6B33A2F1",
+      "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/932397367_2672397223200600_4032552956540974246_n.jpg?stp=c0.169.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=015a3b&_nc_ohc=NLa84l6fbW8Q7kNvwFo43e_&_nc_oc=AdpinGRHE9mFxEjt5GUfv5D6-6AN_AHlNI4KgEsuk5eepcnCEXdK3vCOIupWlh4EfXq2gj9vZ26caDuLI_L4lqEt&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=rRGLBBrLdovMnHGxPlUJbQ&oh=00_AQVrSkzYzWdVMcYRT0tvq92MkxzYQIqXOkDO4Bkn6uxtSA&oe=6B34BC31",
       "description": "Barn find  spares and repair’s best price takes it  "
-    },
-    {
-      "id": "1198489885856263",
-      "category": "mk1-cars",
-      "title": "1991 Mazda MX-5",
-      "price_gbp": 3695.0,
-      "price_text": "£3,695",
-      "location": "Bradford, West Yorkshire",
-      "distance": "250 km",
-      "condition": "Used",
-      "year": 1991,
-      "mileage": "115K km",
-      "transmission": "manual",
-      "listed_at": "2026-12-14T10:08:53.000Z",
-      "first_seen_at": "2026-12-14T23:20:33Z",
-      "status": "Available",
-      "url": "https://www.facebook.com/marketplace/item/1198489885856263",
-      "image_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.30808-6/936038298_4753668734860985_5746066330844769966_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=015a3b&_nc_ohc=5eQZfw6tB0kQ7kNvwG0LfTR&_nc_oc=AdpgFaXLjtX5WCj7v9NKHJDcMOqFzVKmxoKqHCYW5klYxdS2TmBm2GEkIwhNG1Z1SpsO16iswxpDs-WK_z6RAcCA&_nc_zt=23&_nc_ht=scontent-lax3-2.xx&_nc_gid=II-1-oeitESP7mik884omQ&oh=00_AQU2wTsklRQEl7tK3Dq9m14qH3sgXHUUFSsmE6u45Nk2eQ&oe=6B3373B6",
-      "description": "Welcome to my add for sale is :\n\nMk1 1992 Mazda Mx5 Eunos Roadster 1.6 - V Special \n\n12 Months Mot\n\n185,000km / Approx 115,000 Miles \n\nJapanese import in 2006\n\nAbsolutely stunning example in black with factory original tan interior \n\nWater Tight Soft Top , Good tyres all around \n\nRecent New clutch \nCd Player \nRecent New Battery \nRecent New Track Rod Ends \nTidy Example \n\nStarts drives with no issues , absolute joy to drive , everything works\n\nMk1s are getting rare now especially good examples, this one is a limited edition V Special which looks stunning in Black\n\nPlease note this is a 1992 Car "
-    },
-    {
-      "id": "1461438716149579",
-      "category": "mk1-cars",
-      "title": "1993 Mazda MX-5",
-      "price_gbp": 1000.0,
-      "price_text": "£1,000",
-      "location": "Wigan, Lancashire",
-      "distance": "260 km",
-      "condition": "Used",
-      "year": 1993,
-      "mileage": "114K km",
-      "transmission": "manual",
-      "listed_at": "2026-12-13T21:11:07.000Z",
-      "first_seen_at": "2026-12-14T23:20:33Z",
-      "status": "Available",
-      "url": "https://www.facebook.com/marketplace/item/1461438716149579",
-      "image_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.30808-6/938076694_2342418833209635_456932663487496088_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=015a3b&_nc_ohc=-uPt6udKl0AQ7kNvwGy79em&_nc_oc=AdrhYAnRWaFd-uoWVki9ar4kpb_n4rHjEunqoqAtok8m55o5fRTpWjZQJ8-sDo5eDTRkAEceFVNO_VeMvNot5nln&_nc_zt=23&_nc_ht=scontent-lax3-2.xx&_nc_gid=II-1-oeitESP7mik884omQ&oh=00_AQWHVzt3GF8kgK5H2IlqTAPRoRDtchMHNH4XnMULsp-J_Q&oe=6B339535",
-      "description": "1993 Mazda MX-5 Mk1 1.6 – Project Car / Spares or Repairs. \nCondition and faults:\n\n● Engine turns over and starts first time.\n\n● Clutch is not working.\n\n● Clutch pedal is bent.\n\n● One wing mirror is smashed off.\n\n● A decent amount of rust present.\n\n● Will require work and restoration.\n\nPlease be aware that this is a project car and is being sold in its current condition. It is not ready to drive away due to the clutch fault and other issues.\n\nIdeal for an MX-5 enthusiast, someone looking for a restoration project, or a buyer wanting parts."
     }
   ]
 }
