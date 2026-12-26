@@ -1,7 +1,7 @@
 {
   "feed": "mx5-marketplace",
   "version": 2,
-  "generated_at": "2026-12-25T22:08:12Z",
+  "generated_at": "2026-12-26T12:06:40Z",
   "combined_url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/feed.json",
   "endpoints": [
     {
@@ -15,35 +15,35 @@
       "id": "mk1-cars",
       "label": "Mk1 (NA) cars",
       "description": "Mk1/NA MX-5s and Eunos Roadsters, 1989–1998, UK-wide.",
-      "count": 22,
+      "count": 21,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/mk1-cars.json"
     },
     {
       "id": "mk2-cars",
       "label": "Mk2/Mk2.5 (NB) cars",
       "description": "Mk2 and Mk2.5 MX-5s, 1998–2005, UK-wide.",
-      "count": 24,
+      "count": 23,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/mk2-cars.json"
     },
     {
       "id": "mk3-cars",
       "label": "Mk3 (NC) cars",
       "description": "Mk3 MX-5s, 2005–2015, UK-wide.",
-      "count": 11,
+      "count": 6,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/mk3-cars.json"
     },
     {
       "id": "mk4-cars",
       "label": "Mk4 (ND) cars",
       "description": "Mk4 MX-5s, 2015 onwards, UK-wide.",
-      "count": 4,
+      "count": 3,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/mk4-cars.json"
     },
     {
       "id": "wheels",
       "label": "Wheels (4x100)",
       "description": "Wheels and alloys in MX-5 fitment, UK-wide.",
-      "count": 19,
+      "count": 18,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/wheels.json"
     },
     {
@@ -78,7 +78,7 @@
       "id": "body-panels",
       "label": "Body panels",
       "description": "Bumpers, bonnets, wings, doors and panels, UK-wide.",
-      "count": 14,
+      "count": 15,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/body-panels.json"
     },
     {
@@ -99,7 +99,7 @@
       "id": "breaking",
       "label": "Breaking & spares",
       "description": "Cars being broken and spares-or-repairs listings, UK-wide.",
-      "count": 2,
+      "count": 3,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/breaking.json"
     },
     {

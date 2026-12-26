@@ -2,9 +2,28 @@
   "category": "breaking",
   "label": "Breaking & spares",
   "description": "Cars being broken and spares-or-repairs listings, UK-wide.",
-  "generated_at": "2026-12-25T22:08:12Z",
-  "count": 2,
+  "generated_at": "2026-12-26T12:06:40Z",
+  "count": 3,
   "listings": [
+    {
+      "id": "1126145020441328",
+      "category": "breaking",
+      "title": "Mazda mx5 parts",
+      "price_gbp": 1234.0,
+      "price_text": "£1,234",
+      "location": "Leiston, Suffolk",
+      "distance": "440 km",
+      "condition": "Used – Good",
+      "year": null,
+      "mileage": null,
+      "transmission": null,
+      "listed_at": "2026-12-24T20:32:41.000Z",
+      "first_seen_at": "2026-12-26T03:35:49Z",
+      "status": "Available",
+      "url": "https://www.facebook.com/marketplace/item/1126145020441328",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.84726-6/980986978_2235522024007775_3969279377135254315_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=109&ccb=1-7&_nc_sid=fee228&_nc_ohc=FwqsUI5YxuYQ7kNvwGN7YRz&_nc_oc=Adr5AYOhxADp_RlcMnP2NPICb-ql6BXjgYNlRW_0ZO2GwgVKjSvZAdKLiukiOjkDJnwKoayCTQ0m11te92HqCA48&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=NHNYRrMPmqNMykwNrX-S6A&oh=00_AQWmqOkkKn5pN0911p2PfGpuuKN353g6gVijLjIEppfklA&oe=6B35972E",
+      "description": "All mazda mx5 mk2 parts\nList with prices aswell\n\nA1- o/s door hinges 2x £5\nA2- coolant lid £5\nA3- steering column shroud cover £5\nA4- fuel filler neck £5\nA5- interior plastic trim (nc1068292) £3\nB1- seat belt tower trim cover £3\nB2 fuse box with new relays £10\nB3- air ducts 2x £3\nB4- glove box £5\nB5- N/S/F head lamp £30\nC1- charcol canister fuel vapours £5\nC2- OSR lamp £20\nC3- NSR lamp £20\nC4- steering column with egi and keys £40\nC5- seat belt tower trim £3\nD1p4- intake venr cover £3\nD2p4- ash tray £3\nD1p3- claster cowl cover £10\nD2p3- lower footwell kick panel trim £3\nD3- n/s a.piller trim £"
+    },
     {
       "id": "1157401397183477",
       "category": "breaking",
@@ -12,7 +31,7 @@
       "price_gbp": 150.0,
       "price_text": "£150",
       "location": "Manchester, Lancashire",
-      "distance": "270 km",
+      "distance": "160 km",
       "condition": "Used – Good",
       "year": null,
       "mileage": null,
@@ -21,7 +40,7 @@
       "first_seen_at": "2026-12-22T20:38:53Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1157401397183477",
-      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.84726-6/939708706_2215903932634253_8197660719629901747_n.jpg?stp=c66.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=fee228&_nc_ohc=JtX6-cBYTnwQ7kNvwH6qms7&_nc_oc=AdoG0UgmTaGWp2UYTNIDYNuZXkTLEHgJQ0P-esFFPF89ZAqmORsS-1pg2NIaJfr9IPdsMJgXBi0EeNm6WM2kuiIl&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=UX25snNj5avrmN-drmZUnQ&oh=00_AQW6xaIXlspSQUSCDhUeV9iSAFSez1sxX3PhW2AeCVw4pA&oe=6B34D670",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.84726-6/939708706_2215903932634253_8197660719629901747_n.jpg?stp=c66.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=fee228&_nc_ohc=JtX6-cBYTnwQ7kNvwFmaixx&_nc_oc=AdpxQZKx1uOIRMgZapU9aqHhRNIxHKGIB0gBqXKRIHY717HzLQZcm8WcTcyufHIzIZR8nWuVR4sEJFuG-hfYoR3e&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=NHNYRrMPmqNMykwNrX-S6A&oh=00_AQW2cMCxOi-53u4CtD19VyKPXvZb7xlPfjVDH-oNzXYF8A&oe=6B357F30",
       "description": "Mazda MX-5 body shell\nGood condition. See pics \nLocated in Manchester, M40."
     },
     {
@@ -31,7 +50,7 @@
       "price_gbp": 1234.0,
       "price_text": "£1,234",
       "location": "Chichester, West Sussex",
-      "distance": "580 km",
+      "distance": "470 km",
       "condition": "Used – Good",
       "year": null,
       "mileage": null,
@@ -40,7 +59,7 @@
       "first_seen_at": "2026-12-22T20:38:53Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1857812035366493",
-      "image_url": "https://scontent-ord5-1.xx.fbcdn.net/v/t39.84726-6/971092851_1936284357820296_9203446118910065933_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=fee228&_nc_ohc=TKowfZJs1RQQ7kNvwFWvua0&_nc_oc=AdrB_1V4F77DSa4Blq6Zbx4RRJBlPnQbYhPVsz9cy4-Pa5HP17GbBCSIFQqlmq4jEHGZWsqvRBffe3--T3LAjLO_&_nc_zt=14&_nc_ht=scontent-ord5-1.xx&_nc_gid=UX25snNj5avrmN-drmZUnQ&oh=00_AQUXnyNohZqtsS22MpsVSg9bmfb918tt7mrM1bfqfVRjCQ&oe=6B34AB15",
+      "image_url": "https://scontent-sjc6-1.xx.fbcdn.net/v/t39.84726-6/971092851_1936284357820296_9203446118910065933_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=fee228&_nc_ohc=TKowfZJs1RQQ7kNvwHbc9_t&_nc_oc=AdpSr0pL8zmhvH20jWjedBvX_e41tp-jy7JzY2d1NH5BirClgz39Vdn_6JcdwCnZtC6IQSRdCvE5bE3hScBT35Po&_nc_zt=14&_nc_ht=scontent-sjc6-1.xx&_nc_gid=NHNYRrMPmqNMykwNrX-S6A&oh=00_AQWxRXrSBruJ4SrTp7wTHf_TfYRkHEvQfxJteR43sP-HkA&oe=6B358C15",
       "description": "Lots of mk1 mx5 parts available\nSome parts may be compatible with mk2\nPlease message me what you need and I’ll see if I’ve got it.\n\nThanks"
     }
   ]
