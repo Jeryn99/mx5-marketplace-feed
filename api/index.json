@@ -1,7 +1,7 @@
 {
   "feed": "mx5-marketplace",
   "version": 2,
-  "generated_at": "2026-12-28T17:03:17Z",
+  "generated_at": "2026-12-28T17:18:06Z",
   "combined_url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/feed.json",
   "endpoints": [
     {
@@ -122,6 +122,13 @@
       "description": "Craig's hunt: Mk2.5 1.8 VVT engine looms (loom/harness in the title with VVT/Mk2.5 stated), plus VVT engine listings whose description offers a full loom. A VVT engine with no loom mentioned does not count.",
       "count": 4,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/vvt-loom.json"
+    },
+    {
+      "id": "crt-tvs",
+      "label": "CRT TVs",
+      "description": "CRT televisions and retro gaming CRTs, UK-wide.",
+      "count": 35,
+      "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/crt-tvs.json"
     },
     {
       "id": "mx5-nearby",
