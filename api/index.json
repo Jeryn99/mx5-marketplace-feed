@@ -1,7 +1,7 @@
 {
   "feed": "mx5-marketplace",
   "version": 2,
-  "generated_at": "2026-12-28T16:39:07Z",
+  "generated_at": "2026-12-28T17:03:17Z",
   "combined_url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/feed.json",
   "endpoints": [
     {
@@ -22,7 +22,7 @@
       "id": "mk2-cars",
       "label": "Mk2/Mk2.5 (NB) cars",
       "description": "Mk2 and Mk2.5 MX-5s, 1998–2005, UK-wide.",
-      "count": 26,
+      "count": 27,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/mk2-cars.json"
     },
     {
@@ -68,10 +68,17 @@
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/exhausts.json"
     },
     {
+      "id": "itbs",
+      "label": "ITBs (individual throttle bodies)",
+      "description": "MX-5 individual throttle body kits and throttle bodies, UK-wide.",
+      "count": 1,
+      "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/itbs.json"
+    },
+    {
       "id": "hardtops",
       "label": "Hardtops",
       "description": "MX-5 hardtops, UK-wide.",
-      "count": 5,
+      "count": 6,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/hardtops.json"
     },
     {
@@ -92,7 +99,7 @@
       "id": "lighting",
       "label": "Lighting",
       "description": "Headlights, tail lights and lamps, UK-wide.",
-      "count": 6,
+      "count": 7,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/lighting.json"
     },
     {
