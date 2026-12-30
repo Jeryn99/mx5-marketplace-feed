@@ -2,7 +2,7 @@
   "category": "mx5-nearby",
   "label": "MX-5 posts near Bonnyrigg",
   "description": "General MX-5 listings within ~50 miles of Bonnyrigg EH19, newest first.",
-  "generated_at": "2026-12-30T12:17:44Z",
+  "generated_at": "2026-12-30T12:48:07Z",
   "count": 5,
   "listings": [
     {
@@ -11,6 +11,9 @@
       "title": "Mazda mx5 mk1 1.6 breaking all parts",
       "price_gbp": 250.0,
       "price_text": "£250",
+      "currency": "GBP",
+      "price_original": 250.0,
+      "region": "UK",
       "location": "Bathgate, West Lothian",
       "distance": "27 km",
       "condition": "Used – Good",
@@ -21,7 +24,7 @@
       "first_seen_at": "2026-12-29T23:05:05Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1177581528211622",
-      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.84726-6/981905806_1499998594852607_975961428471511930_n.jpg?stp=c66.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=111&ccb=1-7&_nc_sid=fee228&_nc_ohc=4skM54lVDwYQ7kNvwGW9ueN&_nc_oc=Adowl1Yacpjy1R79qhunbpiLC1aXj2E1OVZ0CBlEbOPEH6b1XSIVkK8SZNn66kalOk_dsGgixb_M4MXYHYq9SVGg&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=XdMT28RdgkhQ-8fG54clsg&oh=00_AQYuJyXtT2XjfF2E4xvJ4OlF0O6WDfWvgJ5TAKWzOJLaHQ&oe=6B3AD405",
+      "image_url": "https://scontent-sea5-2.xx.fbcdn.net/v/t39.84726-6/981905806_1499998594852607_975961428471511930_n.jpg?stp=c66.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=111&ccb=1-7&_nc_sid=fee228&_nc_ohc=4skM54lVDwYQ7kNvwHVyDyE&_nc_oc=AdrY43XnV4wlvPFecm4yKanlF5PyGgJ4nTVKHJm5mdIqDdku9MBbeWhQuaqWDMRosfdI0T9Pksw6DvYCiKSPt2Hm&_nc_zt=14&_nc_ht=scontent-sea5-2.xx&_nc_gid=DihMcBsQwhf4TQWuS4-Yyg&oh=00_AQYKUYQ09f8O9pzsj6HUPR37aV1if2q4CMkv7JeF3NiLYQ&oe=6B3AD405",
       "description": "Campbells Auto Salvage \n\nIs breaking a Mazda mx5 1.6 \n\nCar is fully running. Was an abandoned project \n\nPm or phone office for parts and prices "
     },
     {
@@ -30,6 +33,9 @@
       "title": "Premium 16 Row Setrab Oil Cooler Kit by Fab9Tuning Mazda MX5 ND (mk4)",
       "price_gbp": 400.0,
       "price_text": "£400",
+      "currency": "GBP",
+      "price_original": 400.0,
+      "region": "UK",
       "location": "Glenrothes, Fife",
       "distance": "28 km",
       "condition": "New",
@@ -40,7 +46,7 @@
       "first_seen_at": "2026-12-29T23:05:05Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/4564327543885221",
-      "image_url": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.84726-6/991142333_5072166026349368_6136647775218649882_n.jpg?stp=c0.156.403.403a_dst-jpg_p403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=fee228&_nc_ohc=YZBikb3utMoQ7kNvwGWXJ9Q&_nc_oc=Adprf5n5AgYQN2nLH0YB48OqeOzF5hsNSYGX6u3irJRWg-eEsjm5B4q8jnPJouQPWUwhMyEOcrTStyw45ix440v0&_nc_zt=14&_nc_ht=scontent-lga3-3.xx&_nc_gid=XdMT28RdgkhQ-8fG54clsg&oh=00_AQaBUYfmnjBXWQDKXIFdWY5Guo89q6GtEMgZA2UTnDU5-w&oe=6B3ADC7A",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.84726-6/991142333_5072166026349368_6136647775218649882_n.jpg?stp=c0.156.403.403a_dst-jpg_p403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=fee228&_nc_ohc=YZBikb3utMoQ7kNvwHoHOKr&_nc_oc=Ado72ebgFRNUxROWz9WfWHVAamn1SRH3WHO8kM6JCbbGs61VrvQ48pSH4Ds4lNsCPevgU_7m1Xsscv3jxttq0cuE&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=DihMcBsQwhf4TQWuS4-Yyg&oh=00_AQb3SeU7woLbjdpo5jN0oFKDFyzCrMuS_hfuzDw9Rdq5vA&oe=6B3ADC7A",
       "description": "Brand new, never fitted 16 row, Setrab oil cooler kit for the ND MX5 by Fab9 Tuning. It's actually discontinued and now replaced by a kit from a different supplier (Mishimoto). \n\nComes with all hardware, sandwich plate etc. NEVER fitted (sold the car). Grab a bargain."
     },
     {
@@ -49,6 +55,9 @@
       "title": "Verus Engineering Brake Cooling Duct Kit Mazda MX5 ND (Mk4).",
       "price_gbp": 550.0,
       "price_text": "£550",
+      "currency": "GBP",
+      "price_original": 550.0,
+      "region": "UK",
       "location": "Glenrothes, Fife",
       "distance": "28 km",
       "condition": "New",
@@ -59,7 +68,7 @@
       "first_seen_at": "2026-12-29T23:05:05Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1502211835418106",
-      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.84726-6/984253721_1713062957272130_6471996103302833961_n.jpg?stp=c0.156.403.403a_dst-jpg_p403x403_tt6&_nc_cat=109&ccb=1-7&_nc_sid=fee228&_nc_ohc=xWIX_IhqWd0Q7kNvwFjn33E&_nc_oc=Adr5HYiylX2zHH42hsKp3qqzQ3N5iLLfJV6-MjAakP8Z4ua6KjVy5eqTgywHYEDzI2NNbEvT7CS3DJ5tkOu-E-9t&_nc_zt=14&_nc_ht=scontent-lga3-1.xx&_nc_gid=XdMT28RdgkhQ-8fG54clsg&oh=00_AQaU_sAekT8ZJMAQ1ymskZqYLekk_day6fkqbmU2YpoNBg&oe=6B3ABE4B",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.84726-6/984253721_1713062957272130_6471996103302833961_n.jpg?stp=c0.156.403.403a_dst-jpg_p403x403_tt6&_nc_cat=109&ccb=1-7&_nc_sid=fee228&_nc_ohc=xWIX_IhqWd0Q7kNvwHoj0ig&_nc_oc=AdpC62KuWumREG7LMg7InX93jRqXijBUZiTVq71magB7lJnR5kWUpcPB5DcUGK0HtOaG5dPQdMvsdj4MrLIvfFtX&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=DihMcBsQwhf4TQWuS4-Yyg&oh=00_AQYtrpUzznHsFbMLiBFAV-tmBvT7PrdIyPp8MkmJ-DD79g&oe=6B3ABE4B",
       "description": "Bought but never fitted (sold the car). \n\nExtremely nice-looking parts from Verus Engineering. These retail at around £700.\n\nFull kit including all fittings, hoses, ducts etc.\n\nAlmost as new condition (very small marks on one of the ducts. Please see images for the close ups of that."
     },
     {
@@ -68,6 +77,9 @@
       "title": "2006 Mazda MX-5",
       "price_gbp": 2500.0,
       "price_text": "£2,500",
+      "currency": "GBP",
+      "price_original": 2500.0,
+      "region": "UK",
       "location": "Paisley, Renfrewshire",
       "distance": "77 km",
       "condition": "Used",
@@ -78,7 +90,7 @@
       "first_seen_at": "2026-12-28T23:13:17Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1235424495825671",
-      "image_url": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/983076549_3991723690981352_3409965797687275195_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=015a3b&_nc_ohc=qi7B6HmagHMQ7kNvwH-9HrS&_nc_oc=AdrhgRxsaxf-im4QCNenH7hugVXRo8LCO7ZNSoRuTGTjbhM7DrK9rVOhOfH_Xzr9W_qjo9q5CHpRnrkDrFYV1jxu&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&_nc_gid=XdMT28RdgkhQ-8fG54clsg&oh=00_AQbn36kpD25NmRkjRCJEaQh0wIQ-Q0_XJTvliilUXy0yTg&oe=6B3AC33D",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/983076549_3991723690981352_3409965797687275195_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=015a3b&_nc_ohc=qi7B6HmagHMQ7kNvwHVfGiM&_nc_oc=AdofsgwGNCERAarq-24qjoZqNrcSEPU5MhQMhgLl86iSGcVXyxpCHjqqezJNyNFGXeHJgKgzlTmus60Lfs6IQGc6&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=DihMcBsQwhf4TQWuS4-Yyg&oh=00_AQa5-WGebVKgUrZ84hdzYTRZgYaUw5vVzifVrzdQu0IlDw&oe=6B3AC33D",
       "description": "Mazda MX-5 MK3 1.8 MZR Roadster – 72k Miles – Winning Blue Metallic – MOT September 2027\n\nTime to let go of my favourite toy, Sally the MX-5. Only 2 owners from new, exceptionally low mileage for her age & in the rare winning blue metallic colour. A proper Rare Japanese sports car and a huge part of Motorsport History. \n\n* Famous 1.8 MZR Naturally Aspirated Japanese Engine\n* 126 PS & 167 Nm of Torque\n* Timing Chain Driven\n* Only 72,424 Miles at Last MOT\n* MOT until 22 September 2027\n* Fully Undersealed for her Benefit. \n* Rear Wheel Drive\n* Short-Throw 5 Speed Manual Gearbox\n* Near Perfect 50/"
     },
     {
@@ -87,6 +99,9 @@
       "title": "Mazda mx5 ABS pump",
       "price_gbp": null,
       "price_text": "FREE",
+      "currency": "GBP",
+      "price_original": null,
+      "region": "UK",
       "location": "Kinross, Kinross-Shire",
       "distance": "32 km",
       "condition": "Used – Good",
@@ -97,7 +112,7 @@
       "first_seen_at": "2026-12-28T16:39:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2004035127619090",
-      "image_url": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.84726-6/982592150_1596995212235651_8712341514773154154_n.jpg?stp=c0.156.403.403a_dst-jpg_p403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=fee228&_nc_ohc=87nKevtIGzMQ7kNvwGM0dzy&_nc_oc=Ado4BUVhUoj_QA9m6g3k83YrA3c4bag9eDp_PEwDz3m5rRQVW1sPPNMurhusabUOIwF4zwFih5r7ziK7hDwc7fIG&_nc_zt=14&_nc_ht=scontent-lga3-2.xx&_nc_gid=XdMT28RdgkhQ-8fG54clsg&oh=00_AQZiUmvPtJwEadzzi0uyVmveI4D0PrPFqzhnWyBkVLbNvw&oe=6B3AD939",
+      "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.84726-6/982592150_1596995212235651_8712341514773154154_n.jpg?stp=c0.156.403.403a_dst-jpg_p403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=fee228&_nc_ohc=87nKevtIGzMQ7kNvwHNYetW&_nc_oc=Adq82Du8YjQcV42BMPd3nBabZZNxBtR8G6YWiX9U8UeNRGWuUm5_aA64Zv4Px0KSbp9DXEtXkExVQ8Jl9qV9OtBj&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&_nc_gid=DihMcBsQwhf4TQWuS4-Yyg&oh=00_AQYfoNtgIx_df5hQ4UnVWG5mNYtTaCLoM2K25loYUtq8bg&oe=6B3AD939",
       "description": "Came off donor for a kit car build."
     }
   ]
