@@ -2,9 +2,75 @@
   "category": "mk4-cars",
   "label": "Mk4 (ND) cars",
   "description": "Mk4 MX-5s, 2015 onwards, UK-wide.",
-  "generated_at": "2026-12-30T16:44:05Z",
-  "count": 59,
+  "generated_at": "2026-12-30T17:44:21Z",
+  "count": 60,
   "listings": [
+    {
+      "id": "1037556438900191",
+      "category": "mk4-cars",
+      "title": "2019 Mazda MX-5",
+      "price_gbp": 26702.27,
+      "price_text": "€32,000",
+      "currency": "EUR",
+      "price_original": 32000.0,
+      "region": "Italy",
+      "location": "Este, Padova",
+      "distance": "1,600 km",
+      "condition": "Used",
+      "year": 2019,
+      "mileage": "80K km",
+      "transmission": "manual",
+      "listed_at": "2026-12-30T17:31:47.000Z",
+      "first_seen_at": "2026-12-30T17:44:21Z",
+      "status": "Available",
+      "url": "https://www.facebook.com/marketplace/item/1037556438900191",
+      "image_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.30808-6/991255512_3921904857972571_9117223799006340951_n.jpg?stp=c0.145.1320.1320a_dst-jpg_s403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=015a3b&_nc_ohc=OnSIcJnm9fUQ7kNvwERJ2M2&_nc_oc=AdouQd126RUEhfT5SfvQGssU9E2lrKFvajvzfzaTEBFjAoXvvtT54XVLJbqAhxeg_MS6-Wblfw40F_4w5UfzC60G&_nc_zt=23&_nc_ht=scontent-lax3-2.xx&_nc_gid=QpNd53LeNiGTe97A2pAGbw&oh=00_AQYF0PSvmrtmH1GJnEkgXldp02BOFes4mBgv_dUtW6aSKw&oe=6B3B0192",
+      "description": "**Mazda MX-5 RF 2.0 Sport – 195 CV, Öhlins, Wilwood, Recaro – 2019**\n\nVendo Mazda MX-5 RF 2.0 del 2019, 80.000 km, cambio manuale, grigio metallizzato, tetto rigido retrattile elettrico. Auto da appassionato, preparata con criterio e con componenti di qualità, non una lista di accessori messi a caso: ogni modifica è stata scelta per farla andare più forte, frenare più forte e stare in strada come deve stare una MX-5.\n\n**Motore e prestazioni**\n- 2.0 aspirato 184 CV di serie, mappa dedicata con bancata: **195 CV**\n- Scarico completo Ulter con collettori e catalizzatore 200 celle\n- Filtro aria a "
+    },
+    {
+      "id": "1207886945003553",
+      "category": "mk4-cars",
+      "title": "2027 Mazda MX5",
+      "price_gbp": 25790.71,
+      "price_text": "CA$47,295",
+      "currency": "CAD",
+      "price_original": 47295.0,
+      "region": "Canada West",
+      "location": "Chilliwack, BC",
+      "distance": "7,000 km",
+      "condition": "Used",
+      "year": 2027,
+      "mileage": "300 km",
+      "transmission": "automatic",
+      "listed_at": "2026-12-30T17:08:47.000Z",
+      "first_seen_at": "2026-12-30T17:44:21Z",
+      "status": "Available",
+      "url": "https://www.facebook.com/marketplace/item/1207886945003553",
+      "image_url": "https://scontent-lax7-1.xx.fbcdn.net/v/t39.84726-6/981500300_1001170909516490_5288771934913273559_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=fee228&_nc_ohc=dt0gvfsKVicQ7kNvwFMWpVb&_nc_oc=Adp-_AoUiOCsiiPUil4DCy4ipap983ZM96a41bEgCrFLqQOovfxXgRsryzq5jPzSoSpsbbFu0Ryo8ADubGj9YJNl&_nc_zt=14&_nc_ht=scontent-lax7-1.xx&_nc_gid=yGJrDmBjkRW2iZBEjM0zyg&oh=00_AQZK4RE0OKNwKvdTDdAdLB5Di_QlZmXl3S0RNkiKxFKnlw&oe=6B3B0501",
+      "description": "2027 Mazda MX-5 GT RWD\n\nAir Conditioning\nAlloy Wheels\nBackup Camera\nBluetooth Connection\nBrake Assist\nCruise Control\nHeated Seats\nKeyless Entry\nLane Assist\nLeather Seats\nNavigation System\nPower Windows\nRemote Start\nSatellite Radio\nSmart Device Integration\nWi-Fi Hotspot\n\nPLUS TAXES "
+    },
+    {
+      "id": "1677466683844244",
+      "category": "mk4-cars",
+      "title": "2024 Mazda MX-5 GS-P",
+      "price_gbp": 18538.01,
+      "price_text": "CA$33,995",
+      "currency": "CAD",
+      "price_original": 33995.0,
+      "region": "Canada East",
+      "location": "Mascouche, QC",
+      "distance": "4,900 km",
+      "condition": "Used",
+      "year": 2024,
+      "mileage": "12K km",
+      "transmission": "manual",
+      "listed_at": "2026-12-30T16:45:36.000Z",
+      "first_seen_at": "2026-12-30T17:44:21Z",
+      "status": "Available",
+      "url": "https://www.facebook.com/marketplace/item/1677466683844244",
+      "image_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.84726-6/980993548_1601423685373511_8800736526415659446_n.jpg?stp=c120.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=fee228&_nc_ohc=4s9eTUksfoQQ7kNvwFJpF5K&_nc_oc=AdqKYDYLBEVmixYMaMCybB7nUTWdqF5ePE0zpnE4u8JBtOT7kHCzRhFoEwHbeymxwRPRKiWk2ZStDBBSbygXjX-J&_nc_zt=14&_nc_ht=scontent-lax3-2.xx&_nc_gid=2tIuUCuNkEESslq49Op4AA&oh=00_AQZUFekSbK5qSBkwxMLdyDSnrINXjQj_g1GRu0q1P5E55w&oe=6B3B0DD1",
+      "description": "Stock ML10254 • 33 995 $ + TPS et TVQ • 12 620 km\nPossibilité de crédit.\n\nMazda MX-5 GS-P 2024 • Céramique, intérieur noir\n\nDécapotable à deux places avec boîte manuelle et propulsion.\nMoteur de 2,0 L à 4 cylindres.\nSièges chauffants, Apple CarPlay et Android Auto.\n\n📍 ALBI Occasion Mascouche\nÉcrivez-moi pour confirmer la disponibilité ou pour faire évaluer votre véhicule d’échange.\n\nDiego Rodríguez — DR.autoconseiller"
+    },
     {
       "id": "1166527989583833",
       "category": "mk4-cars",
@@ -24,7 +90,7 @@
       "first_seen_at": "2026-12-30T16:44:05Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1166527989583833",
-      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/982428061_10169590065303636_5398813842418148031_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=111&ccb=1-7&_nc_sid=015a3b&_nc_ohc=FhBPjqlTIREQ7kNvwFKSNmU&_nc_oc=AdrEvjwCgc2i-iCYB33pDojZ3h3RFSuy6u_7wHWrDRYiZ5PlTTmJ4p0ELq7uEz2CfBaBmhDWDma2YZh3lu6eV2CQ&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=THV2wX8UTkiH0XHd9zObIA&oh=00_AQYOSaJc7j84cAA2hvUyxwKGSb7nNk4k9G5LwMoBgf4deA&oe=6B3B17F4",
+      "image_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.30808-6/982428061_10169590065303636_5398813842418148031_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=111&ccb=1-7&_nc_sid=015a3b&_nc_ohc=FhBPjqlTIREQ7kNvwFuhrhs&_nc_oc=AdrhWfF821IaCIA26-1j4nCg1ukGzkVOR6OPecS1J-F8ImaN0JMAOv9gEKozvTmukdG2sxP79O__Zp0QcpJVGUjp&_nc_zt=23&_nc_ht=scontent-lax3-2.xx&_nc_gid=2X92UGqqcSPahpTIEDJ3lg&oh=00_AQbbyHsKjT-0A5-2pr0khGZ2Imbrq9ps7dgNmq86TzLGfw&oe=6B3B17F4",
       "description": "2023 Mazda MX-5 Miata RF Grand Touring – 6-Speed Manual – Exceptionally Low Miles\n\nAsking Price: $33,900\n\nBeautiful 2023 Mazda MX-5 Miata RF Grand Touring finished in stunning Soul Red Crystal Metallic with a black leather interior and the highly desirable 6-speed manual transmission.\n\nWith only 4,623 original miles, this vehicle has been garage kept and is in exceptional, like-new condition, both inside and out.\n\nThe power-retractable hardtop offers the best of both worlds — the sleek styling and comfort of a hardtop coupe with the fun of an open-air convertible.\n\nVehicle Highlights:\n\nOnly 4,"
     },
     {
@@ -46,7 +112,7 @@
       "first_seen_at": "2026-12-30T16:44:05Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1126139107144121",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.84726-6/992629788_3420348734819370_4917460563657640088_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=fee228&_nc_ohc=nvNVBGr66MIQ7kNvwEmLoOU&_nc_oc=AdqizTLtQfZLVDD-pJs0KnwncxQ4-b4hJkbGGwlXY9jyWPh9q0G5hs_nNzPACjAl5u76yZyCnDiSAbqU9qly8pYR&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=-6g7ggRSD-Dad5M8J1VsWQ&oh=00_AQbMs7cdw2N82i6VOSxFJbKU-Fj5LGHW6MUxITgYlIlXWQ&oe=6B3B0491",
+      "image_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.84726-6/992629788_3420348734819370_4917460563657640088_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=fee228&_nc_ohc=nvNVBGr66MIQ7kNvwFyq9nt&_nc_oc=Adp1hDyLRNtXWcDJRZwYVgXreS9yArmOh2kDpcqTNrCaDd8t11i29pm92zrjeBlvIpYRtbltZhIOE_7fKObArYwl&_nc_zt=14&_nc_ht=scontent-lax3-2.xx&_nc_gid=9mRYIzwnx0wqkVqD6q_vkg&oh=00_AQasauIZ6gRoYr4NzCdBs8BJljNJ_dzfFNeMi3DiO_XYLg&oe=6B3B0491",
       "description": "2016 Mazda MX-5 Miata Club.\n\nThis spirited 2016 Mazda MX-5 Miata Club is a lightweight roadster with 51,362 miles and a striking Soul Red Metallic exterior complemented by a Black interior with Red stitching. Priced at $17,540, this used vehicle is in excellent condition, showcasing its engaging performance and classic sports-car balance. Equipped with a responsive 2.0L four-cylinder engine, it offers a thrilling driving experience whether on city streets or winding roads. Enjoy the open air with its convertible top and enhance your journeys with a premium BOSE sound system for exquisite audio"
     },
     {
@@ -68,7 +134,7 @@
       "first_seen_at": "2026-12-30T16:44:05Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1957398755640438",
-      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.84726-6/936467408_2134324677525830_5263006159922057505_n.jpg?stp=c66.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=111&ccb=1-7&_nc_sid=fee228&_nc_ohc=5qyF0XoGmnAQ7kNvwEmM2ZS&_nc_oc=Adq1Xo1KE_49TJoz4kckcI5CttAkBLJ5zJGwUikSDUvuWSw8dWexviaKWFldPz59-ItFnCkfGdDLSp2FV5YMIawv&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=-6g7ggRSD-Dad5M8J1VsWQ&oh=00_AQbuD4z9oo6BTpTXb0bhBZz4EIoR6w55iZ72pzOIzK82Dg&oe=6B3AFFFF",
+      "image_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.84726-6/936467408_2134324677525830_5263006159922057505_n.jpg?stp=c66.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=111&ccb=1-7&_nc_sid=fee228&_nc_ohc=5qyF0XoGmnAQ7kNvwE-SMk5&_nc_oc=AdpxyINbKQKd51iW0ooStM6ESolTosV0p0OPeqN0-MMI8MzZpVrREiWxMJtWthaR-hHk7Ub0Fh5Hiq86T-I-GZhS&_nc_zt=14&_nc_ht=scontent-lax3-2.xx&_nc_gid=9mRYIzwnx0wqkVqD6q_vkg&oh=00_AQaRddyTOWN3eUE06157FL7xcF7t2k_pJ9KT76Yiq9G4Pg&oe=6B3AFFFF",
       "description": "*** END-OF-YEAR CLEARANCE ***\nWe need to liquidate half our inventory before December 31 — no reasonable offer refused.\nFinancing available on all vehicles — call Damon at [hidden information] to talk through your options.\n\n2018 Mazda MX-5 Miata RF Grand Touring — $19,950 with 72,924 miles. Machine Gray Metallic over black, rear-wheel drive, 2.0L 4-cylinder with a proper 6-speed manual. The RF's retractable hardtop gives you coupe looks with the top up and open-air driving in seconds. Clean title. Stock #202438, VIN JM1NDAM77J0202438. Texas Car Center, Dallas — call Damon at [hidden informatio"
     },
     {
@@ -90,7 +156,7 @@
       "first_seen_at": "2026-12-30T15:44:20Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1946857366297703",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.84726-6/930673767_2158555682214759_3313373611135273651_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=fee228&_nc_ohc=M1Oh4V0xFx4Q7kNvwG8SgOS&_nc_oc=Ado5kCeqvnmUEE5Zh-oGkppiz6iIqltU5Zrv2tsQ1xvXKus9BHDQz7t1odI-5U3ehFZrWSpagGVvbn4k1ukUHEEu&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=THV2wX8UTkiH0XHd9zObIA&oh=00_AQZCXsaMpktWanv1tjFczo8yzPy5FyQEzSeTzuZz7r23qA&oe=6B3B03E9",
+      "image_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.84726-6/930673767_2158555682214759_3313373611135273651_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=fee228&_nc_ohc=M1Oh4V0xFx4Q7kNvwFcPCCG&_nc_oc=AdpxBHfwAXXHlwcUEplU9eJlZEG40WLd-z5J_Klyz_x5CUuIElgjZ-3p-1MkLSt2C4ktuYp_Z3Woc33wHiASR6RJ&_nc_zt=14&_nc_ht=scontent-lax3-1.xx&_nc_gid=2X92UGqqcSPahpTIEDJ3lg&oh=00_AQYxFk8abXNjSg22WRiuOC6cz4rqIkKxNCCWQBiPM5kwmA&oe=6B3B03E9",
       "description": "Sport -  (JM1NDAB77H0124353)"
     },
     {
@@ -112,7 +178,7 @@
       "first_seen_at": "2026-12-30T15:44:20Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1204601808658716",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/976975754_1218384484048785_6923856306987565081_n.jpg?stp=c200.0.800.800a_dst-jpg_s403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=015a3b&_nc_ohc=ZAwMlXKXIy8Q7kNvwErIBL7&_nc_oc=Adq_zQCutyPjiZ_6YQDgDckraHTw9rM_aGi3ygYBhj0PtpqqscQXdq0gMeOImwP7uaULqrxbb03uvaev4I4fRhzV&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=lwAV0FLMr250MGj7p37-zw&oh=00_AQa1hEd8hKiU4NBl3hgp2RgGMeaZTavNFlwboWF2KrDL6A&oe=6B3AF8A5",
+      "image_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.30808-6/976975754_1218384484048785_6923856306987565081_n.jpg?stp=c200.0.800.800a_dst-jpg_s403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=015a3b&_nc_ohc=ZAwMlXKXIy8Q7kNvwHrY7Np&_nc_oc=AdrlPpSV1zUdmX-7m1o8B3xt5VqMDO4CBJLlPogbjj8insq0Qoi7z-GHI63tYlm7rt2yidMZVkeagMX_lS4ZhMPE&_nc_zt=23&_nc_ht=scontent-lax3-1.xx&_nc_gid=fcGl577soo89xmIOeYp8Eg&oh=00_AQZIm2UqkCgFKUKZetj9B9FDndZoD4kJ-eYP04XtHVwNiQ&oe=6B3B30E5",
       "description": "2025 Mazda CX-5 GT SP 2.5 Turbo AWD – Jet Black – 20,000 KM\n\nAsking Price: $41,990\n\nBeautiful 2025 Mazda CX-5 GT SP Turbo finished in stunning Jet Black. A premium SUV combining sporty performance, luxury, comfort and practicality.\n\nThe vehicle is in excellent condition, has only travelled 20,000 km and has been well maintained.\n\nKey Features:\n\n* 2.5L SKYACTIV-G Turbo Petrol Engine\n* 2,488cc Engine Capacity\n* 6-Speed Automatic Transmission\n* i-ACTIV All-Wheel Drive (AWD)\n* 170kW Power and 420Nm Torque\n* Premium GT SP Specification\n* 91 RON Unleaded Petrol\n* Full Service History\n* Accident-Free"
     },
     {
@@ -134,7 +200,7 @@
       "first_seen_at": "2026-12-30T15:44:20Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2266953367589895",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/989395553_10240258390690532_652235820676554797_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=015a3b&_nc_ohc=geZ3AQfe2E4Q7kNvwHScJFO&_nc_oc=AdojxZhW_319hUuXl4_AFXPdvCFItajpGYpGadvHlql6iKzeMamI_FuHa4aLEsjgxt154RGIZW2OhmBnsgYwi9sk&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=hnnZgUpcfjkMDc-A-Rwbqw&oh=00_AQYjYP29p_rRw_dzkZaM15RhLn-LFdCr5TDy9oHFr_8FlQ&oe=6B3B1578",
+      "image_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.30808-6/989395553_10240258390690532_652235820676554797_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=015a3b&_nc_ohc=geZ3AQfe2E4Q7kNvwEiBz5r&_nc_oc=AdoI6XLMfuYwfyfhFKtfd_vN5RuARTgdXtP6Whb0C2E69XqPy1XoyIn-NJMfJu8bk88PTQtaMGDWFpzlD9vLbdm_&_nc_zt=23&_nc_ht=scontent-lax3-2.xx&_nc_gid=2Wj9cl7cHNfQoEsE3yobJg&oh=00_AQZobb12gleivOjfn11m4911aBUZNc6ZRPTAIa8MwpssLA&oe=6B3B1578",
       "description": "Mazda MX5 RF Sport Nav\n2 seat convertible with 1.5 litre Mazda skyactive technology motor\nMot until 18 June 2027, last serviced June 2026"
     },
     {
@@ -156,7 +222,7 @@
       "first_seen_at": "2026-12-30T15:44:20Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1223589450358352",
-      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/990438022_2786538918467432_5909261705342815651_n.jpg?stp=c0.169.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=111&ccb=1-7&_nc_sid=015a3b&_nc_ohc=fC-zBd1o2fEQ7kNvwHJ5u2h&_nc_oc=Adq64sDhrDGj_wq8hwQohqRqp54Y0_SaqzfKQMPW-wYP1lhZM3Roy08OuZNMMijpIqgwRlY9A7F6oDyMLRNIk0yb&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=hnnZgUpcfjkMDc-A-Rwbqw&oh=00_AQZANRaEhfbCYLEYUYUnb-NONHyjfR_CI766gWJrQo4e6A&oe=6B3B0BC5",
+      "image_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.30808-6/990438022_2786538918467432_5909261705342815651_n.jpg?stp=c0.169.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=111&ccb=1-7&_nc_sid=015a3b&_nc_ohc=fC-zBd1o2fEQ7kNvwHKhexX&_nc_oc=Adofsi2UcU5-mQOo9YbU9olbDpRsOVvzsZ1WkvQ76ivSTlyXv78PfQzJcnUKlKRGvP2d6ahsPIQX5cOaCHdG9iqn&_nc_zt=23&_nc_ht=scontent-lax3-2.xx&_nc_gid=2Wj9cl7cHNfQoEsE3yobJg&oh=00_AQaVCF8K6tnLgwf-e6cOQreXAnFzdbzB1_e5MYJ995eYxQ&oe=6B3B0BC5",
       "description": "2015 (64 plate) Mazda MX5 MK3.75 Sport Tech Nav\n\nHas around 107k miles\nCustom gravity down pipe and centre sport cat into a Malian back box\nStage 1 map\nDirenza induction kit\nDirenza 40mm lowering springs all round\nJust had new rear tyres\nNew rear callipers disc and pads\nInterior is stripped out as was going to track the car and gave up due to buying a house\nHave limited service history due to doing it all myself since I’ve owned the car but done every 6-8k miles with the best stuff\nMOT til August 2027\n\nCould do with a service as been sat in my garage since September due to buying a new car. \n\n"
     },
     {
@@ -178,7 +244,7 @@
       "first_seen_at": "2026-12-30T15:44:20Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1688675426371882",
-      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/981121909_1999184927743690_4817633238371444935_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=111&ccb=1-7&_nc_sid=015a3b&_nc_ohc=fh-KdHc5QFMQ7kNvwGNjQMz&_nc_oc=Adr2YIKcMlzW_41cltJrdxhm0XbtianCA4xyWMqP3wKe1-eMt2FJep1rQhWP9YoDjcsIqHEw9uNH1cGpX6ID7mIe&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=PDEpI7_yCAuuzBkpdU92KA&oh=00_AQZmTLrrv6MBWFP-8MAxM_zthA83kCM_BotGRsfgkA2uwg&oe=6B3B208B",
+      "image_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.30808-6/981121909_1999184927743690_4817633238371444935_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=111&ccb=1-7&_nc_sid=015a3b&_nc_ohc=fh-KdHc5QFMQ7kNvwEiBE7-&_nc_oc=Adr8gxyLQKCv9fNGOQy17dIFVIAeVYzqRDdqL7fX2WWNVMUPab3K_zeP_VR5_gIMuzXafzTrlO18GlJZVA0G0sqo&_nc_zt=23&_nc_ht=scontent-lax3-2.xx&_nc_gid=8w5D_HdbuSdXS0ndflPAUA&oh=00_AQbIsSS0c0ZSM5XJieG31brD-MSn0ZKZ4iJ1bJ3pMBY77g&oe=6B3B208B",
       "description": "En auto consignaciones Hércules estamos en León Guanajuato\n477* 168* 95* 52\nMazda Mx5 2019\n4 cilindros\nAutomático\nEléctrico\nAire acondicionado centralizado\nRines de aluminio con llantas seminuevas\nAsientos en piel con calefacción\nEsterio original con controles de mando al volante y cámara de reversa\nDirección hidráulica\nBolsas de aire\nFrenos ABS\nDocumentos en regla doy baja de León Guanajuato\nConvertible de toldo duro\nEncendido de botón con llave de presencia "
     },
     {
@@ -200,7 +266,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1865290697919341",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/934328803_4571253409756358_7363667120399424237_n.jpg?stp=c0.132.1200.1200a_dst-jpg_s403x403_tt6&_nc_cat=109&ccb=1-7&_nc_sid=015a3b&_nc_ohc=dltWkxiCdTEQ7kNvwGQq-9t&_nc_oc=AdqzW53TW0qASNMsth-wyaXCbDCU9n5ZGoGA5M_43ltRsNK7doDl_2qk99_Q-4A1wU-etSBzx6u7vBN0mKiKgk6N&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=PDEpI7_yCAuuzBkpdU92KA&oh=00_AQa9M1apxnXGb85t7YRKolnoZ9GLPA8ioJs_JyyYeu4Exg&oe=6B3B2219",
+      "image_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.30808-6/934328803_4571253409756358_7363667120399424237_n.jpg?stp=c0.132.1200.1200a_dst-jpg_s403x403_tt6&_nc_cat=109&ccb=1-7&_nc_sid=015a3b&_nc_ohc=dltWkxiCdTEQ7kNvwHtcPxx&_nc_oc=AdoC73gRcGajQvD8N1FomXKOhMgIyLjMetOheqx2PnMibGtxpOBfkCXwuRnF-9WNG81ocBv61vaH4OYXvwP2_TUg&_nc_zt=23&_nc_ht=scontent-lax3-1.xx&_nc_gid=8w5D_HdbuSdXS0ndflPAUA&oh=00_AQaGsdZZQ0A3ONuKl25gaynmU4jWSVHqqPL98FePrEyU8w&oe=6B3B2219",
       "description": "Vendo mi Mazda MX-5 Miata\nAño 2017 \nTodo pagado \nFac de empresa \nEn excelentes condiciones físicas y mecánicas \nTransmisión manual de 6 velocidades al frente + R\n\nPuedo tomar auto a cuenta Máximo de 150 mil \n"
     },
     {
@@ -222,7 +288,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1555272693324389",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/936782106_4849858635335542_6445678000841178607_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=015a3b&_nc_ohc=5BWWrOGl2_IQ7kNvwFjs3eI&_nc_oc=AdokERdR85c8dL2Znu31kecDhz0QZg7VUvqSJkLS8aPFKomwwCwmTzhu03LpMeFB0OlCm8BXgeTI_TGP0lfZslcp&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=-6g7ggRSD-Dad5M8J1VsWQ&oh=00_AQa4BXVNLdgD7IkZLg_I2irK9T84Id2a9zp9oiPvnedOqg&oe=6B3B0CC7",
+      "image_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.30808-6/936782106_4849858635335542_6445678000841178607_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=015a3b&_nc_ohc=5BWWrOGl2_IQ7kNvwGodKYb&_nc_oc=AdpCmfmPt-vgvDlYrYGY6YB8GUg-eAx7YO8_vAOWM68aIjTDXCK3-0ImPYcLTppTQmZCAJyL_IcCpMj-6Q2P2_2S&_nc_zt=23&_nc_ht=scontent-lax3-2.xx&_nc_gid=9mRYIzwnx0wqkVqD6q_vkg&oh=00_AQZSIb9c-GJsSJq8IyaCAm1kHaISRvwWmals8qJRzhUVBg&oe=6B3B0CC7",
       "description": "Looking for a car with just $2000-2500 down? No License or no credit or bad credit ? No problem. 🙏🏽\n\nTrade-in with a balance? We’ll pay it off. 💯\nEveryone gets approved after a quick questionnaire. \n\nThe vehicle is in great condition, low mileage, and newly arrived. \nFast responses via message. 💭\nAsk for LAUREL and show the post to get $500 off. 💰"
     },
     {
@@ -244,7 +310,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2238582106783717",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/981467835_1998719194456930_6787651992583826213_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=015a3b&_nc_ohc=w7gE-aMRoxwQ7kNvwHHhzIZ&_nc_oc=Ado-H6ajnLNzbn25J0_nHufshaOhaX7ECYDuLKwjE4z_rFUnvnoiQXMTS26JM7IZVfkLd99lH9zamBFiKwY0faOn&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=PDEpI7_yCAuuzBkpdU92KA&oh=00_AQaNpNQdeea_IET-XU3PUNj-r5W_-hx22Bp9wf86sPjP_g&oe=6B3AF250",
+      "image_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.30808-6/981467835_1998719194456930_6787651992583826213_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=015a3b&_nc_ohc=w7gE-aMRoxwQ7kNvwGQD41_&_nc_oc=AdoHq_YK4PW572IsvKImlrk-MGY1HDcJB9483XFp1m0-dNR-YcspAtyhCdqRE5KVdqb_S-CFg6B7dGrkif7Tawpq&_nc_zt=23&_nc_ht=scontent-lax3-2.xx&_nc_gid=8w5D_HdbuSdXS0ndflPAUA&oh=00_AQYMxrZwNKGfDhxkHpV66J5WXdudnZ_6ys0rgbvQvs-pgw&oe=6B3B2A90",
       "description": "En auto consignaciones Hércules estamos en León Guanajuato\n477* 168* 95* 52\nMazda Mx5 2019\n4 cilindros\nAutomático\nEléctrico\nAire acondicionado centralizado\nRines de aluminio con llantas seminuevas\nAsientos en piel con calefacción\nConvertible de toldo duro\nFaros de niebla\nDirección hidráulica\nBolsas de aire\nFrenos ABS\nDocumentos en regla doy baja de León Guanajuato "
     },
     {
@@ -266,7 +332,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1206306291739875",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.84726-6/981975678_2274039613495621_4894981369086913024_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=fee228&_nc_ohc=05MariN0i0IQ7kNvwEfr9AZ&_nc_oc=AdqZq6t0XM1YG33Y-5Lc7b_9lOXOau8jQpn7qCifXlx3oHoGfXuWJTi8sDfkCorUOEXm0Z2EDcv15dGOoGBs3NRo&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=PDEpI7_yCAuuzBkpdU92KA&oh=00_AQaa5P_eTFOw0-ppeRqe1hAv5j_b3SJOYWossKju2qqZqg&oe=6B3B139E",
+      "image_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.84726-6/981975678_2274039613495621_4894981369086913024_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=fee228&_nc_ohc=05MariN0i0IQ7kNvwFWtBSA&_nc_oc=AdosIbybyYwoaN67UVsGUD7YpF44S3vlSlV5Ay1UUGMNqC3WcrjcL0OmuQcFC9a7b93Xqp4EOmf-f8g262Nm-ynv&_nc_zt=14&_nc_ht=scontent-lax3-2.xx&_nc_gid=8w5D_HdbuSdXS0ndflPAUA&oh=00_AQb1bGPDtot3SCfbqK4zha3LPz14TcumoUPaAK0UfIM0Uw&oe=6B3B139E",
       "description": "Seminuevos Verificados Mazda Churubusco 🚗🚗\n \nHaz tu inversión segura, somos agencia ✅✅\n \nPlanes de financiamiento desde el 10% de enganche❗❗❗\n \nConoce el inventario completo https://wa.me/c/5215636915511\n \nA tus órdenes 🫡🫡\n"
     },
     {
@@ -288,7 +354,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/4733376710316262",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/981525510_3637101653118001_3475367712591264204_n.jpg?stp=c256.0.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=109&ccb=1-7&_nc_sid=015a3b&_nc_ohc=xdzhdOF_IVgQ7kNvwHT2AAM&_nc_oc=Adp3EOypicPkmxh3r2ZfaecYdVDRb6yb9L9ZsACLHOPa5d_Bp-Kc89efa1o2R7OuEiWWqo8XwbJrjvq611uXIYOT&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=PDEpI7_yCAuuzBkpdU92KA&oh=00_AQZQXqQg9PcQKboR1KZja_HbyNiPhcFrfrXeI6ZnB6sh-Q&oe=6B3B0E6E",
+      "image_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.30808-6/981525510_3637101653118001_3475367712591264204_n.jpg?stp=c256.0.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=109&ccb=1-7&_nc_sid=015a3b&_nc_ohc=xdzhdOF_IVgQ7kNvwGDeLyG&_nc_oc=AdoieORaljthjtahAPOEN-_lL4GzI6nZMs--tHVeOiG-qMTIXZc7wMX6HgIwLX9vIrymvO5a1hnV-XS7-TTqBOch&_nc_zt=23&_nc_ht=scontent-lax3-1.xx&_nc_gid=8w5D_HdbuSdXS0ndflPAUA&oh=00_AQYjeV__QEWXvMyX4n_A1iueBkrgvoysvAuRyAgJGw4NSA&oe=6B3B0E6E",
       "description": "Bonito y Coqueto mx-5 2017\n\nFactura original \n\nPagado al 26\n\nEstándar 6 velocidades \n\nMotor 2.0 skyactiv-g \n\nEstéreo de pantalla buetooth \n\nMandos al volante \n\nCapota de accionamiento manual \n\nFaros y calaveras Led\n\nAcceso sin llave encendido con botón \n\nRines de aluminio con buenas llantas \n\nCualquier prueba, lo tengo en Pachuca "
     },
     {
@@ -310,7 +376,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1092034817258913",
-      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/981972679_30402077029389565_9188318795121223118_n.jpg?stp=c160.0.960.960a_dst-jpg_s403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=015a3b&_nc_ohc=l5WKWxtROIEQ7kNvwHLGEep&_nc_oc=Adqchabsa4czESaABfPoE6yocxxsIaRiTpyBYEw_E8urOqNUm6_7QBwGJL9jdvPRrCJM-EBe4NlVOKk0Py5RwLQT&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=PDEpI7_yCAuuzBkpdU92KA&oh=00_AQZWPOIIi8EMVVeh2J_IzRtKL9IoLA4NaQTlWFgiGbG_TA&oe=6B3AFCBD",
+      "image_url": "https://scontent-lax7-1.xx.fbcdn.net/v/t39.30808-6/981972679_30402077029389565_9188318795121223118_n.jpg?stp=c160.0.960.960a_dst-jpg_s403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=015a3b&_nc_ohc=l5WKWxtROIEQ7kNvwFRiaT3&_nc_oc=AdpxwgXkVzjxrlbhuxnpevNtwUFqk6wX5yt8QE6WWNwxunrr54gi4pcTQGbdm64TuEpf_9aRBbazHDj7qtKhvjvg&_nc_zt=23&_nc_ht=scontent-lax7-1.xx&_nc_gid=8w5D_HdbuSdXS0ndflPAUA&oh=00_AQYlO_A2TGUA4Ob98Ba835b7Azyvs8zJWK68uJFIHEVdlg&oe=6B3AFCBD",
       "description": "🏁Mazda MX5 2024 💲💲455,000💲💲\nTransmisión standard clima eléctrico\nBluetooth CarPlay USB\nImpecables condiciones✅\n17,000kms \nFactura original única dueña🇲🇽 \n⭕Financiamiento disponible⭕"
     },
     {
@@ -332,30 +398,8 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1736932341213454",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/940669770_122338580072232659_272374028816646102_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=015a3b&_nc_ohc=bBcRC3NwGlkQ7kNvwEVlkmc&_nc_oc=AdokyHX9p-IAjlVe2fM8f9Vb_WIam8tLX7_1pMpQkqP82K4FMiRNYYe_tpztUR1TT7jDHTKIMgIjvV7lqLmlMyIq&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=-6g7ggRSD-Dad5M8J1VsWQ&oh=00_AQZUaYxEVHZtcQtxU_r03-W4W6KUKX5Sam_ZL6RLKWXL9Q&oe=6B3B01F1",
+      "image_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.30808-6/940669770_122338580072232659_272374028816646102_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=015a3b&_nc_ohc=bBcRC3NwGlkQ7kNvwE7wNvq&_nc_oc=AdrQyDx183FEduloDgk5nzkb4IR6Axs5R7oIQiOlvG_xtpOS96DBOp2IddTd01BcFJGQXwX8qKDCv0grqW-GiVIR&_nc_zt=23&_nc_ht=scontent-lax3-1.xx&_nc_gid=9mRYIzwnx0wqkVqD6q_vkg&oh=00_AQaYDEh1qIlMN6Wpxhf21_RZ_SOiLygtAtYkhfAfNIv0QA&oe=6B3B01F1",
       "description": "2022 Mazda Miata (24,000 millas )\nTodo funciona muy bien , precio negociable "
-    },
-    {
-      "id": "1015713338286092",
-      "category": "mk4-cars",
-      "title": "2020 Mazda MX-5",
-      "price_gbp": 11065.0,
-      "price_text": "CA$20,291",
-      "currency": "CAD",
-      "price_original": 20291.0,
-      "region": "Canada East",
-      "location": "Notre-Dame-du-Bon-Conseil, QC",
-      "distance": "4,800 km",
-      "condition": "Used",
-      "year": 2020,
-      "mileage": "97K km",
-      "transmission": "automatic",
-      "listed_at": "2026-12-30T00:05:03.000Z",
-      "first_seen_at": "2026-12-30T12:48:07Z",
-      "status": "Available",
-      "url": "https://www.facebook.com/marketplace/item/1015713338286092",
-      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.84726-6/982113940_1884813605886364_8683332845457706362_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=111&ccb=1-7&_nc_sid=fee228&_nc_ohc=KWmAjVuTRbYQ7kNvwHu06ly&_nc_oc=AdqPGeS-AO-BY7emOcDbr6c-kxk5ElYlR9--TT_TtgXSEBfFpCS1pkQ-RDgqB21XpuVJFULunwWlc-vl1nmyvXZY&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=w6cLbNcpwORFTjFEMP-NjQ&oh=00_AQaSgHkQdOf88E_AqNb4T-OMQpsORVV5I4aJMSDuKIDyBQ&oe=6B3B0B5A",
-      "description": "Mazda MX-5 2020 MX-5 GT + SIEGE CHAUFFANT + BLUETOOTH (NIV: JM1NDAD74L0410568 - Stock: D0376 - VID: 13871866) chez Honda Drummondville. Visitez notre site web pour plus d'information.\n - 2020 Mazda Miata MX-5 GT\n  SIEGE CHAUFFANT\n- BLUETOOTH\n- ET PLUS !!!\n\nCe Mazda MX-5 2020 GT d'occasion affiche 97 268 km. En vente à Drummondville, ce cabriolet gris à deux portes a un habitacle noir et deux places. Son moteur à essence de 2,0 L est jumelé à une boîte automatique. Les sièges avant chauffants et la connexion Bluetooth complètent l'ensemble.\n\nCARACTÉRISTIQUES DE SÉCURITÉ AVANCÉES\n»» Caméra de re"
     },
     {
       "id": "30128334220184679",
@@ -376,7 +420,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/30128334220184679",
-      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/984500654_2672748279892292_3485040312202530012_n.jpg?stp=c0.169.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=015a3b&_nc_ohc=ibhFVuLtyKMQ7kNvwF5M4re&_nc_oc=AdrQ3UkuN0Yp6WLDo9YwxyZ-HGw6obLWz2xf6f98ptb0e6_uqBAY-xWi14nccaw7n3zLl-EjRbPlpN0uR3ap8-ur&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=PDEpI7_yCAuuzBkpdU92KA&oh=00_AQaECrn-blIcEV9AyTSaM8aY6eRbjILt82ljYKH2oAFNdA&oe=6B3B226A",
+      "image_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.30808-6/984500654_2672748279892292_3485040312202530012_n.jpg?stp=c0.169.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=015a3b&_nc_ohc=ibhFVuLtyKMQ7kNvwFh3QyH&_nc_oc=AdoN-iAQqGpw0Ca3NhqQZyKKhpQihcWn70TBvkaF-Wl58W_-07qDIJJ-oaXRN4MI3XjBv2MxoX_UJqmuSyMQityW&_nc_zt=23&_nc_ht=scontent-lax3-2.xx&_nc_gid=8w5D_HdbuSdXS0ndflPAUA&oh=00_AQbHXwPRMg0j5V1tX-JD-3iO-bwe00Ym71MkrPm0sgWgbA&oe=6B3B226A",
       "description": "MAZDA MX-5 2021. \n\n¡Una oportunidad para disfrutar de un auténtico deportivo convertible!\n\n🚘 Marca: Mazda\n🔥 Modelo: MX-5 2021\n📍 Kilometraje: 47,000 km\n🎨 Color: Gris\n💰 Precio: $345,000 MXN\n\n✨ Diseño deportivo y elegante.\n✨ Convertible de dos plazas.\n✨ Motor 2.0L SKYACTIV-G.\n✨ Tracción trasera.\n✨ Excelente combinación de estilo y desempeño.\n\n❗️NO CAMBIOS. \n\n📲 Informes y citas por mensaje directo."
     },
     {
@@ -398,7 +442,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2518094881932961",
-      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.84726-6/990793590_1888068475727688_739175800891715888_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=fee228&_nc_ohc=NZ8ZFkcztjwQ7kNvwGqNz-n&_nc_oc=Adpm_vzydYsUGGW_ghCbulGMyKzCZYDnKYqmtD7F9hiEr-miojQGBGUxBFMNmmnW8OInVG72pRHjLdkB6Cx8DBGU&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=w6cLbNcpwORFTjFEMP-NjQ&oh=00_AQboG98t6H2yl9guHCC4ODTCLPOzDJOyWMQZp6hED9QfVw&oe=6B3AEE86",
+      "image_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.84726-6/990793590_1888068475727688_739175800891715888_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=fee228&_nc_ohc=NZ8ZFkcztjwQ7kNvwHOyBxb&_nc_oc=AdrArgJYTZPfcSQoMVgn-r47JOMNiNhWwFQ-ueW3Z1W2wmFUPuOp-DXS6xnYMJq3jGqD9XK-IXXou1w9xz9lM8J5&_nc_zt=14&_nc_ht=scontent-lax3-2.xx&_nc_gid=2tIuUCuNkEESslq49Op4AA&oh=00_AQZAQolFGHbA9ZxiReJYETvkDL5cAG2YuqS76zEeUVpJoQ&oe=6B3B26C6",
       "description": "Mazda MX-5 2020 MX-5 GT + SIEGE CHAUFFANT + BLUETOOTH (NIV: JM1NDAD74L0410568 - Stock: D0376 - VID: 13871866) chez Honda Drummondville. Visitez notre site web pour plus d'information.\n - 2020 Mazda Miata MX-5 GT\n  SIEGE CHAUFFANT\n- BLUETOOTH\n- ET PLUS !!!\n\nCe Mazda MX-5 2020 GT d'occasion affiche 97 268 km. En vente à Drummondville, ce cabriolet gris à deux portes a un habitacle noir et deux places. Son moteur à essence de 2,0 L est jumelé à une boîte automatique. Les sièges avant chauffants et la connexion Bluetooth complètent l'ensemble.\n\nCARACTÉRISTIQUES DE SÉCURITÉ AVANCÉES\n»» Caméra de re"
     },
     {
@@ -420,7 +464,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1050270354111937",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.84726-6/982485164_1209910681562086_4284069470555644674_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=fee228&_nc_ohc=8jCGtIqXR8YQ7kNvwEYvkVV&_nc_oc=AdoD_7NMPq6wwSIe_SlS4HOu7a0ZgvSki2u643XHmt0OzSLLXjjQTot5F1pp7UAhgV7dMhq6NG9eYaw38X5ZNRCS&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=74oWMc-ZK45mb7-VE7L2YA&oh=00_AQbN-92U_OwTw-BQB2VF7PurgLoHJixIf5LQD1h_sEvTgg&oe=6B3AF4AC",
+      "image_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.84726-6/982485164_1209910681562086_4284069470555644674_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=fee228&_nc_ohc=8jCGtIqXR8YQ7kNvwE-FzBs&_nc_oc=AdpzK6Z-GJ6AqoNVwyR2sfpYpnAwmEJu0GVN8jkF1kShM-mRBlteo6_Nb7wGPFGQSYtV7h2vXCe3BPU_PIr2c7oA&_nc_zt=14&_nc_ht=scontent-lax3-1.xx&_nc_gid=nkgN1btHAlhnQlaeEycUcQ&oh=00_AQZqZscnZILT1KR9p6mTyPUD5EyZBUhZ9EJlae7e53xlWQ&oe=6B3B2CEC",
       "description": "Welcome to CARVIA — Your Way to Drive!\n\nAt CARVIA, we believe buying a car should be simple, transparent, and stress-free. We offer a carefully selected inventory of pre-owned vehicles at competitive, upfront prices.\n\nWhy Choose CARVIA?\n\n✓ Transparent, No-Haggle Pricing\n✓ Quality Pre-Owned Vehicles\n✓ Financing Options Available Through Multiple Lenders\n✓ Trade-Ins Welcome\n✓ Vehicle History Reports Available\n✓ Friendly, No-Pressure Buying Experience\n\nOur goal is to help you find the right vehicle for your needs and budget, without unnecessary pressure or surprises.\n\nBrowse our inventory, contac"
     },
     {
@@ -442,7 +486,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2714787285668647",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/982573636_10168035028292835_8273121078246880339_n.jpg?stp=c125.0.750.750a_dst-jpg_s403x403_tt6&_nc_cat=109&ccb=1-7&_nc_sid=015a3b&_nc_ohc=BU_cmygMzAMQ7kNvwH2zXfg&_nc_oc=Adrg2bnq1oxPH5Lca4Sw_x0CzTWqRQzWiA4_-CoVBia_U3w2hduoUhlWRF39tTKvZApX2aqHkSxMIWO3mIyL_1st&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=-6g7ggRSD-Dad5M8J1VsWQ&oh=00_AQaBonYdWY2ylKg3ERo1n0nXGXiTczzlnBBoecqitmHbOQ&oe=6B3B06E4",
+      "image_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.30808-6/982573636_10168035028292835_8273121078246880339_n.jpg?stp=c125.0.750.750a_dst-jpg_s403x403_tt6&_nc_cat=109&ccb=1-7&_nc_sid=015a3b&_nc_ohc=BU_cmygMzAMQ7kNvwEh1JwS&_nc_oc=AdoMRfpo7k9ThNOA81Uk9_jtf9xsIcGBKRqpJwvSDwSMJShiIg1EqqoPItF2vkty41yK8eYh0uWwH1t2pIh-JWAk&_nc_zt=23&_nc_ht=scontent-lax3-1.xx&_nc_gid=9mRYIzwnx0wqkVqD6q_vkg&oh=00_AQY9uomOm3fwQ3CchMy1fjjfLBMJGH8XZ76w6wx38SrQGw&oe=6B3B06E4",
       "description": "🛡️ SAFETY\n\n* Blind Spot Monitoring\n* Lane Departure Warning\n* Rearview Backup Camera\n\n📱 TECHNOLOGY\n\n* Alexa Built-In\n* Bose Audio\n* Remote Start\n\n🔥 COMFORT & CONVENIENCE\n\n* Heated Seats\n* Power Retractable Convertible Roof\n\n💰 Financing Available\n🔄 Trades Welcome\n🚚 We Deliver to You!\n\n📍 Courtesy Value\n4001 SE Frontage Rd\nBroussard, LA 70518\n\n📞 [hidden information] – Ask for Courtney!"
     },
     {
@@ -464,7 +508,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1805531950520155",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.84726-6/982426904_2636963240103388_7555132760858844711_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=fee228&_nc_ohc=tKiMY_B761gQ7kNvwEGnkWh&_nc_oc=AdoffVPoD4B9KwuFq8xlcJfHhGpPjX3wAeeBETYqz50Qio_sMQf9lk8zBHDySxnpx35zk27GuS-zb906-Q9pd5Su&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=-6g7ggRSD-Dad5M8J1VsWQ&oh=00_AQa6RlSmxn7HZayRk6jxjtnQsnnCXNXE3s2i7QvxLMumLA&oe=6B3B06C0",
+      "image_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.84726-6/982426904_2636963240103388_7555132760858844711_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=fee228&_nc_ohc=tKiMY_B761gQ7kNvwFTHAHX&_nc_oc=AdogpxPnDCgUTdHJLv9YYYDxjbgABwi-68r6LzE-SB39bTiD-N1ySJVZRvNSE5FX3LiwBX7ErjH8Avs46DjQkvS9&_nc_zt=14&_nc_ht=scontent-lax3-1.xx&_nc_gid=9mRYIzwnx0wqkVqD6q_vkg&oh=00_AQbFS9YS_joEMBasZsaoRLq4yp4NUAz8sC6yQUdKjyplJg&oe=6B3B06C0",
       "description": "For sale is a 2024 Mazda MX-5 Miata RF Grand Touring with 35,481 miles priced at $25,959. This stylish convertible features a stunning Snowflake White Pearl Mica exterior paired with a sleek Black interior. It’s powered by a fuel-efficient 2.0L 4-cylinder engine with RWD and offers a smooth automatic transmission. This vehicle has a clean Carfax, ensuring peace of mind.\n\n**What stands out**\n- Leather seats for added comfort\n- Navigation system for easy driving\n- Heated driver seat for cold days\n- Back-up camera for safety\n- Premium sound system for an enjoyable ride\n\nFor sale by dealer, Messag"
     },
     {
@@ -486,7 +530,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1200019949083770",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.84726-6/981385168_1554586659906748_4443691222869925468_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=109&ccb=1-7&_nc_sid=fee228&_nc_ohc=1Hxv8iIIhAQQ7kNvwFCqeJ8&_nc_oc=AdrfQ9MNoXnETuLCjWCyAxw1UVmtFndiftuufpADlzq7wssUS4YB0Eteay4rBTSU1dfMRNN3eImT79LsR3hGk5ij&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=74oWMc-ZK45mb7-VE7L2YA&oh=00_AQbrlgSb3KLQhQTYe5RvY4-y3AjVW6ZxwLhughpEtknvTQ&oe=6B3B1F54",
+      "image_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.84726-6/981385168_1554586659906748_4443691222869925468_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=109&ccb=1-7&_nc_sid=fee228&_nc_ohc=1Hxv8iIIhAQQ7kNvwFp7WWF&_nc_oc=AdqCXOuEMWtj51bgJ8Oj7gcrGbwsNigzZPRnZ0ADMBd1WgoTjzo_8_BhDR0XaD60h1Ay8T-uUvRxblFJpdd1A_cI&_nc_zt=14&_nc_ht=scontent-lax3-1.xx&_nc_gid=nkgN1btHAlhnQlaeEycUcQ&oh=00_AQZeg30_rpPDfNuJBy-S9esQ5xMXHqKrAvVxujQ0PRFLhA&oe=6B3B1F54",
       "description": "Welcome to CARVIA — Your Way to Drive!\n\nAt CARVIA, we believe buying a car should be simple, transparent, and stress-free. We offer a carefully selected inventory of pre-owned vehicles at competitive, upfront prices.\n\nWhy Choose CARVIA?\n\n✓ Transparent, No-Haggle Pricing\n✓ Quality Pre-Owned Vehicles\n✓ Financing Options Available Through Multiple Lenders\n✓ Trade-Ins Welcome\n✓ Vehicle History Reports Available\n✓ Friendly, No-Pressure Buying Experience\n\nOur goal is to help you find the right vehicle for your needs and budget, without unnecessary pressure or surprises.\n\nBrowse our inventory, contac"
     },
     {
@@ -508,7 +552,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1509748164643270",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/984566555_30529774550043930_8307786072773804695_n.jpg?stp=c128.0.768.768a_dst-jpg_s403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=015a3b&_nc_ohc=RI1JTUza2TwQ7kNvwGLma6E&_nc_oc=AdogUU7xzyaLRD_AxTFIwbtE8Erx0La3gDJn-BGXvHZyCtPih4q_jjw7-v5rFZwHKn1BC4LqGzj62eWhWPvHadwy&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=PDEpI7_yCAuuzBkpdU92KA&oh=00_AQapAuEb_-Tu1m1yB9aPWHNfzVfBqz8_1XX5zJIzvIE0kQ&oe=6B3B146D",
+      "image_url": "https://scontent-lax7-1.xx.fbcdn.net/v/t39.30808-6/984566555_30529774550043930_8307786072773804695_n.jpg?stp=c128.0.768.768a_dst-jpg_s403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=015a3b&_nc_ohc=RI1JTUza2TwQ7kNvwECRyUd&_nc_oc=AdohYZ7yfrB978fh1B81IlwlWo1Py6DLQTZlvOGG-js2klnEWVHm0P_-mzopN707NcVeFnUgNiur0blKmKSDwLve&_nc_zt=23&_nc_ht=scontent-lax7-1.xx&_nc_gid=8w5D_HdbuSdXS0ndflPAUA&oh=00_AQayb38eDqLW3IBc59djvCk0XGaWHufZF2o3gQgG9OYrbw&oe=6B3B146D",
       "description": "Mx-5 Mazda \nClima y calefacción \nFactura de agencia original \nCarplay y android auto\n4 cil 2.0 lts muy económico y ligero .\nTodo pagado \nEncendido de botón \nMotor y transmisión excelente"
     },
     {
@@ -530,7 +574,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1169901195830123",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.84726-6/989470831_2447390299399281_7510943287657539763_n.jpg?stp=c137.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=fee228&_nc_ohc=aAZ-kZHCDhEQ7kNvwHKprtF&_nc_oc=AdpdbKvxHI_YjzTb_OYrfnZ1LjN17XKoGytCL9764UHgBp4tz9QNuhe4W8KNSoWCoLcCAqHFPNZBX6jKv5VD6Hso&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=-6g7ggRSD-Dad5M8J1VsWQ&oh=00_AQbwHPC5BNX-tsJTCo8eWXtnylctYsJJSXZYInlHv-C08g&oe=6B3B13CE",
+      "image_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.84726-6/989470831_2447390299399281_7510943287657539763_n.jpg?stp=c137.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=fee228&_nc_ohc=aAZ-kZHCDhEQ7kNvwH6gJvp&_nc_oc=AdrdmGSV0RRVUuaaUHYDtCxXLzuXz0Dog0lrPWPMgv5blrdtCSPU66ziqbigX3FI3Ijq6NTawtipUCmoIdJhgTVp&_nc_zt=14&_nc_ht=scontent-lax3-2.xx&_nc_gid=9mRYIzwnx0wqkVqD6q_vkg&oh=00_AQb6XxceWATicxgW9qEvnhk3nzn3NO0XmLqIDefTsd_Img&oe=6B3B13CE",
       "description": "2019 Mazda MX-5 · Convertible · Driven 12,963 miles\n\n2019 MAZDA MX-5 MIATA – FUN, SPORTY & READY TO DRIVE!\n\nTurn every drive into an adventure with this 2019 Mazda MX-5 Miata! Known for its legendary handling, lightweight design, and exciting performance, this sporty roadster delivers an unforgettable driving experience.\n\nHighlights:\n\n* Iconic sporty roadster styling\n* Fun, responsive performance\n* Excellent handling and cornering\n* Lightweight, athletic design\n* Comfortable driver-focused interior\n* Perfect for cruising with the top down\n* Excellent fuel efficiency\n\nWhether you’re cruising ar"
     },
     {
@@ -552,7 +596,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1704725324336441",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/982453516_122272307360128290_3330901276634157492_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=015a3b&_nc_ohc=wUB9Tx7g1awQ7kNvwHDZwHW&_nc_oc=Adod7uSYAeuRNHwUAHJMa4DdXVzTTq28EZ133_cd4Ja7rNVIMETWPBtN9veVpaS1YXAFkiv57q4tEHhA-xqEhl0c&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=74oWMc-ZK45mb7-VE7L2YA&oh=00_AQbO57fn3T8MVFzhWvZaXZz5poyCIaVwKoodwi7LdVw8AQ&oe=6B3B1DF1",
+      "image_url": "https://scontent-lax7-1.xx.fbcdn.net/v/t39.30808-6/982453516_122272307360128290_3330901276634157492_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=015a3b&_nc_ohc=wUB9Tx7g1awQ7kNvwFYLIYf&_nc_oc=AdpKWWvvTt7xfE65BC_IrsfAKLEDaA3EybdoNiw49-vHiv02T5FHM3pAreuj0q6FxhTbwWGYdEuVQyyOjggK3lGE&_nc_zt=23&_nc_ht=scontent-lax7-1.xx&_nc_gid=nkgN1btHAlhnQlaeEycUcQ&oh=00_AQZ-n6rTi6-8VtNeDmTSj5isIiMiZCneGFogniv9kvLCqA&oe=6B3B1DF1",
       "description": "I’m selling my 2018 Mazda Miata. This is the full premium package with lane departure warning, blind spot warning, heated seats, Bose sound system, etc. Just did a full maintenance, which includes:\nBrand new tires\nOil change\nFull brakes\nAnd brake fluid \nMy ND1 is in excellent condition and clean title. I have taken very good care of it and tags are ready to go. I have only used 91. I have full detailed maintenance history and a clean car fax upon request. Also has a tow hitch installed. Car runs like a dream. Please let me know if you have any questions. This car is ready to go for the new own"
     },
     {
@@ -574,7 +618,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1661141846042136",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.84726-6/982540411_2404125803733905_2789579303866936883_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=fee228&_nc_ohc=DYT8EIejFTwQ7kNvwED9XsW&_nc_oc=Adp-ad2veLwBXtimm56qbVVKbrlDQmlUIiwhd-4Mfb3oCvlWojFJudEkj8i0GJT1YRRRLOQMdb41km3tw50upPwn&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=THV2wX8UTkiH0XHd9zObIA&oh=00_AQaPKhIrWXjZNwRx25krfqoqqmnPu6aepzqwWwbSSb9wWA&oe=6B3B1E8D",
+      "image_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.84726-6/982540411_2404125803733905_2789579303866936883_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=fee228&_nc_ohc=DYT8EIejFTwQ7kNvwEOOwJS&_nc_oc=AdooD7vs_vuOq7UFzgp2GA4jRdqMbGxFB407JCrZOlDtJ0Tkhkd_VoaIWc2gyXbR0hy9F-1cTRIHiOaB9f7MEngD&_nc_zt=14&_nc_ht=scontent-lax3-2.xx&_nc_gid=2X92UGqqcSPahpTIEDJ3lg&oh=00_AQZdzWy9x_-a48jLqCh8Q9dWRAB56H84xfCJzNb3w5qYaA&oe=6B3B1E8D",
       "description": "2025 Mazda MX-5 Miata Rf Grand Touring\nReady to put the top down on a retractable hardtop roadster that's all about the drive? Meet the Miata RF.\n2.0L 4-cylinder gas engine in Jet Black, Grand Touring trim, 25,300 miles.\n- 2.0L 4-Cylinder Engine\n- Retractable Hardtop RF Roadster\n- Grand Touring Trim\n- Jet Black Exterior\n- Gasoline Powered\nTRADE-INS WELCOME.\nQuestions or want more info? Message me anytime.\nPrice excludes $350 Documentation Fee\nStock #: 1143P26"
     },
     {
@@ -596,7 +640,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1650691493028327",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.84726-6/982026039_1643756693732045_4445890125498018843_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=fee228&_nc_ohc=poY3ibvc2GkQ7kNvwEkha6R&_nc_oc=AdqiMS23b7WIoBoTwClWkJyNRh5yGQ265uY_VPHb5LsAHDk8oWLEqlRF4BLG8PH7eXj4nYvSj6YFSl0koSafWW-R&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=sZSrHjP8CPQ_hDVRCNHfrQ&oh=00_AQYGOeGSpnx942cPCQqoC8gt7RDxQx-ZH8Pym2nQSXqJxw&oe=6B3AED6C",
+      "image_url": "https://scontent-lax7-1.xx.fbcdn.net/v/t39.84726-6/982026039_1643756693732045_4445890125498018843_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=fee228&_nc_ohc=poY3ibvc2GkQ7kNvwHw4RpZ&_nc_oc=AdrcmM3ZDyFpTGjdpMZAWhUOqVrlilvaU-auqbd1HATAcHAO1Z3YNLXizqh5Tmq_lzzb-riy27NEuQ7u_QRl4zOC&_nc_zt=14&_nc_ht=scontent-lax7-1.xx&_nc_gid=yGJrDmBjkRW2iZBEjM0zyg&oh=00_AQZjRZuS2SCedeEY2EDIFtLpYvDQDgSlKj6x69Re7OUsRQ&oe=6B3B25AC",
       "description": "🚨 2019 Mazda MX-5 Miata GT 🚨\n.\nFREE 1-Year Warranty Included | Only 10,000 KM's!\n.\nSulehr Motors — Dealer #31095\n📞 [hidden information] | [hidden information]\n🌐 www.sulehrmotors.com\n.\n.\n🚗 VEHICLE DETAILS\n.\n• Stock #: 301186\n• Engine: 2.0L\n• Transmission: Automatic\n• Drivetrain: RWD\n• Mileage: 10,000 KM\n• Body Style: Convertible\n.\n.\n✨ KEY FEATURES & OPTIONS\n.\n• Red Soft Top\n• Navigation\n• Leather Seats\n• Heated Seats\n• BOSE Sound System\n• Bluetooth\n• LED Lights\n• Keyless Entry\n• Power Windows\n• Power Locks\n• Power Mirrors\n• Air Conditioning\n• SPORT Mode\n• USB Ports\n• Apple CarPlay\n• Odometer Sc"
     },
     {
@@ -618,7 +662,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/29664568826536605",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/981974810_122229617264370262_6812763579748973910_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=015a3b&_nc_ohc=1YkeKQwUKWUQ7kNvwE-aCr8&_nc_oc=Adq0PprVQlyf1f09JHAmEVfOiyn-1JKy9Gi04q3JZHZ5KDsSt-Rdo7KqKI7N20mzeQQfvR8IEBtD8ycTVm78QoTV&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=THV2wX8UTkiH0XHd9zObIA&oh=00_AQatFOHgS-3f5eYdLsFWcfi9AkPdSoGu8yjDMwZurxbVFQ&oe=6B3B0727",
+      "image_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.30808-6/981974810_122229617264370262_6812763579748973910_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=015a3b&_nc_ohc=1YkeKQwUKWUQ7kNvwHYzEy6&_nc_oc=AdpiCVzfVzUWncWTDDYDsuxOQMT-UyTeDVYvv6QAk4Vr1R7UmW5bJUFjM4uDzguLWDX9TbVsf-dzMDaVeMA1EUpm&_nc_zt=23&_nc_ht=scontent-lax3-1.xx&_nc_gid=2X92UGqqcSPahpTIEDJ3lg&oh=00_AQabC3hyY5RhNDfN8-yofDMn-0r6lv872k9w8GUEBKjqGw&oe=6B3B0727",
       "description": "2026 Mazda MX-5 Miata RF Club 6-Speed Manual\n\nFinished in Soul Red Crystal Metallic with the highly desirable Brembo/BBS/Recaro package. Lightweight, responsive, and practically made for the winding mountain roads of Western NC.\n\n* 2.0L 4-cylinder producing 181 HP\n* 6-speed manual transmission\n* Rear-wheel drive\n* Power retractable hardtop\n* Brembo performance brakes\n* 17-inch forged BBS wheels\n* Heated Recaro sport seats\n* Bilstein performance suspension\n* Limited-slip differential\n* Bose premium sound system\n* Apple CarPlay & Android Auto\n\nFinancing options available and trade-ins welcome! M"
     },
     {
@@ -640,7 +684,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/3596426093870873",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.84726-6/939770349_1860970215188061_7543771024521240127_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=fee228&_nc_ohc=Mie7jDlBOIYQ7kNvwGwooda&_nc_oc=Adpypzue3aGwnWm3PS2lPdBYGsZ3qC5nTDwPpPWLXew-2ViTYlfAQbwODfu02hlnXEVL10gVrukad2kR3uhNDzlS&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=74oWMc-ZK45mb7-VE7L2YA&oh=00_AQYvbIj2vcidBynqhOggJSyj1wSqTLaBoPCnroRgxc9zsA&oe=6B3AF5EF",
+      "image_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.84726-6/939770349_1860970215188061_7543771024521240127_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=fee228&_nc_ohc=Mie7jDlBOIYQ7kNvwE6qbUo&_nc_oc=Adp_2MV30E39YxvtGsZrp7P7iGv1KuNqTFIf3nv9XsPx13-rtKNBuQAMXC47ofC3M0xMNRIi1utNhKO2ybxMiVUt&_nc_zt=14&_nc_ht=scontent-lax3-2.xx&_nc_gid=nkgN1btHAlhnQlaeEycUcQ&oh=00_AQb2fC521GpxnG5UhmDi-IaZbyNfsONUl9RcD2mQg_XEjw&oe=6B3B2E2F",
       "description": "We have several locations. Please call to find out where the vehicle you are interested in is located.\n\nTenemos varias localidades. Por favor llamenos para saber donde se encuentra localizado el vehiculo que esta usted interesado.\n\nVERY WELL MAINTAINED AND CARED FOR! \n\nMUY BIEN MANTENIDO Y CUIDADO!\n\nSPECIAL DISCOUNTS FOR MILITARY, MEDICAL AND ESSENTIAL WORKERS, AND THEIR FAMILIES.\n\nSELF-EMPLOYED? GET PAID CASH? GIG WORKER? UBER OR LYFT? DOORDASH OR GRUBHUB? HARD TO PROVE INCOME? DIVORCE? REPOSSESSIONS? BANKRUPTCY? NO PROBLEM! PLEASE CALL ME I'M EDDIE [hidden information]\n\nTAMBIEN HABLO ESPANOL"
     },
     {
@@ -662,7 +706,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1173400038924040",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/938447078_122132785071315432_7480294700521203589_n.jpg?stp=c301.0.451.451a_dst-jpg_s403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=015a3b&_nc_ohc=ewwQkloUoTwQ7kNvwE3uRyK&_nc_oc=AdpESUA-tMUi9hLreEoeT_DKwCaMtYsu9qfUrBMU9pPcpXseShrnR-g0cz_U466fIwBg7UK2tlddlkc78JYIwBxM&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=PDEpI7_yCAuuzBkpdU92KA&oh=00_AQbMprwow-0LFalSgzjVdMPQUNSzB3NS15RWyCnv6r6Cmg&oe=6B3B17BC",
+      "image_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.30808-6/938447078_122132785071315432_7480294700521203589_n.jpg?stp=c301.0.451.451a_dst-jpg_s403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=015a3b&_nc_ohc=ewwQkloUoTwQ7kNvwH5A4_e&_nc_oc=Adrez-cdpU2lgU-m7kpEN-X58OLmJE-7Fm1rcgpCA7Xmj8yamDeCwrYYZOgS3-TpRx7o2zem8v6scGakYclk3EDn&_nc_zt=23&_nc_ht=scontent-lax3-2.xx&_nc_gid=8w5D_HdbuSdXS0ndflPAUA&oh=00_AQYg2db5uRkDvWC_mSE0JPcmhN2W7riaADqLdx0jMgXNIw&oe=6B3B17BC",
       "description": "Sale juego de rines R17 quedan  a mazda ford ranger mustang marquis aerostar barrenacion 5x114"
     },
     {
@@ -684,7 +728,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1553074930003272",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/982427797_1911550766511602_3016856521944375692_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=015a3b&_nc_ohc=vrG71VAZYmQQ7kNvwE5I5Nx&_nc_oc=AdqhnTrn_N7wPfjeY-S5nMs9zh9Fg_6ku8NrcakWzWH70WMQeloybNizj1U625Z5wHH1genMKg9ryDN6ka4UyBMP&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=THV2wX8UTkiH0XHd9zObIA&oh=00_AQbZI8vl_EmmsBlYd3TZdqr6VfNZIvZml6O_fZA47poojA&oe=6B3B191A",
+      "image_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.30808-6/982427797_1911550766511602_3016856521944375692_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=015a3b&_nc_ohc=vrG71VAZYmQQ7kNvwF5PF51&_nc_oc=Adrow3TjeUK1Dtlnn7LmXJdfyDi5J0Wk7uiSYfmwa36BRtY-uu_0omMP8AKZK0xnrpCwkgMJouRHxO7NPcvP1b6Y&_nc_zt=23&_nc_ht=scontent-lax3-2.xx&_nc_gid=2X92UGqqcSPahpTIEDJ3lg&oh=00_AQa2kte59ahYq8w701vFy5GY0Ch09mUV-Q46E5pj9xvyXw&oe=6B3B191A",
       "description": "2016 Mazda Miata in excellent condition. 6 speed manual. 73k miles. Registered and insured in my name. Salvage title from an accident many years ago. Has been daily driven without issue since. "
     },
     {
@@ -706,7 +750,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2152721545370083",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/981692946_1216441164242920_3854950477198232632_n.jpg?stp=c256.0.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=015a3b&_nc_ohc=ah4a_yEZyWkQ7kNvwFuSjQs&_nc_oc=AdoEYX-xG0C2jyJxB33nQyi3tqP0vHySWRVUXSWozM3GjRvWBVSuiEzEOMKRtoXTf1ociHJ7nXEkTReY6y-ytUIl&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=PDEpI7_yCAuuzBkpdU92KA&oh=00_AQaZiBC6xMFAl6KCbHuN3z2Ce9DJ414UX0ljsicztIRdpw&oe=6B3B0C73",
+      "image_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.30808-6/981692946_1216441164242920_3854950477198232632_n.jpg?stp=c256.0.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=015a3b&_nc_ohc=ah4a_yEZyWkQ7kNvwH8FJeI&_nc_oc=AdoUue6D4Ry9_D9kEkim2QfEaTjI-s4NSIRbNbKTf4b9C9wyTtmUnMhlE02nm9Za0opoN0jYuMYRXzn426q9rL2Q&_nc_zt=23&_nc_ht=scontent-lax3-1.xx&_nc_gid=8w5D_HdbuSdXS0ndflPAUA&oh=00_AQbsejmpWXRc9pUo4EVXqJcvyKmCMvRYFnVPPqmjUCqYcQ&oe=6B3B0C73",
       "description": "Mazda Mx-5 2022 \nTan solo 40 mil km \nLlantas semi nuevas runflat \nPantalla táctil con Apple car automático \nGPS  cámara de reversa \nMandos en el volante \nFaros del calaveras de led \nAire acondicionado \nBolsas de aire activas \nAsientos semi nuevos \nNingún código de falla \nNingún ruido \nExcelente manejo  \nFactura de grupo DALISA \nSeguimiento de la copia de la factura original\nTodo pagado !! \nListo Para emplacar \nÚltimo precio!!! "
     },
     {
@@ -728,7 +772,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/3786895994810364",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.84726-6/935396239_1936672641105276_6779999681066635097_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=fee228&_nc_ohc=deBQyAQYAUIQ7kNvwEnBXU2&_nc_oc=Adr6pu9xaxl76DNAwG189DKSg18AmoVhVsf-BYadP7wqqgW3jn1LSpnVaQYRtHFbqWL-teS1NAD6HfrJ9I7rg7cr&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=PDEpI7_yCAuuzBkpdU92KA&oh=00_AQaZOAbQE-ZzVnkIcwDXy1S-rcsg2c0nI3KHF6jreBfKmg&oe=6B3AF988",
+      "image_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.84726-6/935396239_1936672641105276_6779999681066635097_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=fee228&_nc_ohc=deBQyAQYAUIQ7kNvwH9AsPC&_nc_oc=Adq3mBfs1JbZpelCoWi7MQ0qAmhgr6xNW2npr-5bMfaTj93nbja4bk3xQHFlbNJbQiMU17qmr56OjrGvNwEvk0cQ&_nc_zt=14&_nc_ht=scontent-lax3-1.xx&_nc_gid=8w5D_HdbuSdXS0ndflPAUA&oh=00_AQb0VkW6qt8jG69VjcfaaIJmSLLx3bDCIXK2bw6aORKWWg&oe=6B3B31C8",
       "description": "\"🔥 ¡🚘 ESTRENA Y ROBA MIRADAS! 🚘💚                        \n                        \n🟢 SEMINUEVOS DESDE EL 10% DE ENGANCHE 💥                        \n                        \n✅ ¡SOMOS AGENCIA! 🏢 ✅ ¡COMPRA CON CONFIANZA!                        \n                        \n🙋‍♂️ CARLOS GAYTÁN | MAZDA CHURUBUSCO 💚                        \n                        \n📲 WHATSAPP: [hidden information]                        \n                        \n💚🚗 ¡TU PRÓXIMO AUTO TE ESTÁ ESPERANDO! 🔥                        \"\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t"
     },
     {
@@ -750,7 +794,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2112169876131720",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/982168004_10229237328316408_8571149651287322164_n.jpg?stp=c206.0.612.612a_dst-jpg_s403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=06bf00&_nc_ohc=U5o_Ru_WQeQQ7kNvwGYvYz_&_nc_oc=Adq8YeVDMN1wY0ZW9EQsFv6rclS6SEGtY8kZJ7woamU0GnVAHV0s9tUo1nZx0RnAR_l5MIgt7K6G1MaqThabuI7H&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=THV2wX8UTkiH0XHd9zObIA&oh=00_AQZLUVojQOrIIzPl6vhPorhbTmbEDEROZX8vqFKlL35kiA&oe=6B3AF23D",
+      "image_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.30808-6/982168004_10229237328316408_8571149651287322164_n.jpg?stp=c206.0.612.612a_dst-jpg_s403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=06bf00&_nc_ohc=U5o_Ru_WQeQQ7kNvwH_D6Kn&_nc_oc=Adr9GVO1zrn3tgrLqJ-VXSPp6HRrLY9TgndK0ACUPKBAb-gJ58Cmk_zCcQgvwx2AJSvLav3-RLuczV04oXF_SAzI&_nc_zt=23&_nc_ht=scontent-lax3-2.xx&_nc_gid=2X92UGqqcSPahpTIEDJ3lg&oh=00_AQZ0b6Uw9VAPhL-aZA7bMbzcr0dcvquwj5J51PZpjtln9w&oe=6B3B2A7D",
       "description": "Very clean\nLow miles \nSporty ride\n\nContact Matt @ 817-733-83O1"
     },
     {
@@ -772,7 +816,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1228993043133923",
-      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.84726-6/938667318_1734420744721350_1702282268668796470_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=fee228&_nc_ohc=arzosHhnuEMQ7kNvwGjh07L&_nc_oc=Adq1M5UAGljFsZ1wW9rWNCsDIvFe9lclfP1FwWhsv1G6Mpc7cMHteGkhGSNhBdsTXk84bsxf3AvixSfCxihamnln&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=w6cLbNcpwORFTjFEMP-NjQ&oh=00_AQas7EhBptlhrb7UWyaNmj9nrTLnLhUNATldUwNKHczuFA&oe=6B3B23B1",
+      "image_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.84726-6/938667318_1734420744721350_1702282268668796470_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=fee228&_nc_ohc=arzosHhnuEMQ7kNvwFcGkUC&_nc_oc=AdoDT2a-UOYUlk74Lvw9yzY2HCaSnNCFkBbrscCldaWP_xD_CK88fwNdXH9kijbblTrfp921AlwUdrLNiFGHoNvN&_nc_zt=14&_nc_ht=scontent-lax3-2.xx&_nc_gid=2tIuUCuNkEESslq49Op4AA&oh=00_AQbbIw8wSc1VQydyrUqsAsFJOFwFc8FL0Q_kUed16kXh-Q&oe=6B3B23B1",
       "description": "Mazda MX-5 2019 GT (NIV: JM1NDAD73K0309780 - Stock: 27055A - VID: 14193937) chez Garage Montplaisir. Visitez notre site web pour plus d'information.\n Découvrez cette Mazda MX-5 Miata GT 2019, une décapotable sportive reconnue pour son plaisir de conduite exceptionnel. Jamais accidentée, inspectée et certifiée, elle est propulsée par un moteur 4 cylindres 2,0 L offrant une conduite dynamique, précise et économique. Avec seulement 46 424 km, cette Miata est en excellente condition et prête à prendre la route.Son design élégant, son toit décapotable, son habitacle raffiné et ses équipements haut "
     },
     {
@@ -794,7 +838,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1125626527164706",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/981524612_41019815690997590_5027510550401984804_n.jpg?stp=c200.0.1200.1200a_dst-jpg_s403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=015a3b&_nc_ohc=kJ9aRwkHhaQQ7kNvwHvlzwU&_nc_oc=AdqDX0gAx_auySZ82usOqvsLD4DBAfufIdVD0iRpLsPMjWf5OOCtAyaPKhiHDZyPXwFSqse0q8Mm-r_7xbWzQawU&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=PDEpI7_yCAuuzBkpdU92KA&oh=00_AQbkio7GbsrPmrQ7M0D-iUlkjUxwAvp_8-Hc8ymeu0bkgg&oe=6B3B1952",
+      "image_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.30808-6/981524612_41019815690997590_5027510550401984804_n.jpg?stp=c200.0.1200.1200a_dst-jpg_s403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=015a3b&_nc_ohc=kJ9aRwkHhaQQ7kNvwHfGuh6&_nc_oc=AdpRy-BkLrHQGYPgrDbhVLABZlo9_69b_bd7M6pBAWXaJiQBhX9T48sJ3kWePYj7JgZNjoSP7p8dw0Jc055qI3UR&_nc_zt=23&_nc_ht=scontent-lax3-2.xx&_nc_gid=8w5D_HdbuSdXS0ndflPAUA&oh=00_AQbwp5x7YtsevgLm2TyW15BUGuq1hqiBWiP9glm52nyGJA&oe=6B3B1952",
       "description": "🔹SOMOS AGENCIA 🔹\n🔵GARANTÍA POR ESCRITO\n🔵REFACTURAMOS A TU NOMBRE\n🔵CONTAMOS CON FINANCIAMIENTO\n🔵 TOMAMOS TU AUTO A CUENTA\n🚗 ESTRENA HOY MISMO DESDE EL 10% DE ENGANCHE\n📲 MANDA MENSAJE Y AGENDA TU PRUEBA DE MANEJO\n\n🔍 Unidades 100% inspeccionadas y verificadas\n🛠️ Revisión mecánica completa\n\n✨ Seminuevos en excelente estado"
     },
     {
@@ -816,7 +860,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1206198811908608",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.84726-6/982029486_1971358650697254_4982960438909790594_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=fee228&_nc_ohc=P6c8OsYODHcQ7kNvwHft8PS&_nc_oc=Adq5uRklhmAlbfTY9noOhjmmVq0T6QV2JS5NrqbS9wsun-6voPSz32gis6imdlng9YoWJP-xoViSGBrmUum4Na5c&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=PDEpI7_yCAuuzBkpdU92KA&oh=00_AQb9IZrT00d63ukRCKuL2LEcwpkDap3F6jwMwE4-FhSmrA&oe=6B3B0E9F",
+      "image_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.84726-6/982029486_1971358650697254_4982960438909790594_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=fee228&_nc_ohc=93rZUwowONcQ7kNvwE87GzH&_nc_oc=Adr8JYmLMgoxhAVekZdAzKMsoiwTNeI65IMGo1RE3CJwRLnU8ybX5G13prZsgCnEqb6SIshgMfDJc2itZPWYHtNO&_nc_zt=14&_nc_ht=scontent-lax3-1.xx&_nc_gid=8w5D_HdbuSdXS0ndflPAUA&oh=00_AQbQ8kEnMa2_uOPdzFAyI7uSEp9CF_jCr0O4OlqbPJiVRQ&oe=6B3B0E9F",
       "description": "• Motor: 2.0L SKYACTIV-G (4 cilindros), 181 hp\n• Transmisión: Manual SKYACTIV-MT de 6 velocidades, tracción trasera (RWD).\n• Suspensión delantera independiente \n• Capota retráctil manual, faros LED automáticos con AFLS, DRL y limpiaparabrisas con sensor de lluvia.\n• Asientos y acabados: Biplaza con vestiduras en tela, volante, palanca y freno de mano forrados en piel.\n• Aire acondicionado automático, llave inteligente, botón de encendido, vidrios eléctricos de un solo toque y volante ajustable en altura y profundidad.\n• Pantalla y audio: Mazda Connect con pantalla a color de 7\", control HMI, A"
     },
     {
@@ -838,7 +882,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2402488380568575",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.84726-6/990057360_1118955374520748_6823869183921311305_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=fee228&_nc_ohc=GozpNjCv4_QQ7kNvwFpZhfF&_nc_oc=AdqbsDwgek4FlUHmYXN3zJDfYsnkr7oiLCZQC73oTrbmA3tLVvgvHt-NftkNmdDMjunrw8_tC6N0la826Jh_MZF9&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=-6g7ggRSD-Dad5M8J1VsWQ&oh=00_AQbcpJniWwdxWq61f2UbgjQVCI0hpPOi74H2DV6900aEaA&oe=6B3B0682",
+      "image_url": "https://scontent-lax7-1.xx.fbcdn.net/v/t39.84726-6/990057360_1118955374520748_6823869183921311305_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=fee228&_nc_ohc=GozpNjCv4_QQ7kNvwEI2St6&_nc_oc=AdpctjLPsjioKwO8u0-OfhuSisvqvgumS8OWZrcXYybL7-pCALl7WjqWNWh9Xk_FfOHtnjfjGxTUjMu0KKMjS8UL&_nc_zt=14&_nc_ht=scontent-lax7-1.xx&_nc_gid=9mRYIzwnx0wqkVqD6q_vkg&oh=00_AQZXDN5TanaTiACVmMRX_fSr14gZJfQROyhTvQ5Q6xXqZw&oe=6B3B0682",
       "description": "2016 Mazda MX-5 Miata Club.\n\nExperience the thrill of driving in this pre-owned 2016 Mazda MX-5 Miata Club with only 51,362 miles. Dressed in a stunning Soul Red Metallic exterior and featuring a sporty Black interior with red stitching, this roadster is as visually appealing as it is fun to drive. Priced at $18,540, this well-maintained vehicle offers a responsive 2.0L four-cylinder engine and rear-wheel drive for an exhilarating driving experience. Additional features include a BOSE sound system and hands-free Bluetooth capability, making every journey enjoyable.\n\nContact us for more informa"
     },
     {
@@ -860,7 +904,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1711476117016003",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/990688895_2313544335874583_8397499578761127758_n.jpg?stp=c0.295.1153.1153a_dst-jpg_s403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=015a3b&_nc_ohc=6o67a7qEwgsQ7kNvwGJejya&_nc_oc=AdpvN4l5HGRA5-TM98oXgu3CL-lvVMVuj3BP21F0b11VEUVHCRgvdenEnEKvq3Fkhc-2zYEW_XG_Atbb9mbs0aeN&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=PDEpI7_yCAuuzBkpdU92KA&oh=00_AQb7T0iCPxU44WFPAwXA4vbyP8H_lhUl8EIHLFvEuiiEyQ&oe=6B3AF079",
+      "image_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.30808-6/990688895_2313544335874583_8397499578761127758_n.jpg?stp=c0.295.1153.1153a_dst-jpg_s403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=015a3b&_nc_ohc=6o67a7qEwgsQ7kNvwFKt0YX&_nc_oc=AdpGHxyz0Z662OiQjojgb7Q8Emgf1AfxZ23vsxNwMTUSrmnJ43nRTOFO7Am8mMP7soi3jHkcCM-SQOUUh_Q31lwY&_nc_zt=23&_nc_ht=scontent-lax3-1.xx&_nc_gid=8w5D_HdbuSdXS0ndflPAUA&oh=00_AQbDuLeQGwfelznExpc-dDqrXTBLsVDC_EjayTcv-jvecQ&oe=6B3B28B9",
       "description": "⚜️⚜️MAZDA CX5 2016 ⚜️⚜️\namericana 🇺🇲 afiliada ala UDC\nCircula sin problemas \nAsientos en tela ,interiores cuidados \nEstéreo de pantalla,camara de reversa \nMandos al Volante,  A/C enfriando bien \n4 cilindros Muy económica en Gasolina \nMotor y transmission sinproblemas \nAprueba de cualquier mecánico 👌\nSus cuatro Llantas buenas \nSuspensión masisa buen manejo \nLa tengo y muestro solo en morelia \nPrecio atratar negociable NO CAMBIOS \n"
     },
     {
@@ -882,7 +926,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1855003428882170",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.84726-6/938279968_1215362278076258_10732401324770612_n.jpg?stp=c0.157.403.403a_dst-jpg_p403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=fee228&_nc_ohc=ObEuszDxvKUQ7kNvwFDJ2-O&_nc_oc=Adpd6mQvUYo1sd9DQASJYCUCKYX8rg2awsJyrVJXFwI0wXv-KqQkRumJ5RjBuxKGougLHN8KG4Z5M2kbIhqf4Son&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=sg2QJFKgFbWmX22L6fpUQw&oh=00_AQbz-b2JaM1PLMcryTa69V-bP99mJ5LNJ8sk9ZwRXV8Yfw&oe=6B3B0EEB",
+      "image_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.84726-6/938279968_1215362278076258_10732401324770612_n.jpg?stp=c0.157.403.403a_dst-jpg_p403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=fee228&_nc_ohc=ObEuszDxvKUQ7kNvwFQTKsO&_nc_oc=AdrFx-2E7KSE00tV97HvsU6ptFoiHe710UAobdMLeuvKIRCCeTkhreRdJoIVGM7y5Xkqm3S7Ye16LgTMKInvAIoT&_nc_zt=14&_nc_ht=scontent-lax3-2.xx&_nc_gid=X5DU9sqMVJL0ymhiwCQFYA&oh=00_AQazsmkV__2gKI0iRy8xhwvK0cCiR0-ij95sntGxBZ0dZQ&oe=6B3B0EEB",
       "description": "Je me sépare de ma ND-RF de 2020. Moteur 1500cc, 132 cv boîte mécanique. Elle a 57800kms (peu évolutif).Elle est en excellent état tant sur le plan cosmétique que mécanique, aucune bosse. Jantes intactes. Il s’agit d’une seconde main achetée en juin 2026, via un mandataire qui est allé la chercher pour nous en Allemagne. C.T. ok pneus a 50% d’usure, entretien toujours fait chez Mazda (carnet d’entretien et factures), aucune trace de corrosion (véhicule dormant dans un garage. Modèle rare, couleur eternal blue avec intérieur cuir beige. Véhicule non fumeur. Je ne suis pas pressé et n’ai aucune "
     },
     {
@@ -904,7 +948,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1928629554981494",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.30808-6/984174267_10163596504551161_1799824759528805808_n.jpg?stp=c0.103.1320.1320a_dst-jpg_s403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=015a3b&_nc_ohc=rMnlo3Vp_64Q7kNvwH1uFcS&_nc_oc=Adp7XOyhfVxletQz7z5B5TEIQ12CAhnECs43df_IXpVfOtLv2lTjWYJknxvTo29w4_iY7eMNnLBLJdrB8A4Mam2m&_nc_zt=23&_nc_ht=scontent-iad6-1.xx&_nc_gid=PDEpI7_yCAuuzBkpdU92KA&oh=00_AQa0zE-cYFp9pKp67DrrbGa4sIjZe8aXym6zx6cRQU9Hbw&oe=6B3B026B",
+      "image_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.30808-6/984174267_10163596504551161_1799824759528805808_n.jpg?stp=c0.103.1320.1320a_dst-jpg_s403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=015a3b&_nc_ohc=rMnlo3Vp_64Q7kNvwHFpeZh&_nc_oc=AdpEL1VOi1Upszq2WONH-q5uQO0VrHjU6c8r5pcU-aCbUJseC7PHah9yjUtSP1a53yWLpVELp2MHhLf_jhQSU5YL&_nc_zt=23&_nc_ht=scontent-lax3-1.xx&_nc_gid=8w5D_HdbuSdXS0ndflPAUA&oh=00_AQZJHmHdpydJsTVfFUKKw4EryvSPg2RJmmlb1gGho_plhA&oe=6B3B026B",
       "description": "Estrena el icónico Mazda MX-5 i Grand Touring TA 2027, el roadster que combina la emoción de un deportivo ligero de tracción trasera con la comodidad de un techo rígido retráctil eléctrico y transmisión automática."
     },
     {
@@ -926,7 +970,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1815816319510380",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.84726-6/984461101_1145126071685837_6940955280765439642_n.jpg?stp=c156.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=fee228&_nc_ohc=4lhpfbG8ISIQ7kNvwHvz-aV&_nc_oc=AdqroVstMdZ1fR7y8slInx_iGVH18GxvdfDZVeqQSQUJ2UCt7fSZKfTbYqN0ag8TvS8Ang8qEtLsXmx82ygoBFgv&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=PDEpI7_yCAuuzBkpdU92KA&oh=00_AQYUvLHCEkG6kNfNlrQecZaIGWnibcEwOKi4p99ZNTq__Q&oe=6B3B0CBC",
+      "image_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.84726-6/984461101_1145126071685837_6940955280765439642_n.jpg?stp=c156.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=fee228&_nc_ohc=4lhpfbG8ISIQ7kNvwEUDJ4c&_nc_oc=Adq_yCIV4WaWhe8dxAbtiPwijXJjpEBhtxqRnm7-i30f4al7NmyI3nMAVJL0PD2VW_saMl73p5MHDDpnXVGipKO_&_nc_zt=14&_nc_ht=scontent-lax3-2.xx&_nc_gid=8w5D_HdbuSdXS0ndflPAUA&oh=00_AQaPxefU0WL8ywZfBitDLGx3Vb9q5qXbKJP607KhhF7CKQ&oe=6B3B0CBC",
       "description": "MAZDA MX-5 AÑO 2021, EDICION ESPECIAL 100 AÑOS, CONVERTIBLE TOLDO DURO RETRACTIL ELECTRICO, FACTURA ORIGINAL DE AGENCIA MAZDA,  AUTOMATICO, ASIENTOS EN PIEL GRABADOS DE EDICION, GPS, LUZ DE LED, RINES 17 PULGADAS EDICION 100 AÑOS CON LAS 4 LLANTAS NUEVAS,  PINTURA ORIGINAL NUNCA REPARADO CERO RAYONES, INTERIOR SIN DETALLES, MANUALES COMPLETOS, 77,000 KMS REALES CUALQUIER REVICION EN AGENCIA, DOCUMENTACION COMPLETA,  ACEPTO CAMBIO, $353,000.oo  PESOS. INF [hidden information] UBICADO EN AV. AGUASCALIENTES SUR # 306 (2 ANILLO) ESQUNA CON CALLE PROLONGACION CRISTOBAL COLON, FRACCIONAMIENTO JARDIN"
     },
     {
@@ -948,30 +992,8 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1515188040714547",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/981658182_29512760358351043_4586109834490688386_n.jpg?stp=c200.0.1200.1200a_dst-jpg_s403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=015a3b&_nc_ohc=ucqflZ-SUL8Q7kNvwEdu3VA&_nc_oc=AdqYs0XRxmG2I9O_LRLKngbVv3BLGMkZqIZHWlDlaxZFiilXN-EnjQzhTp6ze-vyVp2VfohnTeB5uGCyoQ5n3M0y&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=PDEpI7_yCAuuzBkpdU92KA&oh=00_AQY3lh23CkeQgrs8li4IfecVR9Z5dVF72WqHIV3jqoZ30Q&oe=6B3B0511",
+      "image_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.30808-6/981658182_29512760358351043_4586109834490688386_n.jpg?stp=c200.0.1200.1200a_dst-jpg_s403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=015a3b&_nc_ohc=ucqflZ-SUL8Q7kNvwH4pL8H&_nc_oc=AdqubVY6mgiGZwTXcQJW_JsKoep-HJBMPSX4vHLsDFecDGzdJN0KyGrn_crCNGEsNLHlLCPy8CPZttHpO53_Db7P&_nc_zt=23&_nc_ht=scontent-lax3-1.xx&_nc_gid=8w5D_HdbuSdXS0ndflPAUA&oh=00_AQZ4HHfra-7Jdo4DaabxP3iPkjbk5eo1f6tiast0zmvx8Q&oe=6B3B0511",
       "description": "🇲🇽🇯🇵 Somos Agencia Mazda💮\n🚘🚗🥇Seminuevos🥇🚙🛻\n\nMazda MX-5 2024\n\nVersión:  Sport / Manual \n\nColor Rojo / Interior Negro \n\n12,715Km  \n\n•Tomamos tu auto a cuenta \n•Pago de contado o\n•Crédito bancario y financieras \n•Entregas inmediatas (mismos día máximo al siguiente día) \n•Garantia por escrito. \n•Compra segura 🔏💵🤝\n\nAlonso Márquez de Mazda Seminuevos a sus órdenes."
-    },
-    {
-      "id": "1578518784096770",
-      "category": "mk4-cars",
-      "title": "2024 Mazda MX-5",
-      "price_gbp": 16477.65,
-      "price_text": "MX$417,000",
-      "currency": "MXN",
-      "price_original": 417000.0,
-      "region": "Mexico",
-      "location": "Iztacalco, CDMX",
-      "distance": "8,600 km",
-      "condition": "Used",
-      "year": 2024,
-      "mileage": "12K km",
-      "transmission": "manual",
-      "listed_at": "2026-12-29T16:28:48.000Z",
-      "first_seen_at": "2026-12-30T12:48:07Z",
-      "status": "Available",
-      "url": "https://www.facebook.com/marketplace/item/1578518784096770",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/989410522_30737756499147296_3405692010295884443_n.jpg?stp=c200.0.1200.1200a_dst-jpg_s403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=015a3b&_nc_ohc=Y-CNdcjoHNEQ7kNvwE5fLJo&_nc_oc=AdrGKrZmA6VklxXjaNKkRg8UxdzHfoUSprpbvBBT7i32dM-8uvkW2TvAl_tHqgTyA89MfAB24sQHKZyBxWAuN5Qc&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=PDEpI7_yCAuuzBkpdU92KA&oh=00_AQa9xkcNvcoHwEoCC4oNzGJQjYkcpDMB820u77PjD_BK4A&oe=6B3B117B",
-      "description": "🥇SOMOS AGENCIA🥇\n\n🟢DAMOS GARANTIA\n🟢REFACTURAMOS A TU NOMBRE\n🟢CONTAMOS CON FINANCIAMIENTO \n\n🚘TOMAMOS AUTOS A CUENTA\n⚠️NO TE ARRIESGUES⚠️\n⏰️APARTALO QUE NO TE LO GANEN\n💎SOMOS TU MEJOR OPCIÓN \n\n📜TENEMOS UN AMPLIO INVENTARIO\n\n📲MANDAME MENSAJE Y ESTRENA YA"
     },
     {
       "id": "1720264599750189",
@@ -992,7 +1014,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1720264599750189",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.84726-6/981277817_1692756642646231_828553314907425766_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=fee228&_nc_ohc=2e10BolHYRIQ7kNvwFyJsgq&_nc_oc=AdpDzulTXl_8_3K5ZwztemOJz0kNQy-jaZEnL5fLVMZbuzZAAbygLW7OQk95K29kU-u1baNglqWcSWs5oqWJdJ8L&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=hpFTEoNd5VES6RaNb9F0Gg&oh=00_AQZHAHFbGQmf0is8yeEMhkw5xIMmmFXACQrLN9irdXnNcw&oe=6B3B158F",
+      "image_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.84726-6/981277817_1692756642646231_828553314907425766_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=fee228&_nc_ohc=2e10BolHYRIQ7kNvwE5whwe&_nc_oc=Adpjf2sYdnxEBXJOypBkMIXTnOQMOBc4Frr_DQRmji93cFODeHog-XL-8VAfKSa5ySY3mYfnHCt-0Q3xsGGltH1w&_nc_zt=14&_nc_ht=scontent-lax3-1.xx&_nc_gid=QpNd53LeNiGTe97A2pAGbw&oh=00_AQbCBZTjM8ddJyI5kEkDv291qre0MNctUQGXhJtM75KPAA&oe=6B3B158F",
       "description": "Vendo Mazda MX-5 ND 1.5 Skyactiv-G 131 CV allestimento Exceed, immatricolata nel 2017, colore Soul Red metallizzato, cambio manuale e capote in tela.\n\n117.000 km – Secondo proprietario.\n\nAcquistata a 97.000 km, regolarmente mantenuta e completamente originale, senza modifiche meccaniche o estetiche.\n\nLa vettura è in ottime condizioni meccaniche e funziona perfettamente.\n\nStorico dei tagliandi verificabile presso la rete ufficiale Mazda, ad eccezione degli ultimi due, effettuati personalmente.\n\nEsteticamente presenta normali segni di utilizzo compatibili con l'età e il chilometraggio, tra cui p"
     },
     {
@@ -1014,7 +1036,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1706765717913215",
-      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.84726-6/982236933_1159772560285677_2672259387217615043_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=111&ccb=1-7&_nc_sid=fee228&_nc_ohc=OkeCF47BYuEQ7kNvwFwIfKE&_nc_oc=AdoEmt89ftN413EwqAMag97sREBnLsCWAnYLc-Xie_kU1FiCxboKEUzQex7RiL5SmHUtKzqWEyW3SH8bBUA1U2EK&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=-6g7ggRSD-Dad5M8J1VsWQ&oh=00_AQY5QtHKYTa-4DkYQczsGiNTt2-GbuqieHnvSrH7JMjJaQ&oe=6B3B0BB8",
+      "image_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.84726-6/982236933_1159772560285677_2672259387217615043_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=111&ccb=1-7&_nc_sid=fee228&_nc_ohc=OkeCF47BYuEQ7kNvwFwqtWK&_nc_oc=AdpDAfWoYKi2Lbamcnvp_M8qCkvHVPQLf5j08wX9HejJiISZTELo09NqNJHa5UZ52sEE-otGSPVn-t5KtjMzzcUU&_nc_zt=14&_nc_ht=scontent-lax3-2.xx&_nc_gid=9mRYIzwnx0wqkVqD6q_vkg&oh=00_AQYh4doksqGomK7t0rrUglELbuGIQOqZvDLrcik8eCTh2A&oe=6B3B0BB8",
       "description": "2024 Mazda MX-5 Miata RF Grand Touring with 26,136 miles for $29,922. This stunning gray convertible features a sleek black leather interior and rear-wheel drive with a 2.0L 4-cylinder engine, paired with an automatic transmission. It comes with a clean Carfax for your peace of mind.\n\n**What stands out**  \n- Bluetooth connectivity  \n- Heated seats for ultimate comfort  \n- Keyless entry for convenience  \n- Alloy wheels that enhance its sporty look  \n- Rearview camera to assist in parking  \n\nFor sale by dealer,  \nMessage me for more details.  \n[hidden information]\nStock Number: R0600899STK"
     },
     {
@@ -1036,7 +1058,7 @@
       "first_seen_at": "2026-12-29T15:05:09Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1164501892961443",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/982479111_1152841707572963_8263127716273098791_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=015a3b&_nc_ohc=Hn5PLllp4zEQ7kNvwHuiBdF&_nc_oc=AdqQDqX7-olQKl8i-yQ-MB4wX7gFYXrjZdRYui2-oTeQ_adDGzTGpICcLB9tyo6LI-EzqcHiARW6s1NrD6QmXuUl&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=JHXjh9LjMX_9HIvO_kUE9w&oh=00_AQaHP-lMQBVbEjpTdCYFPBUs68A-YWkkxZ7vS6XG40Bimw&oe=6B3AEE86",
+      "image_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.30808-6/982479111_1152841707572963_8263127716273098791_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=015a3b&_nc_ohc=Hn5PLllp4zEQ7kNvwEkmmhP&_nc_oc=AdqT1qwXTMI_v_fOY_OjM4YPUuwV1Z7hMQ-DM3XAFn21sXD13CecCCqHjvfMoK4izGSLhzMke9uTaw4pVB43sRDg&_nc_zt=23&_nc_ht=scontent-lax3-1.xx&_nc_gid=J75lHgoRd8Ot3mvwI_Zr3A&oh=00_AQaxFheKRuAjvx2WsY2s9x6fEUra2feFECFFWzxxcsyuyQ&oe=6B3B26C6",
       "description": "2015 Mazda MX-5 1.5 Petrol – 57,900 Miles Excellent Condition\n\nA beautiful 2015 Mazda MX-5 1.5 petrol with just 57,900 miles. The car is in excellent condition and has been garage kept, so it has been very well looked after.\n\nKey details:\n\n* 2015\n* 1.5L Petrol\n* 57,900 miles\n* Manual\n* Category S\n* Full Service History\n* 2 previous owners\n* 2 keys\n* Garage stored\n* Everything works exactly as it should\n* Drives beautifully\n* Excellent mechanical and cosmetic condition\n\nThe car sustained minor rear-end damage in the past and has been professionally repaired. We have photos and a video of the ca"
     },
     {
@@ -1058,7 +1080,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1878366363198861",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.84726-6/939742105_2859197137808140_8673699823462558274_n.jpg?stp=c71.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=fee228&_nc_ohc=3R5toBCDOoAQ7kNvwFaocC9&_nc_oc=AdqTf0-VGckbN6K3UeSRUiQ6F8PV-YsBI5kfmpoBlM_VzGnyM4l5Ez994nYafs0QwO58amfBUcrtKqJDkyRO5AtF&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=w6cLbNcpwORFTjFEMP-NjQ&oh=00_AQYnUM2PYLeX0lOnZPo0nbMqJEX6kZpQAZIkT504Ub8LpA&oe=6B3AF35C",
+      "image_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.84726-6/939742105_2859197137808140_8673699823462558274_n.jpg?stp=c71.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=fee228&_nc_ohc=3R5toBCDOoAQ7kNvwHvl5fb&_nc_oc=AdoiCzRh5N9ZpQiyvMfQ36jq_W8KVxXvLXn83o8IbDYFAI6dBMiotaDaWh1OtyFWlvvcLYJX8JALNGrMI_0ZHTnt&_nc_zt=14&_nc_ht=scontent-lax3-2.xx&_nc_gid=2tIuUCuNkEESslq49Op4AA&oh=00_AQb7YQ5XdMa-gCxMjnOIXjbo7ymIjP9uZs4Ge4VJGVpqkA&oe=6B3B2B9C",
       "description": "2020 Mazda Mx-5 \nGarniture: 100th Anniversary Edition \nÉtat du véhicule: GOOD \nOdomètre: 4135 \nCouleur extérieure: Blanc neige nacré \nCouleur intérieure: Noir avec piqûres noires \nNombre de portes: 2 \nNombre de passagers: 2 \nTransmission:  Automatique \nTraction: RWD \nType de carburant:  Essence \n\n \n**OUVERT LE SAMEDI** |Voiture jamais accidentée, aucune réclamation d'assurance!Carfax disponible!\nVoiture inspectée par un technicien certifié Honda\nLallier Honda Pointes-Aux-Trembles, la référence Honda dans l’est de Montréal. Nos Prix sont imbattables et nos voitures inspectées minutieusement. L’"
     },
     {
@@ -1080,7 +1102,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1172116385611953",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.84726-6/980766411_1197969896040230_4498988977643098251_n.jpg?stp=c71.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=fee228&_nc_ohc=vbRiu-cQYuAQ7kNvwH3HtU0&_nc_oc=Adp9cvTRz8SloPWJdRFjwU_v-aXIRv9eSLfwGVhyew-mwF-hYog5T7tMeVOCXoXKcn-g3gCgTQ2gBvoU_jURwhed&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=w6cLbNcpwORFTjFEMP-NjQ&oh=00_AQZfS_beYULxoHyVTd-qY41ZFLYB_huNmc3WaJTFqufQJg&oe=6B3B23E2",
+      "image_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.84726-6/980766411_1197969896040230_4498988977643098251_n.jpg?stp=c71.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=fee228&_nc_ohc=vbRiu-cQYuAQ7kNvwErthB_&_nc_oc=Adp-zKnL9DQIAt-qUzD7eoaBOTznzTrYxFtYlFUe5HhDf9heGEa6ddncKJtgtr-M6YClF9fXdpGp9mNP2-hR-irC&_nc_zt=14&_nc_ht=scontent-lax3-1.xx&_nc_gid=2tIuUCuNkEESslq49Op4AA&oh=00_AQbSgBZjdeyahmwXiAXKj6ntgYDT8ibRYWA70DsOx-cBVA&oe=6B3B23E2",
       "description": "2020 Mazda Mx-5 \nGarniture: 100th Anniversary Edition \nÉtat du véhicule: GOOD \nOdomètre: 4135 \nCouleur extérieure: Blanc neige nacré \nCouleur intérieure: Noir avec piqûres noires \nNombre de portes: 2 \nNombre de passagers: 2 \nTransmission:  Automatique \nTraction: RWD \nType de carburant:  Essence \n\n \n**OUVERT LE SAMEDI** |Voiture jamais accidentée, aucune réclamation d'assurance!Carfax disponible!\nVoiture inspectée par un technicien certifié Honda\nLallier Honda Pointes-Aux-Trembles, la référence Honda dans l’est de Montréal. Nos Prix sont imbattables et nos voitures inspectées minutieusement. L’"
     },
     {
@@ -1102,7 +1124,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/30306792032261663",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.84726-6/985505552_3814830005347781_8361212272478268440_n.jpg?stp=c0.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=fee228&_nc_ohc=CfeLRrnAjMQQ7kNvwG7yiY1&_nc_oc=AdrFZ1HkRrjDGRcs0QYJ-MNSUj6dA7vIXjM78qch915Amm-IITWkFmoPK10hUxFqthCP80J0dNinrBXo1NwPdVEm&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=THV2wX8UTkiH0XHd9zObIA&oh=00_AQYosVwrG094OBdt8naa9dwbwF6nrL498hqHV9-1nX8tGA&oe=6B3B02BA",
+      "image_url": "https://scontent-lax7-1.xx.fbcdn.net/v/t39.84726-6/985505552_3814830005347781_8361212272478268440_n.jpg?stp=c0.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=fee228&_nc_ohc=CfeLRrnAjMQQ7kNvwEUUmy0&_nc_oc=AdpN1z1zrT_rF1kehscj8qm21alAVbiPeenspK-KpPIkRAHBUKh8GVxTDtVUJNlxIh9Pe6CN5NEznHbZEALdodhy&_nc_zt=14&_nc_ht=scontent-lax7-1.xx&_nc_gid=2X92UGqqcSPahpTIEDJ3lg&oh=00_AQaX-CdteJ9j30zV8Hw_iPOxPDH8akMSpUlMn2EEGsqxhw&oe=6B3B02BA",
       "description": "2025 Mazda MX-5 Miata RF Grand Touring 2.0L, Automatic, Power Top, Heated Seats, Leather Seats, Power Windows & Locks, Hands Free, Steering Controls, Rear Camera, 1-Owner, 29,599 Miles, Factory Warranty, $26,900"
     },
     {
@@ -1124,7 +1146,7 @@
       "first_seen_at": "2026-12-29T15:05:09Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1159564606974395",
-      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.30808-6/988944207_1152707050919762_4963577760938285082_n.jpg?stp=c448.0.1153.1153a_dst-jpg_s403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=015a3b&_nc_ohc=H86h9LoUaYwQ7kNvwFBaSHo&_nc_oc=AdowWAn9Pn0evIeAhZe42WMF-9WYCAV5vQeMHPu0XRiobw6iMZS8oMEiqAwTdVmVlxCdiO3cKMrGwpVm_HmqN0dL&_nc_zt=23&_nc_ht=scontent-iad3-2.xx&_nc_gid=JHXjh9LjMX_9HIvO_kUE9w&oh=00_AQbqBlVKrvxMfiUyaQxTL-zE0vRT9lSIYVPGV3nYeioOZg&oe=6B3B145E",
+      "image_url": "https://scontent-lax7-1.xx.fbcdn.net/v/t39.30808-6/988944207_1152707050919762_4963577760938285082_n.jpg?stp=c448.0.1153.1153a_dst-jpg_s403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=015a3b&_nc_ohc=H86h9LoUaYwQ7kNvwG4WXVB&_nc_oc=Adqklj3-7VlKuarLl9keOnKRrbwLSeWc0yFQeAA_p_61H9c8kyhzh5Jw67KGSFhOHvUgRJ37-8b1dh8SrvTle7bH&_nc_zt=23&_nc_ht=scontent-lax7-1.xx&_nc_gid=J75lHgoRd8Ot3mvwI_Zr3A&oh=00_AQbjBrvHMFLfW8Ja3jX3Caju-D3gAMBZeZWgdKzcfmdjhQ&oe=6B3B145E",
       "description": "2018 Mazda MX-5 RF 2.0 Petrol | 48,797 Miles | Cat S | Leather Interior | Excellent Condition\n\nDescription:\nFor sale is our 2018 Mazda MX-5 RF 2.0 petrol with 48,797 miles.\n\nThe car is in excellent condition and drives very well. There are no known mechanical issues at present and everything is working as it should.\n\nKey details:\n\n* 2018 Mazda MX-5 RF\n* 2.0 petrol engine\n* 48,797 miles\n* Hardtop / retractable roof\n* Leather interior\n* Category S\n* Excellent condition\n* No current mechanical problems\n* Clean and tidy inside and out\n\nThe car has been repaired properly following its previous Cate"
     },
     {
@@ -1146,7 +1168,7 @@
       "first_seen_at": "2026-12-29T15:05:09Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1757279462404051",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/982582145_29625459643730349_8514193848297183321_n.jpg?stp=c186.0.649.649a_dst-jpg_s403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=015a3b&_nc_ohc=FYvNB_S8B_kQ7kNvwGb1kXj&_nc_oc=AdrFIpliC8Jre_-oitR-ij2bEwNl2LBWpMaojVOFZUuOYDbOVQamlj8x-GFrTCiIrD4RHsEroGIyDxF4GrFt07B1&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=JHXjh9LjMX_9HIvO_kUE9w&oh=00_AQbp0rCcFCGR1fYRRAp9da1E0JX2mVfX-aJXwkj3FKRZfw&oe=6B3B0B0E",
+      "image_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.30808-6/982582145_29625459643730349_8514193848297183321_n.jpg?stp=c186.0.649.649a_dst-jpg_s403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=015a3b&_nc_ohc=FYvNB_S8B_kQ7kNvwHKInSZ&_nc_oc=AdrURKGGyf0jmfgLpVAcE0zNBLKN6-WJ9UyGKLS-98bQFuiiGdbq8tquOLjKR2cy_Vt2bQASsTnwl4B__gSPBp6X&_nc_zt=23&_nc_ht=scontent-lax3-1.xx&_nc_gid=J75lHgoRd8Ot3mvwI_Zr3A&oh=00_AQb8H37AELPIoDQQqu0Dm208vWF7bdephkEfNShEjlS4uQ&oe=6B3B0B0E",
       "description": "£10995- 2017 MX-5 Artic Edition 1.5 with 54,700 miles. Full service history from new with a new mot booked, next due Jan 2028!\nReg No DE17CVH. WCruise control + speed limiter, Integrated bluetooth with steering wheel mounted controls, Satellite navigation system, Trip computer, Body colour bumpers, Mica paint, Black leather trim with red stitching, 16 inch alloy wheels, Tyre puncture repair kit, 6 speakers, Auxiliary input socket, DAB Digital radio, MP3 compatible radio/single CD player, USB/iPod connection, Front centre armrest, Front head restraints, 3 point ELR front seatbelts with pretensi"
     },
     {
@@ -1168,7 +1190,7 @@
       "first_seen_at": "2026-12-29T15:05:09Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2167812927215131",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/991169733_4393729937596815_6926004629563080868_n.jpg?stp=c256.0.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=015a3b&_nc_ohc=kV8bI3xFGHYQ7kNvwFEiLqZ&_nc_oc=AdqaHUcbn59XDGlF9vM6cPLY2hmwjGDyjA-CFA3IGTitXihi_O1_Sebwb9zVClsvbtKOwRMdYlXkncDFKLJ6C8eo&_nc_zt=23&_nc_ht=scontent-iad3-1.xx&_nc_gid=JHXjh9LjMX_9HIvO_kUE9w&oh=00_AQYB1Zxvo3fZYznsD332bH8TVF-_AOULMedN49yzivLBYA&oe=6B3B012E",
+      "image_url": "https://scontent-lax7-1.xx.fbcdn.net/v/t39.30808-6/991169733_4393729937596815_6926004629563080868_n.jpg?stp=c256.0.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=015a3b&_nc_ohc=kV8bI3xFGHYQ7kNvwH1im1-&_nc_oc=AdoWJuoiZzyNi9X7XN6tsFUFAgg5xemz_RCl_VLvtScpzbJi7kA7RFY9kKrHW1CQisbNFaAvjXx9ettX_zPYTlND&_nc_zt=23&_nc_ht=scontent-lax7-1.xx&_nc_gid=J75lHgoRd8Ot3mvwI_Zr3A&oh=00_AQYEuLqdHdXPyzbkQyrF7I8z1dHFNouUATsL_csGC9lnfA&oe=6B3B012E",
       "description": "This Limited Edition Recaro Spec Mazda Mx-5 delivers an engaging driving experience, powered by a punchy petrol engine paired with a sharp manual transmission. Its sport suspension, featuring Bilstein dampers and a limited-slip differential, ensures precise handling and confidence on the road, while the lightweight construction guarantees an agile and responsive performance.\nThe exterior displays a sleek and aggressive profile, enhanced by aerodynamic styling elements and signature alloy wheels. Its convertible design and refined aesthetic give it a distinctive and sporty presence on the road."
     },
     {
@@ -1190,7 +1212,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2690049241419545",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.84726-6/981973818_1496200072719805_6656630148074290011_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=fee228&_nc_ohc=dbx6L4uIovIQ7kNvwHrxk4Q&_nc_oc=Adr7MhTn0CvhrwI4pq7qgxfllzAjaVlunFssins5mFBKzZJEyfRG9MP-IiD1CowXXRSCqkrZXHWneMnDXXsew1Y5&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=74oWMc-ZK45mb7-VE7L2YA&oh=00_AQZVyNwbymoVzB8JDnr-HxwlAxDmyeYoe-UW3OK4aHQIoQ&oe=6B3B0E47",
+      "image_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.84726-6/981973818_1496200072719805_6656630148074290011_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=fee228&_nc_ohc=dbx6L4uIovIQ7kNvwHCp5lb&_nc_oc=AdqdvRTGoxd8qc-TbmtruV6nlptu3VyZ_UsqmqIAUo8C0HpP3GAkz4d5gJ4JfmnPWYX8vmKRlAaUdSFm1gO9qStG&_nc_zt=14&_nc_ht=scontent-lax3-1.xx&_nc_gid=nkgN1btHAlhnQlaeEycUcQ&oh=00_AQa-hpPKZlossJ9w1jjZH37QQECETsmXwSUXbjXYs8Xmow&oe=6B3B0E47",
       "description": "Get ready to experience the thrill of driving this stunning 2025 Mazda MX-5 Miata RF Grand Touring! \n\n✅ Multipoint Inspection Performed  \n✅ Financing Available  \n✅ ITINS, First Buyers Welcome  \n✅ Trades Welcome  \n✅ Fees Included in Total Price  \n- Doc Fee: $85  \n- Electronic Filing Fee: $37  \n- Smog Fee: $45  \n\nSales tax and applicable DMV/government fees are additional. Please contact us for vehicle details and availability.\n\n#2025 #Mazda #MX5Miata \n\n📍Message me here for more information or to schedule a test drive! Hablo Español."
     },
     {
@@ -1212,7 +1234,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2079235882773910",
-      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.84726-6/944842156_4185850975052306_2003368805867646867_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=fee228&_nc_ohc=p2zgjvHLHrwQ7kNvwGC7GvP&_nc_oc=AdprE-FTSuBEIDit2QgJc92m0qBsKt7WEQZByybZM-z-1dthbnLN4UktSwyQl7UPOcS6AMIHQahaErdc9iSkZNua&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=TnRb3CaG6dWKCFsvHH0ngw&oh=00_AQbuccHFpxi4UNVEcfcnYxvCqU8A0ubR49RRwdAs5BT4kg&oe=6B3B22EA",
+      "image_url": "https://scontent-lax7-1.xx.fbcdn.net/v/t39.84726-6/944842156_4185850975052306_2003368805867646867_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=fee228&_nc_ohc=p2zgjvHLHrwQ7kNvwFYxclW&_nc_oc=AdqjO9g67dAvR3cxWuvGR8NmBPYEUN6oQ3Pc2O5FZLwZLanbdCZX7ItVBuFP5hGjd3001qC-1OiHOEwpAJGTebu4&_nc_zt=14&_nc_ht=scontent-lax7-1.xx&_nc_gid=3vZI_Mn-Lqn7ZlIAIy4niw&oh=00_AQaRFAaO_LMF0jzo15By-FQGIx1MV8aebh1679a8dQxdCA&oe=6B3B22EA",
       "description": "🔥2017 MAZDA MX5 ROADSTER S (LEATHER)🔥\n行貨/水貨:  日本進口\n座位(包括司機): 2座\n容積/功率: 1,496c.c\n傳動: MT\n出廠年份: 2017\n首次登記年份: 2025\n\n簡評\n1.5L直列四缸P5-VPR引擎\n6速手排波箱\n前置引擎\n後輪驅動\n131匹\n\n0字牌簿\n48,xxxKM\nGREY (灰色)\nKEYLESS\n真皮連紅線座椅\nBOSE  頭枕喇叭\nApple CarPlay\n7吋輕觸式屏幕 \n軟頂手動開篷\n原廠後泊鏡頭\n17吋 WORK 車鈴\n原廠皮軑環\nBOSE 音響\nLED頭燈\n越線提示\n盲點感應\n恆溫冷氣\n防打滑\n電暖凳\n牌費至2027年11月\n\nPRIVATE CORNER AUTOMOTIVE LIMITED\n\n📍營業地址\n香港新界西貢翠塘路1A號 DOCK 1A壹同 2樓 2D鋪\nSHOP 2D, 2/F, DOCK 1A, NO.1A CHUI TONG ROAD, SAI KUNG, N.T, HONG KONG\n\n⏰營業時間\nMON-SUN 11:00-20:00\n\n🚗專營：\n汽車買賣、銀行按揭轉介、銀行贖會、汽車保險報價 及 代辦各項運輸署文件\n\n💵付款方式：\n現金 / 銀行轉帳 / 轉數快FPS / 信用卡\n\n📌購買信心保證\n如交付訂金後經任何 第三方具公信力之驗車公司 或 公正行 判斷為 有結構性"
     },
     {
@@ -1234,7 +1256,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1110436548664408",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.84726-6/936171275_1846040013396038_2485697956278851860_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=fee228&_nc_ohc=6HibZCJHQ1gQ7kNvwFZE_ZU&_nc_oc=AdpHhBdB3nEtlAbvb6YavBlcj8rqXUyc_Sj-AA4_T6kBDkRCZeY9nQ3jd97qRmeV6igOIVdvs-m898TdDZzEWA4W&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=TnRb3CaG6dWKCFsvHH0ngw&oh=00_AQb_0R3i5AF4zYFlQxlHFeuR1qtV_dHkP9AAC3EMKgOGUA&oe=6B3B2281",
+      "image_url": "https://scontent-lax7-1.xx.fbcdn.net/v/t39.84726-6/936171275_1846040013396038_2485697956278851860_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=fee228&_nc_ohc=6HibZCJHQ1gQ7kNvwEDQFgG&_nc_oc=Ado2GDMDTgG0WATbfCbu_HBGyEPa40IoOZQtlBO3blN-mMuKMslxwqXXplBCHOsCw-tk7fRyRE62n6axMApf5uwP&_nc_zt=14&_nc_ht=scontent-lax7-1.xx&_nc_gid=3vZI_Mn-Lqn7ZlIAIy4niw&oh=00_AQYQR66MPvCwbqBEYT8hBZXB7nwE0d5MeBuKfayktm3e5w&oe=6B3B2281",
       "description": "2024 MAZDA MX5 ROADSTER S SPECIAL PACKAGE \n\n出廠年份：2024\n傳動系統：6速手動波箱\n車身顔色 :  灰白\n汽缸容量：1496cc\n最大馬力：133匹\n\n極罕有6分車齊分紙 ✅\n全原裝 堅咪只行9xxxKM✅\n末出牌 保證全新質素 ✅\n價錢已包所有稅金及雜費 ✅\nND3版本✅\n全原裝油 ✅\n原裝ND3 DSC-TRACK 賽道模式 ✅\nND3 新智慧LED頭燈 ✅\nND3 原裝新尾燈 ✅\nApple CarPlay 8.8 吋中央顯示屏 ✅\n二次碰撞迴避系統 ✅\n電子助力轉向EPS ✅\n原廠盲點輔助後視鏡 ✅\n電子恆溫空調 ✅\n加熱座椅 ✅\n歡迎上會及上架仼驗 ✅\n\n上會價:$258000\n現金價:$278000"
     },
     {
@@ -1256,7 +1278,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1369639751828054",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.84726-6/934824839_1140668655421137_7360474900972748814_n.jpg?stp=c100.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=fee228&_nc_ohc=vfYnFMQAw6IQ7kNvwEB7s52&_nc_oc=AdpntYqrbnFFiZcF_bBXLV5yfUyk4c136go1E0xRaY3LxsUZGK3M5M5Ysjdcih2fSdF3BeXekxH8DC3dV7EbpJ1Z&_nc_zt=14&_nc_ht=scontent-iad3-1.xx&_nc_gid=TnRb3CaG6dWKCFsvHH0ngw&oh=00_AQaWKOIBd52iwCndYra9mlMjiDxLy0peyGlctHM2HeRPNA&oe=6B3B0D33",
+      "image_url": "https://scontent-lax7-1.xx.fbcdn.net/v/t39.84726-6/934824839_1140668655421137_7360474900972748814_n.jpg?stp=c100.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=fee228&_nc_ohc=vfYnFMQAw6IQ7kNvwFb8lZF&_nc_oc=AdpOPFAWSDN-sPAa-Vzk9E23Du_nvDR4NS3MeATtp297ScCtjFWUawlggEWPMLCZrH69Idz2gVTgQu3Hk_FCH4kK&_nc_zt=14&_nc_ht=scontent-lax7-1.xx&_nc_gid=3vZI_Mn-Lqn7ZlIAIy4niw&oh=00_AQYqbcAG81J4a1gCtTCemvlmfB8e_KF8ZzwCk4YVbM3FIQ&oe=6B3B0D33",
       "description": "✅0字\n✅2024/2025\n✅ND3版本\n✅全車透明PPF\n✅Endless避震\n✅SSR professor mesh夾鈴\n✅HKS 尾鼓\n✅全新4條 RE005呔\n✅原裝升級Asymmetric LSD\n✅原裝升級DSC-TRACK 賽道模式\n✅智慧LED ALH頭燈\n✅新式尾燈\n✅8.8 吋中央顯示屏\n✅SBS 前行煞車輔助系統\n✅二次碰撞迴避系統\n✅電子助力轉向EPS\n✅無邊框自動防眩後視鏡\n✅ACC全速域巡航\n✅車道輔助\n✅Apple CarPlay & Android Auto\n✅電子恆溫空調系統\n\n💰💰上會價$268,000💰💰\n💰💰現金價:$288,000💰💰"
     },
     {
@@ -1278,7 +1300,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1150565257386671",
-      "image_url": "https://scontent-iad3-2.xx.fbcdn.net/v/t39.84726-6/932411847_1170942235325572_6321469747108820627_n.jpg?stp=c100.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=fee228&_nc_ohc=fCgeaKmcLhAQ7kNvwEUqr11&_nc_oc=Adqt4VkMqC6hj9bIvB8cmn_Fmd0a0Fj5nF7jWGUFrEIZNlTHczdoz2M-D0uaHtp5DnsTEscrR80IhoOEjXm2TFLc&_nc_zt=14&_nc_ht=scontent-iad3-2.xx&_nc_gid=TnRb3CaG6dWKCFsvHH0ngw&oh=00_AQYOPKwZrHop9N0KShP4-yHwItxi1Fz-lQhj--FZR6TFmw&oe=6B3AF67F",
+      "image_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.84726-6/932411847_1170942235325572_6321469747108820627_n.jpg?stp=c100.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=fee228&_nc_ohc=fCgeaKmcLhAQ7kNvwFkSdrI&_nc_oc=AdpAMfIVtGeengjIE4Ido8Em_-GuV_lz2Z3kyPYsC9vQnUEy4f5EAGmKo7AjDqkmiJMOVeQbS_dTypZjI1YjK4om&_nc_zt=14&_nc_ht=scontent-lax3-2.xx&_nc_gid=3vZI_Mn-Lqn7ZlIAIy4niw&oh=00_AQbwjKhAafZXmueGIqbCJxTWIPXTVIFnqn1roEiR36PAkA&oe=6B3B2EBF",
       "description": "行貨\n26000公里\n市場罕有2000cc ND2\nRF 100週年紀念版\n100週年版專屬酒紅色真皮座椅\n雙前座加熱功能\n2021年出廠及2021年登記\n電動硬頂開篷\n珍珠白色PPF\nWorkbell快拆\nMomo軚盤\n16吋ARTKA鍛鈴\nHKS Hipermax S絞牙避震\nHKS Legamax 尾鼓\n日本Highworks 一體鴨尾\nRS Products復古錶面\nJoyFast呔控Adapter\n原裝LSD限滑差速器\n原廠無線Apple Carplay\n後泊鏡頭\nBose音響\n內外超新淨\n長泊室內\n直板任驗\n\n上會價:$268,000-\n現金價:$288,000-"
     },
     {
@@ -1300,7 +1322,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1061109426796801",
-      "image_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t39.84726-6/813748686_2609605619498640_135889031813127340_n.jpg?stp=c149.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=fee228&_nc_ohc=p7xWzAXNfgMQ7kNvwHzFIqO&_nc_oc=AdruwTgre_0FGWLZfDMn36zXIiLbd799NJbXCHPTfGhnp0fXukq-fCQPTVu3cuVskBnesCFjXg3sf98b18X447Mh&_nc_zt=14&_nc_ht=scontent-iad6-1.xx&_nc_gid=QSC9gfxpFfqzx3wFC6pX4w&oh=00_AQarx3yM4M2D5CWKie0vN8-ZLy0zNVqTRHLrbbcphrFGrg&oe=6B3AFA50",
+      "image_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.84726-6/813748686_2609605619498640_135889031813127340_n.jpg?stp=c149.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=fee228&_nc_ohc=p7xWzAXNfgMQ7kNvwEMeqY7&_nc_oc=AdqZ6t9i_MzbLuIbWpa92z5Xeyd5vgA73Uob4AB2oHa-DoCth9Q7CzXUW53tI0P2eX6tGZjtYXG8xWaDmx_thZ94&_nc_zt=14&_nc_ht=scontent-lax3-2.xx&_nc_gid=90i1hpwjqx1AQhTs4wlHjQ&oh=00_AQaKgq9EtZKm5JeBVpYRVwK8pRfLBzzvGJC7JBLVgW8Oew&oe=6B3AFA50",
       "description": "Vinterfälgar med däck säljes till Mazda Miata 4x100."
     }
   ]
