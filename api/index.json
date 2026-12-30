@@ -1,7 +1,7 @@
 {
   "feed": "mx5-marketplace",
   "version": 2,
-  "generated_at": "2026-12-30T13:44:26Z",
+  "generated_at": "2026-12-30T15:44:20Z",
   "combined_url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/feed.json",
   "endpoints": [
     {
@@ -15,28 +15,28 @@
       "id": "mk1-cars",
       "label": "Mk1 (NA) cars",
       "description": "Mk1/NA MX-5s and Eunos Roadsters, 1989–1998, UK-wide.",
-      "count": 81,
+      "count": 82,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/mk1-cars.json"
     },
     {
       "id": "mk2-cars",
       "label": "Mk2/Mk2.5 (NB) cars",
       "description": "Mk2 and Mk2.5 MX-5s, 1998–2005, UK-wide.",
-      "count": 66,
+      "count": 68,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/mk2-cars.json"
     },
     {
       "id": "mk3-cars",
       "label": "Mk3 (NC) cars",
       "description": "Mk3 MX-5s, 2005–2015, UK-wide.",
-      "count": 23,
+      "count": 25,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/mk3-cars.json"
     },
     {
       "id": "mk4-cars",
       "label": "Mk4 (ND) cars",
       "description": "Mk4 MX-5s, 2015 onwards, UK-wide.",
-      "count": 53,
+      "count": 56,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/mk4-cars.json"
     },
     {
@@ -78,7 +78,7 @@
       "id": "hardtops",
       "label": "Hardtops",
       "description": "MX-5 hardtops, UK-wide.",
-      "count": 46,
+      "count": 44,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/hardtops.json"
     },
     {
@@ -127,7 +127,7 @@
       "id": "crt-tvs",
       "label": "CRT TVs",
       "description": "CRT televisions and retro gaming CRTs, UK-wide.",
-      "count": 597,
+      "count": 593,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/crt-tvs.json"
     },
     {
