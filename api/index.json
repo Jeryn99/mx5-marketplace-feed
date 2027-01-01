@@ -1,70 +1,70 @@
 {
   "feed": "mx5-marketplace",
   "version": 2,
-  "generated_at": "2026-12-30T17:44:21Z",
+  "generated_at": "2027-01-01T09:36:31Z",
   "combined_url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/feed.json",
   "endpoints": [
     {
       "id": "vvt-cars",
       "label": "MX-5 1.8 VVT cars (hunt)",
       "description": "Craig's hunt: NB 1.8 VVT cars that actually mention VVT, up to £900. £600 budget — over that is an offer target.",
-      "count": 22,
+      "count": 20,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/vvt-cars.json"
     },
     {
       "id": "mk1-cars",
       "label": "Mk1 (NA) cars",
       "description": "Mk1/NA MX-5s and Eunos Roadsters, 1989–1998, UK-wide.",
-      "count": 84,
+      "count": 78,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/mk1-cars.json"
     },
     {
       "id": "mk2-cars",
       "label": "Mk2/Mk2.5 (NB) cars",
       "description": "Mk2 and Mk2.5 MX-5s, 1998–2005, UK-wide.",
-      "count": 65,
+      "count": 52,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/mk2-cars.json"
     },
     {
       "id": "mk3-cars",
       "label": "Mk3 (NC) cars",
       "description": "Mk3 MX-5s, 2005–2015, UK-wide.",
-      "count": 27,
+      "count": 25,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/mk3-cars.json"
     },
     {
       "id": "mk4-cars",
       "label": "Mk4 (ND) cars",
       "description": "Mk4 MX-5s, 2015 onwards, UK-wide.",
-      "count": 60,
+      "count": 39,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/mk4-cars.json"
     },
     {
       "id": "wheels",
       "label": "Wheels (4x100)",
       "description": "Wheels and alloys in MX-5 fitment, UK-wide.",
-      "count": 128,
+      "count": 127,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/wheels.json"
     },
     {
       "id": "engines-gearboxes",
       "label": "Engines & gearboxes",
       "description": "MX-5 engines and gearboxes, UK-wide.",
-      "count": 12,
+      "count": 8,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/engines-gearboxes.json"
     },
     {
       "id": "suspension-brakes",
       "label": "Suspension & brakes",
       "description": "Coilovers, suspension, dampers, brakes, UK-wide.",
-      "count": 19,
+      "count": 20,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/suspension-brakes.json"
     },
     {
       "id": "exhausts",
       "label": "Exhausts",
       "description": "MX-5 exhausts and manifolds, UK-wide.",
-      "count": 16,
+      "count": 13,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/exhausts.json"
     },
     {
@@ -78,42 +78,42 @@
       "id": "hardtops",
       "label": "Hardtops",
       "description": "MX-5 hardtops, UK-wide.",
-      "count": 45,
+      "count": 42,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/hardtops.json"
     },
     {
       "id": "body-panels",
       "label": "Body panels",
       "description": "Bumpers, bonnets, wings, doors and panels, UK-wide.",
-      "count": 46,
+      "count": 47,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/body-panels.json"
     },
     {
       "id": "interior",
       "label": "Interior",
       "description": "Seats, steering wheels, dashboards and trim, UK-wide.",
-      "count": 13,
+      "count": 12,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/interior.json"
     },
     {
       "id": "lighting",
       "label": "Lighting",
       "description": "Headlights, tail lights and lamps, UK-wide.",
-      "count": 24,
+      "count": 29,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/lighting.json"
     },
     {
       "id": "breaking",
       "label": "Breaking & spares",
       "description": "Cars being broken and spares-or-repairs listings, UK-wide.",
-      "count": 12,
+      "count": 10,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/breaking.json"
     },
     {
       "id": "mk1-fog-lights",
       "label": "Mk1 front fog lights (hunt)",
       "description": "Craig's hunt: genuine Mk1/NA front fog light sets (Mk1/NA must be stated).",
-      "count": 3,
+      "count": 8,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/mk1-fog-lights.json"
     },
     {
@@ -127,7 +127,7 @@
       "id": "crt-tvs",
       "label": "CRT TVs",
       "description": "CRT televisions and retro gaming CRTs, UK-wide.",
-      "count": 601,
+      "count": 591,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/crt-tvs.json"
     },
     {
