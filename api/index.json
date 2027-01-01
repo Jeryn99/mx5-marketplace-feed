@@ -1,7 +1,7 @@
 {
   "feed": "mx5-marketplace",
   "version": 2,
-  "generated_at": "2027-01-01T11:44:08Z",
+  "generated_at": "2027-01-01T12:44:03Z",
   "combined_url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/feed.json",
   "endpoints": [
     {
@@ -22,21 +22,21 @@
       "id": "mk2-cars",
       "label": "Mk2/Mk2.5 (NB) cars",
       "description": "Mk2 and Mk2.5 MX-5s, 1998–2005, UK-wide.",
-      "count": 52,
+      "count": 51,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/mk2-cars.json"
     },
     {
       "id": "mk3-cars",
       "label": "Mk3 (NC) cars",
       "description": "Mk3 MX-5s, 2005–2015, UK-wide.",
-      "count": 26,
+      "count": 25,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/mk3-cars.json"
     },
     {
       "id": "mk4-cars",
       "label": "Mk4 (ND) cars",
       "description": "Mk4 MX-5s, 2015 onwards, UK-wide.",
-      "count": 40,
+      "count": 42,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/mk4-cars.json"
     },
     {
@@ -127,7 +127,7 @@
       "id": "crt-tvs",
       "label": "CRT TVs",
       "description": "CRT televisions and retro gaming CRTs, UK-wide.",
-      "count": 591,
+      "count": 590,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/crt-tvs.json"
     },
     {
