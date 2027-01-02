@@ -2,8 +2,8 @@
   "category": "breaking",
   "label": "Breaking & spares",
   "description": "Cars being broken and spares-or-repairs listings, UK-wide.",
-  "generated_at": "2027-01-02T16:48:21Z",
-  "count": 6,
+  "generated_at": "2027-01-02T17:44:15Z",
+  "count": 8,
   "listings": [
     {
       "id": "1526711632723964",
@@ -24,7 +24,7 @@
       "first_seen_at": "2027-01-01T09:36:31Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1526711632723964",
-      "image_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.84726-6/988992458_1645060994089043_4951689556773745336_n.jpg?stp=c0.156.403.403a_dst-jpg_p403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=fee228&_nc_ohc=jw-kQS1eMpsQ7kNvwGeewUy&_nc_oc=AdpaOExarF9DRaRcGmSPPi15IFzfv0SEw9jC4Q9BPJQSTnD2TjeKDI5wIN96yu6uABR5XUcbHfZ86IpW9ib-oRI_&_nc_zt=14&_nc_ht=scontent-lax3-1.xx&_nc_gid=VaMmNvsRX9ZPQhfrFWSedA&oh=00_AQZfDMvOgqtvg2QIMvW3CZE2poPQRMIlMVfu2s74DqBnOQ&oe=6B3EF34D",
+      "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.84726-6/988992458_1645060994089043_4951689556773745336_n.jpg?stp=c0.156.403.403a_dst-jpg_p403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=fee228&_nc_ohc=jw-kQS1eMpsQ7kNvwF8_xLD&_nc_oc=AdqAFOwwZFSBPpg2-N09VHEY2rzSIuy0SBxyJKkchdg1OKeR5X-faIC1p_ZmpLphAvgvaEQlEAUf9LX9hvRdGjRu&_nc_zt=14&_nc_ht=scontent-dfw6-2.xx&_nc_gid=ACYwM8k_qfFl9ztJp3OE1A&oh=00_AQbUj98vdKMqjHqprKG5sX11_XzW-GJYFAbj8PugoQhTJg&oe=6B3EF34D",
       "description": "Mazda mx5 mk2.5 breaking \n\n1.8vvt Engine (has turbo sump) £250 \nFuji diff £250 \nPolybushed arms (will picture separately) £150 \nWheels £150 \nBoshe 550 injectors £200 \nMac 3 port bossy controller £50 \n\nLoads of other bits I’ll post up afterwards \nCollection from sy13 \nDelivery is available worldwide \n"
     },
     {
@@ -46,8 +46,30 @@
       "first_seen_at": "2026-12-30T12:17:44Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2626017274552998",
-      "image_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.84726-6/988920276_1493875522136763_7644332734564487129_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=fee228&_nc_ohc=vClH-pVgwMsQ7kNvwG1OCjA&_nc_oc=AdqIqijlOaDwv9Qkq1kKhkLff7uA1c0IswZwdRCQAp4Tv859kyxn5Umi65Evq45DNZVOBp9vIDfTsoaDajXPYbim&_nc_zt=14&_nc_ht=scontent-lax3-1.xx&_nc_gid=VaMmNvsRX9ZPQhfrFWSedA&oh=00_AQbIvrtdeSSZ7r0G8yoICbcojyFewVbW4e17nAsQbZJNCA&oe=6B3EEDEF",
+      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.84726-6/988920276_1493875522136763_7644332734564487129_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=fee228&_nc_ohc=vClH-pVgwMsQ7kNvwFy7wyt&_nc_oc=AdpcxBB9SyxHflRXySejT1GPkkc-8q5ppU2r_0Aw_xIFzah4-G4Hd3vsYCuv2wF4FmzqcVfdEWldQvywuoNoYgxk&_nc_zt=14&_nc_ht=scontent-dfw5-2.xx&_nc_gid=ACYwM8k_qfFl9ztJp3OE1A&oh=00_AQbwlvD7M6jSzuTKRqtqoRUBxgq97QH0AEBEfHaRPK-HAg&oe=6B3F262F",
       "description": "For breaking \nEngines all good just a rusty shell \nMessage me what you want "
+    },
+    {
+      "id": "1634149361732681",
+      "category": "breaking",
+      "title": "Mx5 nb Parts",
+      "price_gbp": 102.02,
+      "price_text": "AU$200",
+      "currency": "AUD",
+      "price_original": 200.0,
+      "region": "Australia West",
+      "location": "Perth, WA",
+      "distance": "15,000 km",
+      "condition": "Used – Good",
+      "year": null,
+      "mileage": null,
+      "transmission": null,
+      "listed_at": "2026-12-19T04:25:36.000Z",
+      "first_seen_at": "2026-12-30T12:48:07Z",
+      "status": "Available",
+      "url": "https://www.facebook.com/marketplace/item/1634149361732681",
+      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.84726-6/938645669_1207765465016846_5853381231216239904_n.jpg?stp=c0.66.403.403a_dst-jpg_p403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=fee228&_nc_ohc=zVZtlChzcGUQ7kNvwHp1HDm&_nc_oc=AdpdkDPgNsPGPwuqTunJPLDE0CT39_ugfZwMidw3VM2VDxh30fN_M7F-Sn426bf853Mlu4H6z6KLfc8CFddTp6uM&_nc_zt=14&_nc_ht=scontent-dfw5-2.xx&_nc_gid=cHqdsvuf7w8EyFV-hcuESA&oh=00_AQY2lli7FM6Ofst4mvNfVa4Kf8lZBAKVUP3HDzdFeOZLaQ&oe=6B3F271E",
+      "description": "Mazda MX-5 NB Parts – For Sale\n\n* Rear Subframe – $250\n* Strut Tower Brace – $150\n* Driveshaft – $180\n* Power Plant Frame (PPF) – $180\n* Alloy Radiator + Fans – $200, sold\n* Underbody Chassis Bracing Set (got large brace just not in photos) – $150\n* Complete Control Arms Set – $400\n* Front Knuckles (Pair) – $200\n\nLocated in Bassendean. Pickup preferred. Happy to consider reasonable offers."
     },
     {
       "id": "1158657379868352",
@@ -68,7 +90,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1158657379868352",
-      "image_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.84726-6/932419269_1816974042912860_8940909540368838216_n.jpg?stp=c0.156.403.403a_dst-jpg_p403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=fee228&_nc_ohc=rYDeTbVNAHYQ7kNvwGgxWJ8&_nc_oc=Ado-CZ9UYUF2RIAKrauw41-apkKatGK0CGb3UWR5V3u4GLsWwrDXZFwBkuMR7aobd2BxKW4qX93YezwuqgnnQQGp&_nc_zt=14&_nc_ht=scontent-lax3-1.xx&_nc_gid=ov5yoOwc_YXdCbz6anymiA&oh=00_AQaJngStkXxxuUwVaC11LtaZGonSlJpUsNQXzNDQhbS4Gw&oe=6B3F0291",
+      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.84726-6/932419269_1816974042912860_8940909540368838216_n.jpg?stp=c0.156.403.403a_dst-jpg_p403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=fee228&_nc_ohc=rYDeTbVNAHYQ7kNvwGfef6S&_nc_oc=AdpsdYz9gekIzVbIx1qae9sRKeEIoGfjVptQbRi_3sW3PEf-kUloXJLkBLj4LqM4ObWj3AgqBfYACjS9_74fQVQS&_nc_zt=14&_nc_ht=scontent-dfw5-2.xx&_nc_gid=2pWBfZSikDN76tEP235AHQ&oh=00_AQY6PLXTX7kC3O6kPYOahUnA_vEF7EfXAkA9w5_frWrdqA&oe=6B3F0291",
       "description": "All models mx5 parts. Dublin [hidden information] "
     },
     {
@@ -90,7 +112,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1829032618424886",
-      "image_url": "https://scontent-lax3-1.xx.fbcdn.net/v/t39.30808-6/981824679_1675507777924797_6351657881726096763_n.jpg?stp=c192.0.1152.1152a_dst-jpg_s403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=015a3b&_nc_ohc=CqvqMKQuXUYQ7kNvwEX3YBz&_nc_oc=AdoBD5hk_wQNXNTMc0mR3fvKGn8tSRr6ZeIMIb_vB0f8vhEMl4Lo2vd7fJnT6iH5w95oU3DQ3ZQVm6NEjIVVP4tn&_nc_zt=23&_nc_ht=scontent-lax3-1.xx&_nc_gid=ov5yoOwc_YXdCbz6anymiA&oh=00_AQY91kLFR4UQ-AIAOD89AYYRib3G9fKUIuttuuRmEgL0oQ&oe=6B3EE626",
+      "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.30808-6/981824679_1675507777924797_6351657881726096763_n.jpg?stp=c192.0.1152.1152a_dst-jpg_s403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=015a3b&_nc_ohc=CqvqMKQuXUYQ7kNvwF56i6T&_nc_oc=Adqo8LA5GWB9Ri3cGUIPSyVZk6Kfv-RV2PLFod-M8L6qc8sC_qO735JKG81ByxyYL4C94s6AmeHwjDtf1fwcQERU&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&_nc_gid=2pWBfZSikDN76tEP235AHQ&oh=00_AQY8OCe8KDIkbWXsRfAN1mEd11QufZaP4yqCVMQHKYhz0g&oe=6B3F1E66",
       "description": "Breaking full car everything there\n1.8L manual\nBreaking only the car is rusted underneath."
     },
     {
@@ -112,8 +134,30 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/922127737365105",
-      "image_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.84726-6/825266495_1410130830613392_5398868568189189863_n.jpg?stp=c0.63.403.403a_dst-jpg_p403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=fee228&_nc_ohc=MDNUI7xNx_YQ7kNvwEqdK8f&_nc_oc=AdrubQuj1Bj68z1KSL42uUTobasgXe46GdAH_CYvgFACwz3XgRqXV4dLqAlSRc3aTiwnJEZ2oFk-V3YRJ_49l2uW&_nc_zt=14&_nc_ht=scontent-lax3-2.xx&_nc_gid=wOL7XPsOl2EEDF1yPpSqjw&oh=00_AQZFoqPriJY7ScLwk7tjIxZk1HufcIC-7R_75zkXqOuGwg&oe=6B3EE78F",
+      "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.84726-6/825266495_1410130830613392_5398868568189189863_n.jpg?stp=c0.63.403.403a_dst-jpg_p403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=fee228&_nc_ohc=MDNUI7xNx_YQ7kNvwHTIx0_&_nc_oc=AdoaXBSMuGHF3KAZZvWLvgoe3Wvuf5jYfih9-7CHL0lgDSxtqBduNZxrQHtYVQViI4qIAEUED7UkGWa6YTFoTYWb&_nc_zt=14&_nc_ht=scontent-dfw6-1.xx&_nc_gid=URHVmvCDyPpogx98EU4MTA&oh=00_AQaDMAjC5tFSOjrTG4n0W1zXbni-yhcOTXaNmvsBNJw_HQ&oe=6B3F1FCF",
       "description": "\nPlease message what you need \n\nShipping available Nz wide \nPick up west Auckland - Henderson"
+    },
+    {
+      "id": "1766409937829895",
+      "category": "breaking",
+      "title": "MX5 parts clearance sale. Please contact direct [hidden information].",
+      "price_gbp": 6297.18,
+      "price_text": "AU$12,345",
+      "currency": "AUD",
+      "price_original": 12345.0,
+      "region": "Australia West",
+      "location": "Perth, WA",
+      "distance": "15,000 km",
+      "condition": "New",
+      "year": null,
+      "mileage": null,
+      "transmission": null,
+      "listed_at": "2026-07-31T12:39:27.000Z",
+      "first_seen_at": "2026-12-30T12:48:07Z",
+      "status": "Available",
+      "url": "https://www.facebook.com/marketplace/item/1766409937829895",
+      "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.84726-6/761375914_868959186057239_6680342279925193074_n.jpg?stp=c0.156.403.403a_dst-jpg_p403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=fee228&_nc_ohc=wcJFwJ9x2PsQ7kNvwGko7y3&_nc_oc=AdrNLDFZdomyp3Y1NPawtwlJy-BCtvC-FmS_2JDwZrNgHvNvJ4JYG8SY7lzJC2SnHXnEASgyktdmx4uXszOHAUGH&_nc_zt=14&_nc_ht=scontent-dfw6-2.xx&_nc_gid=cHqdsvuf7w8EyFV-hcuESA&oh=00_AQa1FHj6kMiSKFey9oEOMgFZJqwRmHmJGgfFlLjRnjZ-3w&oe=6B3F05BC",
+      "description": "MX5 parts clearance sale.\nPlease contact direct [hidden information].\n\nDAVEFAB Brake Cylinder Stopper. Brand new  (NA 1989-1997 SOLD\nSTEDI LED headlights plug and play for NB2. High and low beam.  SOLD\nLED headlights plug and play to suit NA, also NB1 I think – check plug.  $120\nThird (3rd) Brake Light LED clear lens (NB 1998-2004)  $100\nNB centre console with suede shifter boot  SOLD\nSide Mount Number Plate Bracket - Passenger Side (NA/NB 1989-2004)  $30\nMOMO Gear Knob Competizione Chrome With Logo  $120\nLeather Gear Shift Knob 6 Speed w/ Black Stitching - Genuine (NB8B/C [hidden information]"
     },
     {
       "id": "2465675637277057",
@@ -134,7 +178,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2465675637277057",
-      "image_url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.30808-6/778727790_122115212918690047_5323668189311546272_n.jpg?stp=c551.0.946.946a_dst-jpg_s403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=015a3b&_nc_ohc=_8_WA4ZLzuMQ7kNvwGqbwT5&_nc_oc=AdpvvzrYxuH2iPigWC3Z0jwWYfj_NSYJvkrpt5Pk-XlsSpKiJgVCONFGaS5wV-qHK1EkX7bAaMayIpZDQ8mE19ky&_nc_zt=23&_nc_ht=scontent-lax3-2.xx&_nc_gid=lXE2wH99G1rCKJ5fc1fJdQ&oh=00_AQbVTXXCoMBzkB-eWH59PEEDlOrRUpoIrj6pbMMwZXrL2g&oe=6B3EF477",
+      "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.30808-6/778727790_122115212918690047_5323668189311546272_n.jpg?stp=c551.0.946.946a_dst-jpg_s403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=015a3b&_nc_ohc=_8_WA4ZLzuMQ7kNvwFwnxta&_nc_oc=AdotZSdsgdkq2_USIq3vfEzI8igVlRNuIspGuG_XOe52Wap3xZq-MFMzozowYjHRt5i4W1fZTgAkL2HUdHZkN0i1&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&_nc_gid=A7dnIsp70TAxoLUINIxHkQ&oh=00_AQa93IKiVyr4Fo6Ld8C0IK16YKzl5QceNNl3MP6UVlRENQ&oe=6B3EF477",
       "description": "Whole car for sale in parts. (Or whole car if you send a good offer,german registration)\n\n1.6, 172kkm on tacho, compression on cylinders between 13.5 and 14 bar's.(Video available)\n\nWheels 17inch, all 4 available. tires pretty old.\n\nIf you need more photos or videos send me pm.\n\nSend a request, or an offer. \nNot available anymore:\n-Stering wheel and gear knob\n-Roof\n-End exhaust"
     }
   ]
