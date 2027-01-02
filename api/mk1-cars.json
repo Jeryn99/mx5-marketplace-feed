@@ -2,9 +2,53 @@
   "category": "mk1-cars",
   "label": "Mk1 (NA) cars",
   "description": "Mk1/NA MX-5s and Eunos Roadsters, 1989–1998, UK-wide.",
-  "generated_at": "2027-01-02T17:44:15Z",
-  "count": 78,
+  "generated_at": "2027-01-02T18:44:14Z",
+  "count": 80,
   "listings": [
+    {
+      "id": "1896384974893824",
+      "category": "mk1-cars",
+      "title": "1993 Mazda MX-5",
+      "price_gbp": 3934.84,
+      "price_text": "$5,000",
+      "currency": "USD",
+      "price_original": 5000.0,
+      "region": "US East",
+      "location": "Hampton, VA",
+      "distance": "5,700 km",
+      "condition": "Used",
+      "year": 1993,
+      "mileage": "156K miles",
+      "transmission": "manual",
+      "listed_at": "2027-01-02T18:32:55.000Z",
+      "first_seen_at": "2027-01-02T18:44:14Z",
+      "status": "Available",
+      "url": "https://www.facebook.com/marketplace/item/1896384974893824",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/992626329_1182142957858437_5386992707234097292_n.jpg?stp=c0.225.1365.1365a_dst-jpg_s403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=015a3b&_nc_ohc=QhSu9Q938SQQ7kNvwGgR3Xc&_nc_oc=Adq7R2IJX-mi5oA9_ohhTzfW85slkqtbt-ABP5cqdTzxeCWeQVnnhjfFloQWpTTtwNk&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=5ubBYutcYFVpWoKkoMVI0g&oh=00_AQZp_qQQ_RnQLVb1dpJycOB0FfL3c4-kW9tEPN1AN2k7Vw&oe=6B3F30C6",
+      "description": "Good running miata convertible.\nPROS: \n-Very low mileage for its age\n-5 speed Manual and Runs perfectly \n-Interior in great condition \n-Very fun to drive\n\nCONS:\n-Powersteering system is shot. So it needs to be replaced or switched to manual, but it only makes the steering wheel stiff when you start up.\n-Fuel pump is going bad, but I am replacing it before selling\n-Passenger window does not go down\n-Convertible tarp damaged, but they are very cheap to replace."
+    },
+    {
+      "id": "1456991256208560",
+      "category": "mk1-cars",
+      "title": "1990 Mazda Miata",
+      "price_gbp": 5115.29,
+      "price_text": "$6,500",
+      "currency": "USD",
+      "price_original": 6500.0,
+      "region": "US West",
+      "location": "Gardnerville, NV",
+      "distance": "7,900 km",
+      "condition": "Used",
+      "year": 1990,
+      "mileage": "123K miles",
+      "transmission": "manual",
+      "listed_at": "2027-01-02T18:08:17.000Z",
+      "first_seen_at": "2027-01-02T18:44:14Z",
+      "status": "Available",
+      "url": "https://www.facebook.com/marketplace/item/1456991256208560",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/987117863_122209691120958327_8959136384038286936_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=015a3b&_nc_ohc=BHFD-AD0gt4Q7kNvwGqGO4Q&_nc_oc=AdpCK31745rch3zviSPRWc-J6Q8457esI30tS6HdOxXbik8asov1Nr9BrRx0Js8rxao&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=PvLBX_8rbcwdZegwl6BO-g&oh=00_AQaAl9PTtmkTmuKwgC4sXtPUm_mNXzROfEEWuMBuxVqJyA&oe=6B3F0364",
+      "description": "1990 Mazda Miata, 5 speed manual, good tires, good clutch, runs and drives great. Great mpg ! Timing belt done at 85k miles. Needs a new top and a good cleaning. All original. Trades for tractor, classics. Anything cool worth similar value. "
+    },
     {
       "id": "3669817356521070",
       "category": "mk1-cars",
@@ -24,7 +68,7 @@
       "first_seen_at": "2027-01-02T17:44:15Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/3669817356521070",
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/984567366_3379953525531891_6884129359003718063_n.jpg?stp=c48.0.210.210a_dst-jpg_s209x210_tt6&_nc_cat=111&ccb=1-7&_nc_sid=015a3b&_nc_ohc=DF69hxSUkNsQ7kNvwGxMz93&_nc_oc=AdrG5Ca-ry6KFxF4mnAcypUv_EOrqOIcJz0yCY0crQPXXECjI6ZPc1UNE4ysGtoGiS2h7G5Zx6BoOl5g_h4pn96o&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=Z8tke0-Gyr1vLqDqoQTXQw&oh=00_AQY1pjgfdU3qaY58dgxxlhCq9P1xJB_ASZtmZPVWa1iZzg&oe=6B3F03D7",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/984567366_3379953525531891_6884129359003718063_n.jpg?stp=c48.0.210.210a_dst-jpg_s209x210_tt6&_nc_cat=111&ccb=1-7&_nc_sid=015a3b&_nc_ohc=DF69hxSUkNsQ7kNvwEg1MgG&_nc_oc=Adq4Bf6t9N0j--faNhIgtTraVhWEHhkSlQ2rZf6XR4-97_Bs4d3f_vG7rniUZVUg2sc&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=9A56ZXDs5gSo2trpBGi_jw&oh=00_AQZ1jcYL42iv8bQEAVccqQp8bEdd0xhb6A-omV9W-VJHSQ&oe=6B3F03D7",
       "description": "Spares or repairs, NO MOT, trailer away. \n\nUp to date photos can be provided on request. (Will update advert once photos are taken). The car is complete the same just a bit older and dirty. \n\n1991 Eunos Roadster (Jap import about 2002).\n1.6L manual, on about 155,600km.\n\nNeeds rear arches although not too bad.\n\nRuns okay, bit rough at idle but may just be old fuel as it’s been sat for a several years now.\n\nRecently been ran up and drives and stops well. \n\nSelling due to running out of time and motivation to get it fixed up and it deserves better.\n\nFeatures/modifications:\n6 speed manual from mk2"
     },
     {
@@ -46,7 +90,7 @@
       "first_seen_at": "2027-01-02T16:48:21Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1197230176005802",
-      "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.30808-6/987116721_1737539201359526_5664739200296302763_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=015a3b&_nc_ohc=BfOESeylf50Q7kNvwEdGmM4&_nc_oc=Adr7Z7AgBvNu3qK_3t1NNYoNO7dzah1N-VDqvK2unG4Y5EJIk4MBQB6YdCUcGeUaQFG9R80vu0eNQEYmjrxH0Wc9&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&_nc_gid=Z8tke0-Gyr1vLqDqoQTXQw&oh=00_AQYd8ckvGAR3QEC_pMbwcA-t5OHbwZP3_xkqfNNHTDvOGw&oe=6B3F1939",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/987116721_1737539201359526_5664739200296302763_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=015a3b&_nc_ohc=BfOESeylf50Q7kNvwGDfPNE&_nc_oc=AdrKniqtQ1lMAsfKSEiizwGnYZrq3AYoDGHle-AFxLDTaAvxQKnTqfcvI9ZmLaqlubg&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=9A56ZXDs5gSo2trpBGi_jw&oh=00_AQYrMrDYLueiH98XbuGf2ZymNqMlQ_WZ1GwAVbyT8aqZqA&oe=6B3F1939",
       "description": "Very nice condition \nRuns and drives brilliantly, has been taken care of\n10 months on the MOT with only 4 minor advisories\nNo rust at all has been garaged most of its life\nExtensive service history\nOnly 2 previous owners\nI purchased it fairly recently from a couple who had owned it for 20 years, however I don't drive it enough\n85k miles \nRadio needs to be wired in as I replaced but couldn't figure wiring out\nViewings and test drives welcome"
     },
     {
@@ -68,7 +112,7 @@
       "first_seen_at": "2027-01-02T16:48:21Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1300749545628581",
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/984761760_10236458058047682_3192567156554467026_n.jpg?stp=c166.0.847.847a_dst-jpg_s403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=015a3b&_nc_ohc=IhDVrDaA4mgQ7kNvwErI2Ir&_nc_oc=AdqROPIByFVHHSxRTczL_8LCn-NbPOvsp_1UkMJ5kkrJoRuvfWCWt-ILN-AKWTfHC-0YWToVo5pc0mwXI0jTu3-B&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=Z8tke0-Gyr1vLqDqoQTXQw&oh=00_AQZhIVab-HF5SoGFlv7CKtY3CeLKGqaJ4jmfhKIJqtqIHg&oe=6B3F2026",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/984761760_10236458058047682_3192567156554467026_n.jpg?stp=c166.0.847.847a_dst-jpg_s403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=015a3b&_nc_ohc=IhDVrDaA4mgQ7kNvwECQ1J7&_nc_oc=Adr3OsXHi831h6XT7yUGAHWYp8SaTBfvEqjE7_8UyEf2QPRThTxj9BGOiami8up8c1g&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=9A56ZXDs5gSo2trpBGi_jw&oh=00_AQbQIu7ua_tg-VmlMqeDrOwN6Gh6V4DxNxo0hurxsD8Smg&oe=6B3F2026",
       "description": "Mk1 MX5 Turbo\nBBR GTI build\nT25r turbo \nGaz Gold coilovers \nGripper diff \nSparco Sprint bucket seats with Luke harnesses \nBrake bias valve\nLightweight wheels with semi slicks \nRecent engine rebuild - with receipts. \nSills a little crusty, we have new ones to go with it. \nSee pics for more details"
     },
     {
@@ -90,7 +134,7 @@
       "first_seen_at": "2027-01-02T16:48:21Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1190794006788736",
-      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/928400145_10234631290471641_1826404380695388055_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=015a3b&_nc_ohc=Z1sgY4kEnEEQ7kNvwH42zTm&_nc_oc=Adqp65Ed-8BTAqVGD0f6XKU5ng07twc7RCN4FUIRzN01DJvlZJaEojVZ0iyKyLQVs4wqOLD15GKl-V_qGV2-scQZ&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&_nc_gid=rXSjDyh9Bv2m5MIX-kiVZA&oh=00_AQb-KMf0akmKUQsBrlK-axcQ9QJWHeODUi_A-GpQ5MFUaQ&oe=6B3F1D45",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/928400145_10234631290471641_1826404380695388055_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=015a3b&_nc_ohc=Z1sgY4kEnEEQ7kNvwHBw_yV&_nc_oc=AdqAFkoBXyXsUqSH9h-qar1zKeHxpdxAlcfcGuqd7Z62KHqYt8HZYVS0G5TfEtKsjys&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=FKQzQmq7Cs5F3Uuoxywrtw&oh=00_AQYPsu1dq4DMLmgy-H407ACL4yDvVcjovJkFmhRPF4jJtA&oe=6B3F1D45",
       "description": "Mazda mx5 nb del 1998\n1.6 110cv HARD TOP VIENE VENDUTO ASSIEME ALLA MACCHINA \n210k km\n L'auto verrà targata nel mese di gennaio (provenienza Germania) \nViene consegnata con il bollo di 1 anno pagato (ultimo bollo in quanto nel 2028 sarà 30ennale quindi essente) si assicura con circa 200 euro in quanto vintage. Tagliando: olio motore, differenziale, cambio, liquido riffregerante appena effettuato. \nDisponibile per qualsiasi prova. \nSedili in pelle, buono stato generale. prezzo trattabile"
     },
     {
@@ -112,7 +156,7 @@
       "first_seen_at": "2027-01-02T16:48:21Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1143276335368327",
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/981028315_30772314582369476_6438789156105617801_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=015a3b&_nc_ohc=WkdhmZeeMWsQ7kNvwEQZv5j&_nc_oc=AdoYVVphZhPMgAeq_q8wHM61XZxZniOoPl2rCXbdiuDz-wkV0LQEQ3GOT43lqOFs0GTtvLpK_iWjKo3f5p7qXm_n&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=4cpq0O0RjSLVgjSI3KYbEg&oh=00_AQZemxxvvnxGc9yUJNKMys72pe60I0JMnKTGAK9L3yoGSA&oe=6B3F25AF",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/981028315_30772314582369476_6438789156105617801_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=015a3b&_nc_ohc=WkdhmZeeMWsQ7kNvwEUWypm&_nc_oc=AdoVeKf2q3RjecieG3mSQqySRgU_QQKGrfmFVz2BaeyuGO1BoaHLxvfy7135fZqm6po&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=5ubBYutcYFVpWoKkoMVI0g&oh=00_AQaP6FT1zF8DJct9_YRfSG8inD6i5_-ayXkhVf-B-E63RA&oe=6B3F25AF",
       "description": "Looking to sell for cash or trade for a B-series swapped rust free CRX (90-91 only)\n\nOnly 127k miles on chassis, less on engine.\n\nHot heat and Cold AC!\n\nOEM option Hardtop ($2500 value alone)\nLong Nose engine swap \nHKS Intake\nDDM Intake Heat Shield\nIntake Resonance chamber deleted\nRev 9 Full threaded Coilovers w/adjustable dampening and pre-load\nFront Strut Tower Bar\nBigger 93 Front and Rear Brakes\nSS Clutch Line\nRota Grid wheels\nFront bumper lip\nWindow tint\nRed LED gauge bulbs\nAftermarket Radio Head Unit\nLimited Edition Signed Adam LZ Steering Wheel \nNRG RED Steering Wheel Quick Release \nNRG "
     },
     {
@@ -134,7 +178,7 @@
       "first_seen_at": "2027-01-02T16:48:21Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1624550286022960",
-      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/990066690_122160635961050081_1386845234843230937_n.jpg?stp=c551.0.946.946a_dst-jpg_s403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=015a3b&_nc_ohc=p2SK_fWjwPsQ7kNvwFWmJlF&_nc_oc=AdpjTJGncBvh-ehNJ0fTsKPNJtnpsFTZ1lQ8y1rNnw3ppKOOc2tQ22Tj6092jFkb8CMf3UTCiLspaKkahy1-rsw_&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&_nc_gid=XQdlmsFwcg37DYOSMKms9g&oh=00_AQaIstJf0NXZoMWuw4Wr1HoZc5Iibds6tmv1oBGdhkpu2w&oe=6B3F2525",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/990066690_122160635961050081_1386845234843230937_n.jpg?stp=c551.0.946.946a_dst-jpg_s403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=015a3b&_nc_ohc=p2SK_fWjwPsQ7kNvwHeAro1&_nc_oc=AdqJxnZFnq5BbMHvw8_oMMdfhUVEx8jRgyiA3L0qiqYuER_VFo7TNku7dixEnE7DzJQ&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=d7_dN5H-0aATDh08gNGAEw&oh=00_AQajpWWMJpiTXyySmumEcNqU5YcR27nQjJpR3bFKByp9vg&oe=6B3F2525",
       "description": "Witam serdecznie super auto do sprzedania Mazda mx5 samochód w bardzo dobrym stanie mechanicznym jedzie bez żadnych problemów dyfer zespawany ogólnie autko w super stanie do delikatnych pobrawek blacharskich zarejestrowany w Niemczech na blachach niemieckich po więcej informacji zapraszam na priv pozdrawiam 🫡 "
     },
     {
@@ -156,7 +200,7 @@
       "first_seen_at": "2027-01-02T16:48:21Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/3657479291091885",
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/984175636_10168997107686258_7018686511925380137_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=111&ccb=1-7&_nc_sid=015a3b&_nc_ohc=z9c_F2LmPbkQ7kNvwG6zZwJ&_nc_oc=AdqSA8NhIRfRyIM7WqSw50AAyxo7rXBcPO8RHlrgO47JOOl15ibjF8smxmxVDtFyMfkKnMgBM57-MXVJuPYM4tRn&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=5KKoHj7izdlwVzLonBLbqw&oh=00_AQZVZ6SieVG2mbJANWzqEwb4aoFHz0xjzQ9yjQzhgEh9cw&oe=6B3EF1EC",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/984175636_10168997107686258_7018686511925380137_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=111&ccb=1-7&_nc_sid=015a3b&_nc_ohc=z9c_F2LmPbkQ7kNvwFEqX7C&_nc_oc=AdpFnMd6z4m2kPWPjcipUeObR-rRPXR8d2n17k19559MOLB3ubhzkMFkbwufXvIcRs0&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=Vs1aG0-PzkjuVxwRldt89A&oh=00_AQaURohBuGz_zZuCzwKA8BVilH_flojZy6iRvFAg1VQhzg&oe=6B3F2A2C",
       "description": "Hi all, regretful sale however I’m looking towards my next motorsport adventure. \n\nThis car has a lot of history in Production Sports having raced competitively along most East Coast tracks over the last 20 years including Bathurst, Phillip Island, Eastern Creek, Wakefield, Lakeside, Morgan Park and Queensland Raceway. \n\nIn my ownership it has been developed further and achieved 2023 series and state class  champion Qld super sprints, 2025 2nd outright and class production sports Qld, 3rd in class 2026 production sports Qld among various round podiums over the last 5 years in both sprints and "
     },
     {
@@ -178,7 +222,7 @@
       "first_seen_at": "2027-01-02T16:48:21Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1721518876013854",
-      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/981466841_4732505967076252_814369964425407413_n.jpg?stp=c0.169.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=015a3b&_nc_ohc=ROvYswcnhboQ7kNvwEV_tvQ&_nc_oc=AdqVjH1eusyPubQCmDU8F9SVz42MB8c6CFFJp3QYzzkXU_xnzREehPwrDSy39bSgTVVyHcVMawRaZqLH7NTpRp06&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&_nc_gid=9yT1BsHBJKtCj0yR6uO4bg&oh=00_AQYH1z5Dm1kRLXfWRe4QSjNHu-iTH3Z25kQkISSpzyvp6A&oe=6B3EF524",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/981466841_4732505967076252_814369964425407413_n.jpg?stp=c0.169.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=015a3b&_nc_ohc=ROvYswcnhboQ7kNvwEq8Ued&_nc_oc=AdqH7mqsTna5XkMjKQZWJUqK5oON_ReJ9bmqpu-tTV19oIJi0GqJjD3ImU_R-ixNbvA&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=yPAXESXDj1Q8a-39Xgeoxw&oh=00_AQaZ9Y98jlFdllUSIFzbkT9-P6Bng8sROnwJ_Rzhd774sA&oe=6B3F2D64",
       "description": "PART OUT \nI’ve  got most of the cars interior in totes put up\n"
     },
     {
@@ -200,7 +244,7 @@
       "first_seen_at": "2027-01-02T16:48:21Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1860330968584637",
-      "image_url": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.84726-6/936196036_2369922780218548_411060874735368170_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=109&ccb=1-7&_nc_sid=fee228&_nc_ohc=41-id0G6AWAQ7kNvwEejX4U&_nc_oc=AdpSTeaPDx9aWNGGC-Dl8Cr7zjhu-Kc4K8Wq-1rnuO5EtOUvwxISYvMbnCogyzndo50Hv22HwzSlqDO8ftG1nT-B&_nc_zt=14&_nc_ht=scontent-dfw5-3.xx&_nc_gid=Z8tke0-Gyr1vLqDqoQTXQw&oh=00_AQZxV4gozn1Rg3NOqeMF5DUaZ5WUpu1BsRIg1HDnvPW8Hw&oe=6B3F20CE",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.84726-6/936196036_2369922780218548_411060874735368170_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=109&ccb=1-7&_nc_sid=fee228&_nc_ohc=41-id0G6AWAQ7kNvwFbv_qc&_nc_oc=AdrWtWoG93IhpD8DCSlHmR2s0eUWbxStf2Xuhd6Z49jqSS-sg9wwWLa-z4vvKbUZrW8&_nc_zt=14&_nc_ht=scontent-phl2-1.xx&_nc_gid=9A56ZXDs5gSo2trpBGi_jw&oh=00_AQbd7fdCdPmvT70DLWE6dg4nXSDugm-1_gRghyRIjcVtSQ&oe=6B3F20CE",
       "description": "MAZDA EUNOS ROADSTER \n1.6cc, \"V-SPECIAL\"\n\nThe V-Special is highly desirable among enthusiasts for combining the nimble handling of the Mk1 Roadster!\n\n★ ONLY 85,000 UK MILES !!! ★\n(139,000 Japanese kilometres)\n\n★LAST OWNED FOR 14-YEARS & REGULARLY GARAGE STORED★\n\n★ LONG MOT  - SEPTEMBER 2027 ★\n\n★ Presented in - NEO GREEN ★\n\n★ ALLOY WHEELS FRESHLY REFURBISHED wrapped in x4 Matching tyres ★\n\n1995 L- REG - Electric windows/power steering/AirCon, Long nose crank, x2 Keys. \n\nMechanically Starts & Drives great & very reliable. Regularly serviced•New battery, Recent Service, New radiator.\n\nBodywork in"
     },
     {
@@ -222,7 +266,7 @@
       "first_seen_at": "2027-01-02T16:48:21Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1940006397164263",
-      "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.30808-6/992667929_3592741520899464_6574458611683624210_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=015a3b&_nc_ohc=cbsQgUl_Rf8Q7kNvwFR401e&_nc_oc=AdqGEW2x-b-Q1yhd2eFJBXvoUn7lATt7JcVfJNoTJIsoWgIs9bh0WBv3MeW_4p9XcbsdRZnWn-t4-7u-Iuu4jpaG&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&_nc_gid=a8H2m09IwWgS0v-uYVZUOg&oh=00_AQb_497mVbfNgfYpbz-XEacFf9cgfMjtOzStYQ0OAGYSlA&oe=6B3F177F",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/992667929_3592741520899464_6574458611683624210_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=015a3b&_nc_ohc=cbsQgUl_Rf8Q7kNvwHcUsWB&_nc_oc=Ado7HHA5ln6coCIw1t-ZraTJgu4mnWJIek0b3BwE39cGBlzdIBc8npt3ASVUBMbEbqo&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=PvLBX_8rbcwdZegwl6BO-g&oh=00_AQZnHigKWRAcUKfZkNWRfSQ6wTnQy-b7AQ0QLCnbo_qPvA&oe=6B3F177F",
       "description": "1996 Mazda MX-5 Miata Convertible – Automatic – Runs & Drives Great!\n\nLooking for a fun, affordable convertible? Check out this classic 1996 Mazda Miata! Enjoy the open road with the top down in this sporty little roadster. Perfect for weekend cruising and sunny California days!\n\nVehicle Details:\n\n1996 Mazda MX-5 Miata – Base Model\n\nAutomatic transmission\n\nConvertible\n\n154,000 miles\n\nRepainted orange – unique and eye-catching!\n\nTires in good condition\n\nRuns and drives well!\n\nCosmetic Condition:\n\nSmall crumple/dent on the front passenger-side bumper corner\n\nCracked rear brake light lens\n\nSome n"
     },
     {
@@ -244,7 +288,7 @@
       "first_seen_at": "2027-01-02T16:48:21Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1206718025342660",
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/982540392_122222024162896495_7622985087536093798_n.jpg?stp=c0.296.1152.1152a_dst-jpg_s403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=015a3b&_nc_ohc=Ove6Xx7ilxIQ7kNvwF8CWGE&_nc_oc=Adr5r0qAIeB3c3ZKiIVrHIHciYEgwgaKn8CJSuims6N0vQ-s1mTt_DG3wLHOpAboNLiFEju7ncKhkS_MxsiWQbI2&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=9yT1BsHBJKtCj0yR6uO4bg&oh=00_AQYkwmkIGz-mJbaZkor-9LXQaf0vAr0lENkJwkpqyO7K7g&oe=6B3F1803",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/982540392_122222024162896495_7622985087536093798_n.jpg?stp=c0.296.1152.1152a_dst-jpg_s403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=015a3b&_nc_ohc=Ove6Xx7ilxIQ7kNvwFSIq7x&_nc_oc=AdoCPVlAS2JsqmWuniVvRJpKODF4Bbx9zXWV5l66KZGKE3nnh05FXpmMNaWPrsIGqn4&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=yPAXESXDj1Q8a-39Xgeoxw&oh=00_AQbhR4jzDV-nwuB7gqcTqTxetJk1juGT8mK31VNXvgS8Gw&oe=6B3F1803",
       "description": "1992 Mazda Miata \n\n1.6 liter I4 Mazda Miata with 156,000 miles\n\nBrand new 1.6 l engine shipped straight from Japan and installed at 56,000 miles\n\nHas a 2.5 year warranty and 33,000 miles left on it  \n\nBrand new Enkei rpf1 wheels \nNew tires\nISR catback exhaust \nHardog Roll bar \nQuick release steering wheel with a genuine Momo montecarlo wheel \nISR short throw shifter \nTein coilovers with adjustable ride height \nRacing beat front sway bars\nBeautiful paint and body with no rust whatsoever\nHard top in great condition \nBrand new soft top that was installed only 3 months ago \n\n\nComes with OEM black "
     },
     {
@@ -266,7 +310,7 @@
       "first_seen_at": "2027-01-02T16:48:21Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2230460190839537",
-      "image_url": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.30808-6/981028281_122142163719442175_506410428012585271_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=109&ccb=1-7&_nc_sid=015a3b&_nc_ohc=lOlNeIi2VCkQ7kNvwHf84uB&_nc_oc=Adp3b-vv7vN--gN5q9euP9kagD_IowYtbmFRUN630_6u0eDyFla4e4r9_j3cNpe2PquasrRhJJm3TTGG151PtTAq&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&_nc_gid=a8H2m09IwWgS0v-uYVZUOg&oh=00_AQba-2JtbDhwkz7aN61Eubgg6cW2HA_2wfJyGUuGtwWsHQ&oe=6B3F1EDA",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/981028281_122142163719442175_506410428012585271_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=109&ccb=1-7&_nc_sid=015a3b&_nc_ohc=lOlNeIi2VCkQ7kNvwEH_bDu&_nc_oc=AdqjdbE45g8_Iwmx3XO4bPTgphiZuqWpmqnh-r0QfSCf_aHz_8dkOASo35yGBM9x3KY&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=PvLBX_8rbcwdZegwl6BO-g&oh=00_AQaF9pUYif0DAU07gXUu_jhenqtsiYeZkqCWIo2VtQdkVQ&oe=6B3F1EDA",
       "description": "1991 Mazda Miata for sale. 5 Speed Manual.\n173k miles, classic red exterior with a clean interior. Runs and drives well. Fun, lightweight NA Miata with the iconic pop-up headlights.\n\n* Clean title\n* Clean interior, has dash cracks.\n* Runs and drives great.\n*Transmission shifts well with no issues\n\nGreat weekend car or a solid platform for someone looking to build their own Miata. Getting increasingly harder to find these first generation Miatas in good condition. No rust, paint is all original.\nSoft top has some tears, has glass rear window.\n\nFeel free to reach out with any questions."
     },
     {
@@ -288,7 +332,7 @@
       "first_seen_at": "2027-01-02T16:48:21Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1534894651928295",
-      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/991229977_2650047802145676_6189481755001743038_n.jpg?stp=c0.169.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=015a3b&_nc_ohc=LkR0yTockBEQ7kNvwEbRYbr&_nc_oc=AdpRGTpBR2XwcFLjdwajCwMPmiV8pio2qo7PUK_Lm-OYJyhJEapK-CZApsHtmwjm8xTiMBYBkgbkomSmtzZgy6Zq&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&_nc_gid=9yT1BsHBJKtCj0yR6uO4bg&oh=00_AQZySiI7pF_ipRZgTgFIFuoYwx_SGJala2VL6KrLDfXGfQ&oe=6B3F0913",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/991229977_2650047802145676_6189481755001743038_n.jpg?stp=c0.169.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=015a3b&_nc_ohc=LkR0yTockBEQ7kNvwHVG-ba&_nc_oc=Adqe0x2jdvsruc42us9lblMRSuLNUY7F-USaH1Zh1h8X6qQX2Cub_L2KmanmURCQ6t0&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=yPAXESXDj1Q8a-39Xgeoxw&oh=00_AQZpkEgW702nKZAnExEsQTOQQmgrcofnotlVSJ0BkiAJ3g&oe=6B3F0913",
       "description": "91 TURBO Miata I’ll start by saying there is no title being sold on a bill of sale. Bought this car in 2023 with plans of turboing my personal car never got to it. It’s been started throughout the years starts up every time no issue(video shows first time it’s been started in 5 months) I was told the car was driven to Texas from California when the previous owner moved, then I drove it 2 hours home. Car hits boost and everything but needs a better tune, and a throttle cable wouldn’t hurt it either (it’s kind stiff) aftermarket 15” wheels with good tires, lowered on coilovers, sikky hydro ebrak"
     },
     {
@@ -310,7 +354,7 @@
       "first_seen_at": "2027-01-02T16:48:21Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/29655652397422689",
-      "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.30808-6/981277228_30275013245457256_6355466037889461089_n.jpg?stp=c0.169.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=015a3b&_nc_ohc=j0MM_2pdsdwQ7kNvwGRpJMy&_nc_oc=AdqFyQxJmf7fb5g2445x8jv3W72FHcT8ELjEWnV55uH96ZWtYJoiSIaMwQ-d1p7NX004oXrsOtdyKo2DT030Gzfl&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&_nc_gid=Z8tke0-Gyr1vLqDqoQTXQw&oh=00_AQZlnYS6r-cBjgMkxygv4XceIJ9hnXXgi8cXm7CHWWEYCA&oe=6B3EFCA9",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/981277228_30275013245457256_6355466037889461089_n.jpg?stp=c0.169.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=015a3b&_nc_ohc=j0MM_2pdsdwQ7kNvwHPYyST&_nc_oc=AdqyCfw6KskRk9L6N1Qk2TV3QQZSV8ug7F6xIwOhipZTdcrakMYGb43JmL4VQwpm5Sg&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=9A56ZXDs5gSo2trpBGi_jw&oh=00_AQZ8bK3szpXGq1etLazgiaZU1VL_9kkPPG_zqfB8CXOP4g&oe=6B3EFCA9",
       "description": "Mk1 Eunos Roadster (Mazda mx5)\n\n1991 Eunos Roadster \nNardi Steering wheel \nCustom interior \nAftermarket stereo \nAftermarket speakers \nAdjustable Coilovers \nCustom exhaust system \nAutostar Kanji wheels \nDecent tyres \nExtremely clean shell, no rot underneath \nCan come with an original Mazda hardtop for full asking price (black, heated rear screen)"
     },
     {
@@ -332,7 +376,7 @@
       "first_seen_at": "2027-01-02T16:48:21Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1891636695296772",
-      "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.30808-6/989366483_122155523793342587_6136034633430703375_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=015a3b&_nc_ohc=HXOv18z_14sQ7kNvwGqkQp4&_nc_oc=AdpFN1SIkqECO5CVYErFq3_dlt2UPq_b03t7TGqutwL2mJkOVeMdln62iefiBPr3b1SeIh2EypRv8QoZvBYPaLeC&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&_nc_gid=9yT1BsHBJKtCj0yR6uO4bg&oh=00_AQYqO0e08IlfE6PhxgevXGcZXQ1tEIJb-kEjUP0qgamYUg&oe=6B3F1EF7",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/989366483_122155523793342587_6136034633430703375_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=015a3b&_nc_ohc=HXOv18z_14sQ7kNvwHCzgv2&_nc_oc=AdrAX2YTA-cmQRcJ0ImJijJveC17fW-t14DJRIAIQaSPRXl1rLRNuMlUzyzs2KNznPU&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=yPAXESXDj1Q8a-39Xgeoxw&oh=00_AQb2DU6hVJPyUHcgzt2GWcou3pPlNNlwyxqpSPhdu_EPqg&oe=6B3F1EF7",
       "description": "The price reflects the car + parts. Just car $4000. We can talk about the parts separately.\n\nIt's just a '93 Miata with pop-up headlights in need of a new loving home. It runs and drives around just fine, just not as much as it wants or needs. Was originally bought as a father/son project that unfortunately life got in the way of. \n\nThe Good:\nHas a second 1.8L 5 speed transmission, PPF, drive shaft, and Torsen2 differential.\nExtra headlight motors\nPackage deck/Top toneau cover\n2 extra sets of front and rear bumpers\nReplacement gas tank cover/package deck panel\nFull bushing kit\nNew sway bars\nSe"
     },
     {
@@ -354,7 +398,7 @@
       "first_seen_at": "2027-01-02T16:48:21Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1194896336346314",
-      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/936467408_30378624358395945_4650884995559736018_n.jpg?stp=c0.169.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=015a3b&_nc_ohc=kOayBk7BmcgQ7kNvwFOVCVt&_nc_oc=Adojd6Ma6sV39C0jEIZkWcwXXwj1y_xlIN9O7a_ePCID2AAZA_4PT91JmHXRv5kQ5WeqjoEbEzAM7y2CxuMDNWOF&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&_nc_gid=qUQouXxe52-WF4P2QF139w&oh=00_AQaKKdU7ESYjFkNSRFKSgkE3cicdj4bo8-scZrJFmRjL3w&oe=6B3F0FEC",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/936467408_30378624358395945_4650884995559736018_n.jpg?stp=c0.169.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=015a3b&_nc_ohc=kOayBk7BmcgQ7kNvwHiWGDw&_nc_oc=AdrQdKZWVux92OxqR4RnFl-3HMW8atCWlJ4J-3DpwinuJhRAViVesLYlC38IhuZwIgc&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=lJVsrn2i5mkokzsh--uV_A&oh=00_AQayAEbhcR41PxFt0xEoJYcBDwA03D4kmfGel0Xz0vNqlQ&oe=6B3F0FEC",
       "description": "1992 Mazda Miata \nOne owner purchased in 1992\nClean title \nConvertible \nVery clean and no rust\nOnly thing changed on the car since new was the wheels, everything else is original. \nThe plastic rear window on the convertible top needs replaced. \nCar could use a polish\nInterior looks brand new\nAlways maintained including full synthetic oil changes \nRuns and drives perfect"
     },
     {
@@ -376,7 +420,7 @@
       "first_seen_at": "2027-01-02T17:44:15Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1739405984433548",
-      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/992668123_4603033849911234_599452852016847385_n.jpg?stp=c256.0.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=015a3b&_nc_ohc=7yFbjoNR924Q7kNvwE09rB2&_nc_oc=Adqk4qUkKhnDINVBI4-hFt8AAF33ZfPYmT2qiQ67z9XnK_VR8ZUVbmsRVhkj3WevjkZGjTAK9UVP45MMsZCpKhF1&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&_nc_gid=4cpq0O0RjSLVgjSI3KYbEg&oh=00_AQYqpthZl5lPrDtvxecV_jlmuEf1szVmy_JidPvcpRlM-Q&oe=6B3F23E7",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/992668123_4603033849911234_599452852016847385_n.jpg?stp=c256.0.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=015a3b&_nc_ohc=7yFbjoNR924Q7kNvwFGaN0n&_nc_oc=AdoE68X8O3YW5EGboFCKAIAdRHA7SzNOOY4NOsS6K1eDhn6HiHyP9OcCw5Xs94qY8Yw&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=5ubBYutcYFVpWoKkoMVI0g&oh=00_AQbXx-8aB9646PR4nu56kcQ4Q7r7SxCII5y52SAMoJWunA&oe=6B3F23E7",
       "description": "1991 Mazda Miata \nNo Trades \nCx racing turbo kit for the 1.6\nEngine 50,000 mile engine\nMegasquirt pnp 2 ecu\n1.6 long nose crank swap\nEagle H beam rods\nWiseco 9-4-1 pistons\nClevite rod brearings \nSupertech valve springs \nARP head studs \nSuper Miata Coolant reroute kit\n1.8 rotors and pads \nRebuilt trans\nHand brake\nWelded and strengthened 1.8 rear end 4.10 gears\nMultiple sets of wheels and used tires"
     },
     {
@@ -398,7 +442,7 @@
       "first_seen_at": "2027-01-02T16:48:21Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2560683541089564",
-      "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.30808-6/921583817_1213945784500004_260610646488888802_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=015a3b&_nc_ohc=rnspn0ksyvEQ7kNvwGneays&_nc_oc=AdpRsV-tnI4VhFnkchF2BQ8H1Hr7yUijXngGczFVDa9bg0BVKeqhxvFmfJ3-S1Ubbs0xIVmoFx-K0zDBTuoG6v58&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&_nc_gid=-tt4Ggp6EZgMmT4cNLmWEA&oh=00_AQbGyoxifCMGrnTE5E33rcDKaBu4eT1Tq4Jd4NFK8f8wXA&oe=6B3EFD0A",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/921583817_1213945784500004_260610646488888802_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=015a3b&_nc_ohc=rnspn0ksyvEQ7kNvwGlldfu&_nc_oc=AdpgPB0GYCL5vEmRfuTa1s4av4hl5Ye08X0O0HnuYAxQDTEGy3Iv2oBBq_dqokKCzgU&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=yquvXx3NDz_Z4bjGr29jaw&oh=00_AQYHnJ1P6ayadIKEfVDIcVVTGe2oG-qpP6SFSx6id7XSAQ&oe=6B3EFD0A",
       "description": "je cherche des offres pour ma mazda miata 1993\nmoteur 1.6 avec environ 280.000km \nles plus: \n-HARDTOP\n-AUCUNE mais vraiment AUCUNE rouille\n-freins refaits au grand complet en mars 2026\n-système audio complet\n-coilovers neufs de la saison passée \n-transmission à environ 160.000km (swap manuel vers juillet 2026)\n-beaucoup trop d’argent mis dessus dans mes 2 années d’ownership\n\nles moins:\n-peinture pas parfaite\n-le soft top montre de l’age et la fenêtre est déchirée (j’en ai une neuve)\n-VOITURE USA ET MENTION VGA\n-petite fuite d’huile après une ride, cam angle sensor ou gasket de couvert de valve"
     },
     {
@@ -420,7 +464,7 @@
       "first_seen_at": "2027-01-02T16:48:21Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1751644389689974",
-      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/990154780_29748268008157622_1588570306022800270_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=015a3b&_nc_ohc=8HOn7HRjZj4Q7kNvwGcx7DT&_nc_oc=AdoJma-poSG52zSTsnAYXidOWcbk9FHqymYz5BCSlVwYT_WZd2MwHEaPjXzDCu04UnIQ-p-AllNOiF7rRVJ0fBMc&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&_nc_gid=a8H2m09IwWgS0v-uYVZUOg&oh=00_AQaJw2UPLXWjg2fksbuIvUv9-XyeF3ptRMgNCHvrwwU59w&oe=6B3F053C",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/990154780_29748268008157622_1588570306022800270_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=015a3b&_nc_ohc=8HOn7HRjZj4Q7kNvwHeiIMa&_nc_oc=AdoLTzgih8dRwsHU_U7-caoYRtGsxI5Y40nLBvlkxoGVmgMArjIApNo7E9JuYcK92UI&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=PvLBX_8rbcwdZegwl6BO-g&oh=00_AQZPSX91lh4niyJvXpYFBcqEvuTiBBfnu0NkotaNjPToZw&oe=6B3F053C",
       "description": "Clean car funs fuel air mixture issue."
     },
     {
@@ -442,7 +486,7 @@
       "first_seen_at": "2027-01-02T16:48:21Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1847288093060790",
-      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/982504362_4669412283331676_488961737591329118_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=015a3b&_nc_ohc=rDp5k-a7CmQQ7kNvwF5eHII&_nc_oc=AdqD1tzSLtoKMiUGErA1sS_KqYe3cZwlRzeDydHdJ3GAdjvRQymyim8DXFlAKQxaMD6fjJcl3adm5PHQMZ-mQsgW&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&_nc_gid=a8H2m09IwWgS0v-uYVZUOg&oh=00_AQavo8CcKn_hAdZxhlKXM6mzckobaY7ImsqhWtQr--vaOQ&oe=6B3F2108",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/982504362_4669412283331676_488961737591329118_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=015a3b&_nc_ohc=rDp5k-a7CmQQ7kNvwHkXPON&_nc_oc=AdpEEksEWy_3uDcakG8hdR9q2FN4sNXBqs0DAf54f31N4MNdFacnvOSAB8CFrZnMB-M&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=PvLBX_8rbcwdZegwl6BO-g&oh=00_AQZDYP2rIDG9yaTdDd-Ip6umqDKgDRrOTGcJWnOzd0zLxQ&oe=6B3F2108",
       "description": "1992 Mazda Miata in pretty good shape. Has a little damage on front driver side door and fender. Needs back window fixed or replaced. The inside is in good condition. Car starts right up and runs good. There is a $928 back fee to get the registration to current status. $8800/ best offer."
     },
     {
@@ -464,7 +508,7 @@
       "first_seen_at": "2027-01-02T16:48:21Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2133835577319588",
-      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/990095786_1778260506966409_4645511181397530759_n.jpg?stp=c546.0.957.957a_dst-jpg_s403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=015a3b&_nc_ohc=DXbzJeVXnt8Q7kNvwGxgnOY&_nc_oc=AdpBa1THRmDyDvEtkHXvvvuny_eW0Depccue9nvOzJQgVqQq74zlP7mIqTxtob1W0crroZ4tdTLGYPtx4jfcY1FK&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&_nc_gid=4cpq0O0RjSLVgjSI3KYbEg&oh=00_AQYvuhzlivQzN1Op1zbOwEdOIBb5Sb3VxDDtwTMAZtvLaQ&oe=6B3EF598",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/990095786_1778260506966409_4645511181397530759_n.jpg?stp=c546.0.957.957a_dst-jpg_s403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=015a3b&_nc_ohc=DXbzJeVXnt8Q7kNvwG5skix&_nc_oc=AdpXQbaY9Ljnnk6ilKuJiTRGb4OODicKdb_S0lljLFStk-iAXhbfF_Ph9SKGpnqQiII&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=5ubBYutcYFVpWoKkoMVI0g&oh=00_AQbKmjV2YXJJ0PqffkeWlzcyNGTuqc0hC0GLBleg2H0t2g&oe=6B3F2DD8",
       "description": "1991 Mazda Miata interior is rough it leaks brake fluid and will start with a jump will need to be towed 2,500 OBO "
     },
     {
@@ -486,7 +530,7 @@
       "first_seen_at": "2027-01-02T16:48:21Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2647162512416814",
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/982030770_2364908597691030_3410679313212393246_n.jpg?stp=c0.223.1371.1371a_dst-jpg_s403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=015a3b&_nc_ohc=CTI5AFs9K9gQ7kNvwFNePbj&_nc_oc=AdqGkQf1C8kcrFwPkiRMe-QwZ5Thfu55GApNOtcrDsaGLWclD5EeB89p6Uy5NIs9RpkLSa8nJnPEpZQChC3p_3Ou&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=5KKoHj7izdlwVzLonBLbqw&oh=00_AQY3ChCWN80SgdiY_dtp0rAjQJiEpRXKRg_lFPGoLZb9lw&oe=6B3F04B4",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/982030770_2364908597691030_3410679313212393246_n.jpg?stp=c0.223.1371.1371a_dst-jpg_s403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=015a3b&_nc_ohc=CTI5AFs9K9gQ7kNvwGD5yca&_nc_oc=Adrn7nmewf_ZHHbHazyXNJihoMuOHYCrioKmz8pBwQqqXftPzbF-TBJRVehSuGs9QZY&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=Vs1aG0-PzkjuVxwRldt89A&oh=00_AQYsqVo0NDVCU4ojxfkwqA8Qb18qBKerTisgizPCwghIdQ&oe=6B3F04B4",
       "description": "Selling my tastefully modified 1998 Mazda MX5. \n-170,xxxkm\n-Rego until September 29th 2027\n\n\nModifications:\n-Enkei RPF1s with near new Bridgestone RE003s\n-BC coilovers\n-MX5 Mania cold air intake \n-Roll Bar\n-Sports Muffler (not loud at all but has a great tone)\n-Sony head unit with Apple CarPlay.\n-Fibreglass Hardtop with hard mounts\n\n\nServicing:\nAll Belts were changed in a major service at 164xxx\nFull service history \nJust had the car checked over by my mechanic when rego was renewed, he found no mechanical issues.\n\nFlaws:\nThe paint could do with a polish but isn’t fading anywhere. The hardtop "
     },
     {
@@ -508,7 +552,7 @@
       "first_seen_at": "2027-01-01T10:44:39Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1870337027581411",
-      "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.30808-6/936757697_2279318872652351_5379688642530859307_n.jpg?stp=c0.225.1366.1366a_dst-jpg_s403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=015a3b&_nc_ohc=Pv8af50H57kQ7kNvwEBiIVz&_nc_oc=AdojRMgUGR9UfUcRpHHiFpDeQOWK_H3aKj4UEA70WC-QJChcvIOXJLpxLMr3f3jfNAJdylRpNhJIAu3AXUV_tj2p&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&_nc_gid=5KKoHj7izdlwVzLonBLbqw&oh=00_AQbJCT1XCWcdKVSeQ5iwQlVOouzKktAjTaV3xv_GcycGnw&oe=6B3F0473",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/936757697_2279318872652351_5379688642530859307_n.jpg?stp=c0.225.1366.1366a_dst-jpg_s403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=015a3b&_nc_ohc=Pv8af50H57kQ7kNvwFOo6XJ&_nc_oc=AdpYacqNtYx7RGxA-z_g26M3MRpH6uUrMtIe0FtjGaqo-foaBMeVwpbyJSn1X_Qt490&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=Vs1aG0-PzkjuVxwRldt89A&oh=00_AQbgEMpjgwiAQaI1DbHdwT8V4WwNaSlypYI1bL1PjWKYGA&oe=6B3F0473",
       "description": "Up for sale is my partners 92’ NA6 MX-5\n\nRegularly serviced at Yaks Motorsport, has been a blast to own. She wants to get back in a Honda.\n\nModifications:\n\n- BC Gold Coilovers\n- 1.8L LSD and Rear Subframe\n- Custom Exhaust with a 100 Cell Cat\n- Hardtop\n- Brand New Soft Top\n- Sleepy Eye/Wink Module\n- Buddyclubs (Fronts) / Enkeis (Rear)\n- Genuine MOMO Wheel\n- Sony Carplay/Android Auto\n- Short Shifter (Likewise Knob not Included)\n\nMaintenance:\n\n- Rebuilt Tailshaft\n- Water Pump\n- Timing Belt, Cover Gasket + Idler and Tensioner\n- Rocker Cover Gasket\n- Plugs and Leads\n- Front Cam and Crank Seals\n- Di"
     },
     {
@@ -530,7 +574,7 @@
       "first_seen_at": "2027-01-01T09:36:31Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2467111870487024",
-      "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.30808-6/982505194_3599942303509017_467993223686424665_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=015a3b&_nc_ohc=NbETZhcFw4wQ7kNvwEHRCXu&_nc_oc=Ado45nlXb-4BrMLbEQ-X0md86_J3qnL_FoMhC70j0pScAl05Cf-pmYC0crqxCKzCa2jY8RHC4ermA-jiI8AjBfIo&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&_nc_gid=9yT1BsHBJKtCj0yR6uO4bg&oh=00_AQa7Py6PTMl4uWFYx11PbaBlehZWSWodGyQJd0k9FojSKg&oe=6B3F1537",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/982505194_3599942303509017_467993223686424665_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=015a3b&_nc_ohc=NbETZhcFw4wQ7kNvwEsI-Ag&_nc_oc=AdrwTSrVnUOziuA_yAvJrHcDWgFPdAJptu5D2IgncoxzPXmVGQO9E3BGHXRueHRS97U&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=yPAXESXDj1Q8a-39Xgeoxw&oh=00_AQYjr-82yCopuhTSahfrGn0nxxRLKTFEaNSJybhAi4DWRA&oe=6B3F1537",
       "description": "Parts car, Clean titled shell, Great frame Trans good, engine bad\n\n$500 for all, OBO"
     },
     {
@@ -552,7 +596,7 @@
       "first_seen_at": "2027-01-01T09:36:31Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1186925070618942",
-      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/934407636_1878970210112958_5258533610537614889_n.jpg?stp=c448.0.1152.1152a_dst-jpg_s403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=015a3b&_nc_ohc=Dug_6WXSZbMQ7kNvwFieNME&_nc_oc=Ados3g9W1MJxH6h3ORZ_rD64K-ruNC9YOrTFAmbbxIhXfvx3Ymq2OMmMohAOmzYjQruW6ZOkHSAnzu5ITEu9-17Y&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&_nc_gid=4cpq0O0RjSLVgjSI3KYbEg&oh=00_AQYFpQmQNyAGCA6yNq6ASrgwCmnyeIpxbB4s3tMnjEcwAw&oe=6B3F1E9D",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/934407636_1878970210112958_5258533610537614889_n.jpg?stp=c448.0.1152.1152a_dst-jpg_s403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=015a3b&_nc_ohc=Dug_6WXSZbMQ7kNvwErJ4fl&_nc_oc=Adq1zt2WD1tWlRAq7_P-Xfb5s8kD00KPpC9vSIOZek_OvHQ4htJAI80nlGJgbZHcfEU&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=5ubBYutcYFVpWoKkoMVI0g&oh=00_AQbWKb2M2dLq2L77GHfB6ux0YnIecCMn2ghaknUzXR_big&oe=6B3F1E9D",
       "description": "Runs and drives as a slight fuel issue not sure exactly what the problem is would like to trade for another manual transmission vehicle show me what you got "
     },
     {
@@ -574,7 +618,7 @@
       "first_seen_at": "2027-01-01T09:36:31Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1212250931260651",
-      "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.84726-6/981861369_1804123284765725_8443991587492301368_n.jpg?stp=c100.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=fee228&_nc_ohc=puvTcGTgOAEQ7kNvwFA_Rg8&_nc_oc=AdpV3XuP4Xy76JhDkN-crlOEvbUziIw7gqC2KmKhpm6nLIau2jFhc3ZNAxFrVhi7oFt_r88xCBziqgzNx6Na-TGF&_nc_zt=14&_nc_ht=scontent-dfw6-2.xx&_nc_gid=rLwGkWlfQTWlC4pqR8kbGg&oh=00_AQadvjKtkFON0bLUzVczDFehUOGZ2qq5q-oPnjAUnI4d5Q&oe=6B3F0060",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.84726-6/981861369_1804123284765725_8443991587492301368_n.jpg?stp=c100.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=fee228&_nc_ohc=puvTcGTgOAEQ7kNvwF_vX_9&_nc_oc=Adopyr_2d8n9Cmj-NADiLWdXW4RlwBbaMkmRPFy3zkAO93j8Imz7roSsgqHE2k2HysQ&_nc_zt=14&_nc_ht=scontent-phl2-1.xx&_nc_gid=9Cn7oYIwj6Xa9eDVwNPfJQ&oh=00_AQbXX5KDuIBzwVie5vcir2ja3a79zpdXW1qr3WmOAZmttA&oe=6B3F0060",
       "description": "137,XXX kms (unlikely to increase) \n\nThis car has been very looked after with consisent maintance and upgrades:\n\n-New radiator installed\n-Recent service including oil, alternator belt and throttle body clean \n-wheel bearing replaced\n-Cambelt up to date (at 115,006) \n-Fresh wof (no issues) \n-valid rego \n-Immobiliser installed\n-New battery\n-New soft top installed with rear glass window and demister\n-Centre console hinge has been repaired (common issue with these cars) \n-Very tidy and well maintained interior and exterior. \n\nThis car also comes with full service and repair history folder, coverin"
     },
     {
@@ -596,7 +640,7 @@
       "first_seen_at": "2027-01-01T03:19:37Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1756527816105085",
-      "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.30808-6/988920472_29727281086926457_4020366954373037144_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=015a3b&_nc_ohc=RR0tpr8NKrsQ7kNvwFrGqOc&_nc_oc=AdpbkUM6g8QTGO1HIcFI97IRmPjsGcj47CdcDfhMLnijNpS7sj4ejruLfZenFWkVVau0q8VvemU3YChE3evF51Nb&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&_nc_gid=9yT1BsHBJKtCj0yR6uO4bg&oh=00_AQZzw82npYtfBiuoNFdRzn4-lhkX3bvBR4pMWSh2Htvt1Q&oe=6B3F17E0",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/988920472_29727281086926457_4020366954373037144_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=015a3b&_nc_ohc=RR0tpr8NKrsQ7kNvwESxoBh&_nc_oc=AdpZBf-XOBWX9yZGUKvmIV-YMcPVn8mp2jfBNlRqnyWs3-JKPETersvmu1kSUp6qfLQ&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=yPAXESXDj1Q8a-39Xgeoxw&oh=00_AQaHqKHVGg0Y3Pwnca7ztSCzFvlgq6eeg8Vusl03qzxxcw&oe=6B3F17E0",
       "description": "Looking to sell or trade my 95’ Mazda Miata. It’s my current daily driver, I’m just looking to get into something a little bigger. Mostly interested in trading for something like an XJ Cherokee or some flavor of s-10 pickup. Feel free to send me an offer or ask me some more questions!\n\nRecent service includes:\n\nEngine replaced about ~20,000 miles ago\nRegular oil changes\nNew tires installed in September\nNew clutch master & slave cylinder\nReplaced shifter bushings and grommets\nNew radio, speakers & amplifier \nReplacement soft top, rain rail & seals\nWorking a/c, heat and power steering \nReplaceme"
     },
     {
@@ -618,7 +662,7 @@
       "first_seen_at": "2027-01-01T03:19:37Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1437218318486948",
-      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/983078615_4794375934218569_1650324959555491729_n.jpg?stp=dst-jpg_s843x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=015a3b&_nc_ohc=uHGTa1Otq0IQ7kNvwFweR38&_nc_oc=AdoFIYzdfc1wa-KlbeS789M3CMZzQ8O1Qll5Qr7-ikzDc-Nf-fBwDdwAHMCfsfiCM08e9j-sfbQ3e2UbhZ9lgYN8&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&_nc_gid=9yT1BsHBJKtCj0yR6uO4bg&oh=00_AQbP-ozoaWikKvTvSRJR5gl8Mwp5OJby9_6z_wS0sz8Lyg&oe=6B3EF853",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/983078615_4794375934218569_1650324959555491729_n.jpg?stp=dst-jpg_s843x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=015a3b&_nc_ohc=uHGTa1Otq0IQ7kNvwHJEUk5&_nc_oc=AdoaEY6Uqqdawu96_rqhEOUSrIF2fqhUmwHQpjpGzDyhbYZxZ_CpmYZzvDQdl7zXLzA&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=yPAXESXDj1Q8a-39Xgeoxw&oh=00_AQZyig2Raw6yBeVXSUGjz4MzCznoJu9MLsYwue5OSa0ftQ&oe=6B3F3093",
       "description": "This is a project car, it is not currently running. The previous owner replaced the struts with new ones and put these wheels on it. I bought the car with my other Miata, I was told that this Miata was previously running but the guy sent it in to a mechanic for a new radiator and timing belt but it sat for months until the guy finally just asked for it back as it is right now, I’ve done no work to this Miata but the car only has 112,000 miles on it and the internal parts seem to be in good shape.\n\nThe paint is chipping and there’re some small dents with the paint chipped off, the passenger sid"
     },
     {
@@ -640,7 +684,7 @@
       "first_seen_at": "2027-01-01T03:19:37Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1892198035430900",
-      "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.30808-6/990543983_122352224612209749_4840702305444635299_n.jpg?stp=c0.169.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=06bf00&_nc_ohc=_hqzfoReu-oQ7kNvwETJNYV&_nc_oc=AdoyIoS57K0iUA76GO-Q7Y0c34sbXPmKY2YOAHk1KOzLDLED54eH42z_ScZbEwiWq83pecCNH-PxUNWl9yxxl2I0&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&_nc_gid=Z8tke0-Gyr1vLqDqoQTXQw&oh=00_AQaPc9aIsIkL1SJAq33pLTjyXu6cR65nqqQ41taIT6TAXQ&oe=6B3F11A2",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/990543983_122352224612209749_4840702305444635299_n.jpg?stp=c0.169.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=06bf00&_nc_ohc=_hqzfoReu-oQ7kNvwEXAqgg&_nc_oc=Ado5dwvhzgedsF4SdphfC4VLN6H_dZodjeFH57WaCOO6tSfyNNke-GSyttmqbZpp-WQ&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=9A56ZXDs5gSo2trpBGi_jw&oh=00_AQbwyCIFzE7R6GAkgiQKhnC1lMX2D38WvN5HTIGugevrwg&oe=6B3F11A2",
       "description": "MAZDA MX-5 MK1 1.6 – JAPANESE IMPORT – SILVER – ONLY 68K MILES – EXTREMELY CLEAN\n\nDetails:\n\n* Mazda MX-5 MK1 (G REG) \n* 1.6 Petrol Engine \n* Japanese Import\n* Silver\n* 68,000 Miles!!\n* Manual Gearbox\n* MOT Until December 2027\n* Excellent MOT History\n\nCondition:\n\nA pretty clean example, there’s a few marks, dints and imperfections but this would make a Brilliant car for someone \n\nExcellent MOT history and a full 12 months MOT until December 2027.\n\nA lovely example of an appreciating modern classic, ideal for an enthusiast or anyone looking for a clean Mk1 MX-5.\n\nViewing and inspection welcome.\n"
     },
     {
@@ -662,7 +706,7 @@
       "first_seen_at": "2027-01-01T03:19:37Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1534396711912782",
-      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/981574891_122189415350750647_481969580853121344_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=015a3b&_nc_ohc=Y6Ot46tpqjQQ7kNvwHcg_Le&_nc_oc=AdqApRZ4oG-lt4N2QX7qHfQ4LJxRsYkCyS4owBEBgb8NZAG9rdsrhZXv0B0BzRtsX81KfeSxZj-zkypf69DStnD8&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&_nc_gid=4cpq0O0RjSLVgjSI3KYbEg&oh=00_AQZ7Lz9Sm0JeqGm0sW2Irp4d12PPAAZQlmiT4ZnK7-w7xA&oe=6B3F12A7",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/981574891_122189415350750647_481969580853121344_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=015a3b&_nc_ohc=Y6Ot46tpqjQQ7kNvwF2p-EN&_nc_oc=AdoOQK3Ce8tWN04Cb9lhYsSlBjJl_OAfuBtbU6i-yD5vQfv18s-Kz47y2TmYuc6iWLw&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=5ubBYutcYFVpWoKkoMVI0g&oh=00_AQYqUqygY-EmgiyS-atr8OqMKW2lX4pzd8nsbcUZriiazw&oe=6B3F12A7",
       "description": "1990 Mazda Miata for parts lmk what you want, engine runs and drives but has lifter tick\n\nCarpet- sold "
     },
     {
@@ -684,7 +728,7 @@
       "first_seen_at": "2027-01-01T03:19:37Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/4368675796764153",
-      "image_url": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.30808-6/981466348_10235478955741008_7835904125461673265_n.jpg?stp=c160.0.640.640a_dst-jpg_s403x403_tt6&_nc_cat=109&ccb=1-7&_nc_sid=015a3b&_nc_ohc=gCjUP6p-PAcQ7kNvwFCMT0z&_nc_oc=AdqIU1ja7PRIraTJCDsKx3FTLReVQNlwbzTL-78LCmolyZUutsTiMaCro8b-k7nCW6ly_xSzclk_cQaerMVorqr8&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&_nc_gid=Z8tke0-Gyr1vLqDqoQTXQw&oh=00_AQZPh4_CBy6NtaSWUVpCy4e1E6PumneXLxTC0Q8zDMoLtw&oe=6B3F0559",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/981466348_10235478955741008_7835904125461673265_n.jpg?stp=c160.0.640.640a_dst-jpg_s403x403_tt6&_nc_cat=109&ccb=1-7&_nc_sid=015a3b&_nc_ohc=gCjUP6p-PAcQ7kNvwHH3EIs&_nc_oc=Adp1XwQ_incy-gLiaJGvbFjhc2cxnO6je-RehXIpVytrr6njrU8jtL-vcopp1zNeaT4&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=9A56ZXDs5gSo2trpBGi_jw&oh=00_AQbjVCwQ-wveD_FWy2uHMWsY-64CYNMVjI-HEwb9idVoYQ&oe=6B3F0559",
       "description": "Early mx5. Great condition been  garaged all it’s life not seen rain this century. Only used to go to the odd car show now and then. Manual gearbox and lovely to drive. Owned since 2011 and owned by friend for many years before that. Only selling as too many cars and wife wants me too. Lots more pics on request including inside the Cills. "
     },
     {
@@ -706,7 +750,7 @@
       "first_seen_at": "2027-01-01T03:19:37Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1187632433916355",
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/939770330_29434422059584325_5344471921477835724_n.jpg?stp=c0.437.1080.1080a_dst-jpg_s403x403_tt6&_nc_cat=111&ccb=1-7&_nc_sid=015a3b&_nc_ohc=pdUdfl8hSekQ7kNvwFj9SQG&_nc_oc=AdoqeaBlu8w_OsUW8lseDLQAFBRLxVyC2QvAvx6qGOa3r0gsVBuUovhNdWZkctDJoLVRW2fGbIPWOSnRCzkN4lEZ&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=Z8tke0-Gyr1vLqDqoQTXQw&oh=00_AQYMH8-nrLutGUXbxewn8UciDuMtLvrbqmdCh_4OheTIDg&oe=6B3EF2A8",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/939770330_29434422059584325_5344471921477835724_n.jpg?stp=c0.437.1080.1080a_dst-jpg_s403x403_tt6&_nc_cat=111&ccb=1-7&_nc_sid=015a3b&_nc_ohc=U4XZXwC0ff8Q7kNvwGePx3c&_nc_oc=Adru9KEAeRxentMOyTxuKfqM4H7bjbcqx-3MdPWbHvO8ytsMACWVLZOctuErgnGOITM&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=9A56ZXDs5gSo2trpBGi_jw&oh=00_AQYPYomGNmM7IywLLXuA9ZvisSKhyEWa1CsDGLv9Lk_oAg&oe=6B3F2AE8",
       "description": "Mazda max 5 \n\n100k on the clock drives well \njust passed it's MOT no advisories "
     },
     {
@@ -728,7 +772,7 @@
       "first_seen_at": "2026-12-31T20:58:20Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2250789465549725",
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/990698363_29731158513205319_9105496128885492498_n.jpg?stp=c332.0.1385.1385a_dst-jpg_s403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=015a3b&_nc_ohc=y4j3a2v6tdUQ7kNvwE0X0Lr&_nc_oc=AdrI-YcjWTvSK3hrviBjttDPGJtCcgeHJiVpUOFquGrLNAQlHEkFmR4VUZMX_nlFUDws4q75TGQLNVtBegdHWDaI&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=9yT1BsHBJKtCj0yR6uO4bg&oh=00_AQYYDaxt1kbKN0kTelROixYaaA1KWlQ2J64dmt_FikFfwg&oe=6B3EF736",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/990698363_29731158513205319_9105496128885492498_n.jpg?stp=c332.0.1385.1385a_dst-jpg_s403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=015a3b&_nc_ohc=y4j3a2v6tdUQ7kNvwFgxDd5&_nc_oc=AdoJWF3AnPQ0aETJy2C-xHrBU7rOpeoSNQUrp02apH6vJb63p6wlI-jtMKK7wPDG7PY&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=yPAXESXDj1Q8a-39Xgeoxw&oh=00_AQYh9mH0lOF1EV-0WKRZTDa95GIf9xh51BTvCzqRO8Q6Jg&oe=6B3F2F76",
       "description": "Konig Wheels | Project Car | OBO\n\n1997 Mazda Miata MX-5 with the 1.8L engine, automatic transmission, and aprox. 182,XXX miles.\n\nSitting since 2022. It previously ran and drove. Current mechanical condition is unknown.\n\nSelling as a project car, restoration candidate\nHIGHLIGHTS:\n1.8L engine\nAutomatic transmission\nKonig aftermarket wheels\n17x8 +30 offset\n215/35/17 tires, squared setup\nQuick-release steering wheel\nAftermarket halo headlights\nClean title in hand\n\nKNOWN ISSUES:\nPreviously had a rough idle\nStripped spark plug \nPrevious O2 sensor fault\nCheck engine light was on\nStripped headlight wi"
     },
     {
@@ -750,7 +794,7 @@
       "first_seen_at": "2026-12-31T20:58:20Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1174565205330590",
-      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/939770901_4807640742801147_4913405743197790091_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=015a3b&_nc_ohc=DzrSaaR6mFAQ7kNvwHrQ00i&_nc_oc=AdqQxd8-K6SpFg_IdakmpuaCxse51cq_K8WZT_b11hqz-y88Cfqhb_Mh7-olgZK7Ryz9UzkBArGAakjabQ3HS9JM&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&_nc_gid=qUQouXxe52-WF4P2QF139w&oh=00_AQY0X8xwW2z4n_fIkKRyNnBjDgHCUX45wLo7GK4zwBqQkA&oe=6B3F0397",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/939770901_4807640742801147_4913405743197790091_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=015a3b&_nc_ohc=DzrSaaR6mFAQ7kNvwG4e4MJ&_nc_oc=AdprQ3wrafyxGeMa6Fu1efEKVEDcrX619-sZ-5nZYBYbgoI5dgQSY_ab0KNv0aX5_oU&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=lJVsrn2i5mkokzsh--uV_A&oh=00_AQb9UYAX8-meoaVh8nL30MBmA1XBpGKAkcooCheMWbDDCA&oe=6B3F0397",
       "description": "Selling my Turbocharged 1990 Mazda Miata \nThis car was turbocharged by the previous owner and I have kept it as is with slight modifications. The car will come with a soft top (no frame), hard top. Enkei rpf1 15x7 all seasons, rota grid 15x8 hankook ventus RS4, spare springs, intakes, turn signals. I am moving and am looking to sell the car for a truck. So would be interested in trades potentially. Looking for 8k OBO. I would part with the hard top if someone has a soft top plus cash\nThe good\nReliable turbocharged Miata - I have daily driven it with no major issues aside form a fuel pump repla"
     },
     {
@@ -772,7 +816,7 @@
       "first_seen_at": "2026-12-31T20:58:20Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1484126303852945",
-      "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.30808-6/939602109_4688009344822135_750944609029601876_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=06bf00&_nc_ohc=0So5B3FACWcQ7kNvwFOxppT&_nc_oc=AdpIqFfIhrddLPryIpgsiRChjQS1i3Vm3uk0PuQZhlV77mGNzbuAlQCL61MSuTrDgMtfZy40s8PEWLmjUBCIWQRw&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&_nc_gid=Z8tke0-Gyr1vLqDqoQTXQw&oh=00_AQaUxEw_PTTLBcidXlUCKQaYF4NSjvWitdTiLpCWMTG8VA&oe=6B3F0DCD",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/939602109_4688009344822135_750944609029601876_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=06bf00&_nc_ohc=0So5B3FACWcQ7kNvwFUnd4c&_nc_oc=AdqNdLLdD9TnsVvVZRMudSdzENNmU-jyfxNiaVDH92tVSY_5WGFhMMRHjyLWxEabPAM&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=9A56ZXDs5gSo2trpBGi_jw&oh=00_AQYP6BO_Hqqv_cG9hLSEeW_X-mezqb7PZydBM736VFfaLA&oe=6B3F0DCD",
       "description": "1991 Mazda MX-5 Mk1 1.6 – Supercharged – 5-Speed Manual – Japanese Import\nSadly for sale is my 1991 Mk1 Mazda MX-5 1.6, which I’ve owned for around 6 years.\n\nThis is a Japanese import, UK registered in 2000, and it currently carries its original registration, G504 FBL. some photos are blurred due to having a private reg at the time. \n\nMileage: 183,488 km (approximately 114,000 miles)\n\nMOT: Until 06/05/2027\n\nEngine: 1.6L supercharged\n\nGearbox: 5-speed manual\n\nShe’s been a fantastic car to own and is great fun both to drive and to work on. She runs and drives very well and never fails to put a s"
     },
     {
@@ -794,7 +838,7 @@
       "first_seen_at": "2026-12-31T20:58:20Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2231929688197582",
-      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/989956279_2369222303870048_2357054331883141503_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=015a3b&_nc_ohc=pjLLtc5rwSAQ7kNvwHezv8F&_nc_oc=AdpjWgry8GhCNe7uFKdD_B-8uoNiNbXTvHTMXbaND9_gMJeb6aUVuGO41LvMoXsldNSBB28Sl2gu8FZIcWaOeuXB&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&_nc_gid=4cpq0O0RjSLVgjSI3KYbEg&oh=00_AQYDxkaZ7fjmgavVI4Fa7zUuizldBbFhhAZGKaRyPGJshw&oe=6B3F2162",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/989956279_2369222303870048_2357054331883141503_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=015a3b&_nc_ohc=pjLLtc5rwSAQ7kNvwG_R8hX&_nc_oc=Adr0DXSmulqtM4wRSkmOkXVenb83CbL48lE05sFEGaI0by5YgCfU7fBLBCCX01fapAg&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=5ubBYutcYFVpWoKkoMVI0g&oh=00_AQZW2jz4rJYtiJwLeV36nLz0K3-QeRXn6KwN4YlhbJNA9A&oe=6B3F2162",
       "description": "Runs great no lights on no issues 5000 obo"
     },
     {
@@ -816,7 +860,7 @@
       "first_seen_at": "2026-12-31T20:58:20Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1677049077072620",
-      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/939414832_122366445440249324_1949536099937664262_n.jpg?stp=c0.341.886.886a_dst-jpg_s403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=015a3b&_nc_ohc=d2JC4vxQTokQ7kNvwGGkiDs&_nc_oc=AdogHQe2wmwJWoBPHwUkBjuOQ8gYNdCPVI8E5oE1sGpv--SUC4G1vL3oFN9w8PTZkxXQb2AZcWu1GWRDv_1uWB2Q&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&_nc_gid=qUQouXxe52-WF4P2QF139w&oh=00_AQbPCTawB1JHUFTg0tiDoTuGgHo5-QrF9IY_qngP-MsPSw&oe=6B3F02F9",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/939414832_122366445440249324_1949536099937664262_n.jpg?stp=c0.341.886.886a_dst-jpg_s403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=015a3b&_nc_ohc=d2JC4vxQTokQ7kNvwEH9uWl&_nc_oc=Adp-DL8knCNXYWNoejm1iKn5uCQ9lqH0vJIM-uUn-pPiDlI4xbuBvxuSoMfg2WExhKA&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=lJVsrn2i5mkokzsh--uV_A&oh=00_AQYLOKlJLvLLDL0fKCHIiHI1HewbQ2hjtA96_tbuouvJPw&oe=6B3F02F9",
       "description": "Have led head lights, new battery, new oil, has soft top and hard top\n\nHas a exhaust leak couple of little dinks driver seat is a little rough"
     },
     {
@@ -838,7 +882,7 @@
       "first_seen_at": "2026-12-31T20:58:20Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2392908761500795",
-      "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.30808-6/987030987_4792742774381885_6509673458508065908_n.jpg?stp=c0.163.1554.1554a_dst-jpg_s403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=06bf00&_nc_ohc=UplAQAC1ehUQ7kNvwF7wcP7&_nc_oc=AdpyXU9pVrtoOIRjq0WSb4i2ZYtTeYGePsfSOc8s8-tTtRBIjsZFYbVNKVf9M2pnLNW80rEx-dVRB7d01rm7I0P1&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&_nc_gid=9yT1BsHBJKtCj0yR6uO4bg&oh=00_AQa98u4_VKFb8TuIuMAjlhxgAmUTh1WUCtA55mo9Edp-AA&oe=6B3EF09B",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/987030987_4792742774381885_6509673458508065908_n.jpg?stp=c0.163.1554.1554a_dst-jpg_s403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=06bf00&_nc_ohc=UplAQAC1ehUQ7kNvwEfJTFa&_nc_oc=Ado52xoTKBARQUGqYe7cU5NS8bMoOIJfqq_LL1KaWb34AWzd4aZ19vXdQ9bSVc_laC4&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=yPAXESXDj1Q8a-39Xgeoxw&oh=00_AQajRPNAjWIsvOPz5HLxJjabHcbGRINrdQ0wNLr0CmMtXw&oe=6B3F28DB",
       "description": "The car runs and drives great. It has 173,000 miles, it shift smoothly through all of its gears and runs strong. The interior is in Great condition and the soft top has been replaced so it’s in great condition as well. The paint is chipping/scratched in several areas and the front bumper is cracked, but the frame is strong with no rust.\n\nThe car has brand new coilovers, and a list of new suspension components (as shown in the last photo) the car is a couple inches shorter than stock and it handles great. The pop-up headlights work. I just forgot to get photos with them up. The car also comes w"
     },
     {
@@ -860,7 +904,7 @@
       "first_seen_at": "2026-12-31T20:58:20Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1229768866163441",
-      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.84726-6/984566786_29774549515499194_6618321905099537087_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=fee228&_nc_ohc=4_AbZRncIQgQ7kNvwHqsn4X&_nc_oc=AdpIRhdsyfMVy_PflApsKDgcJvIiZvtp6SP8TIq7ZKhAHJSH5blVMph_uwWRuFeBwYd8jgp18iRtgMlrHqm45Lsh&_nc_zt=14&_nc_ht=scontent-dfw5-2.xx&_nc_gid=Z8tke0-Gyr1vLqDqoQTXQw&oh=00_AQYrtoIYs1d-VNQ0P2sSny6tzhZqFzmSOr3gjaY5SE2ePQ&oe=6B3EFF7F",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.84726-6/984566786_29774549515499194_6618321905099537087_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=fee228&_nc_ohc=4_AbZRncIQgQ7kNvwFRHcn4&_nc_oc=AdrH5j7Sp2Y0brZYY8iQf-fOtyrx0EB43NI1Vpzt64-EfSx-towUGXqc3RFjiWmllMA&_nc_zt=14&_nc_ht=scontent-phl2-1.xx&_nc_gid=9A56ZXDs5gSo2trpBGi_jw&oh=00_AQaU0vIAwxKrJzwWnsibYZrRptLekEl_LJyp0L8Mw7peRQ&oe=6B3EFF7F",
       "description": "1993 Mazda MX-5 · Convertible · Driven 80,000 kilometres\n\nMK1 MAZDA MX-5 / EUNOS ROADSTER – TURBO – TESTING THE WATERS\n\nTesting the waters with my MK1 MX-5. A great little car with plenty of money and work invested into the engine and modifications.\n\nThe engine has had a substantial rebuild, including the head and bottom end. Lots of work carried out at 130,500 km.\n\nENGINE / REBUILD:\n* Rebuilt bottom end\n* Rebuilt and cleaned cylinder head\n* New lifters\n* Maxspeedingrods rods\n* Full set of new engine seals\n* New gaskets throughout\n* New timing belt\n* New water pump\n* New spark plugs\n* All engi"
     },
     {
@@ -882,7 +926,7 @@
       "first_seen_at": "2026-12-31T20:58:20Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1899498381501191",
-      "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.30808-6/988457238_2411190533036580_2777450664011469049_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=015a3b&_nc_ohc=KQykJy5nrDkQ7kNvwFATGxs&_nc_oc=Adrjz4HjWZgqf79mAawqNbhSX-MbQP2BckCjdpUx89_R57vBiZpZPEOywLOwpqF6vaRpzscp43jTXoYFWX2UfS3x&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&_nc_gid=a8H2m09IwWgS0v-uYVZUOg&oh=00_AQb0od7CkflIJKB_QeLgYo-8nkb9felcLrldB4IThG4Uwg&oe=6B3F0227",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/988457238_2411190533036580_2777450664011469049_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=015a3b&_nc_ohc=KQykJy5nrDkQ7kNvwFp0Qyh&_nc_oc=AdpqTE5MeCgy343ccMsg-Lx8OUDG9_tQp6BtERILX3VVQmdrjkKFzXSbxQALFXi7mG0&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=PvLBX_8rbcwdZegwl6BO-g&oh=00_AQY8EhnmlzeniU8mrlywjAv4g4T5HIIE-elushGF0xG0gA&oe=6B3F0227",
       "description": "1994 Mazda MX5 Miata NA\nClean title\nOne owner\n103 kmiles \nNo issues, running great and looking excellent \nOriginal stock condition. \nPassed smog test, new tags.\nFirm on my price $9500\nNo trade please!"
     },
     {
@@ -904,7 +948,7 @@
       "first_seen_at": "2026-12-31T20:58:20Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1226507116565352",
-      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/939358913_2977528282623340_6061446202125073485_n.jpg?stp=c256.0.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=015a3b&_nc_ohc=rNBElJwaeGMQ7kNvwHF4-7A&_nc_oc=AdrM1diDH8iRpWL94iB_cjBNICUs5XzMI-Ei6X54PMNriJg_HHusYJRO5NMPQmDz5XGbS6azX8Jg0R1I02_v6YFm&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&_nc_gid=4cpq0O0RjSLVgjSI3KYbEg&oh=00_AQYzdlN3f95suf8VnwtWKKv90gQJuisvA_Xs01_LKW5v3w&oe=6B3F2341",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/939358913_2977528282623340_6061446202125073485_n.jpg?stp=c256.0.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=015a3b&_nc_ohc=rNBElJwaeGMQ7kNvwGksee3&_nc_oc=AdqmfCNcsXiC5L20Gg1_K9xUAH3gapUdmomRs0i2Qqq7PePiBApGoXfNSNxos6VChz0&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=5ubBYutcYFVpWoKkoMVI0g&oh=00_AQbAVk9Wnl03LVm2-xXe_6AAWsvh7x2wZFQn4tKO0K9dNw&oe=6B3F2341",
       "description": "1991 hardtop Miata was I'm the process of finishing but other projects got in the way. 1.6 with a brand new turbo, MLS head gasket, RX-7 injectors, megasquirt standalone ECU, battery relocated to the trunk, diff from a 1.8, molded widebody, hardtop, NB sways, new thermostat housing, new timing belt and timing components, bafled oil pan, engine was just resealed. Not much rust on the underchasis for it's age, quick release momo steering wheel, new spark plugs, new spark plugs wires, new flywheel bolts from Mazda and oil pan bolts, aluminum bung already added to oil pan for turbo oil return line"
     },
     {
@@ -926,7 +970,7 @@
       "first_seen_at": "2026-12-31T20:58:20Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1203511405503828",
-      "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.30808-6/929216778_1731098988645905_4263886716132397006_n.jpg?stp=c0.129.1179.1179a_dst-jpg_s403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=015a3b&_nc_ohc=yI1inTrDFVsQ7kNvwHWJbGb&_nc_oc=AdqDHBNM9INl5N8QkHUlWpScEss9TTAeedBI58OalbEVA0oGk6UPJEgrawCgL4MPHfx5jKh6G2M0DcAFDwHcXWuD&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&_nc_gid=wXRo_2ChSqBSuE3ijWtM8Q&oh=00_AQY7aufwp46a2xGjQ0zFSDh5XG5u3uU_5_uBpzhT3Qh2bQ&oe=6B3EFAB3",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/929216778_1731098988645905_4263886716132397006_n.jpg?stp=c0.129.1179.1179a_dst-jpg_s403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=015a3b&_nc_ohc=yI1inTrDFVsQ7kNvwH4rPju&_nc_oc=AdrN3nhory-L7VQf31BX4HE1pABJHYxthePsUo5Y8TamtNEo9C2LmbFNbTKY7iysGbs&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=QUt0tV19Elg9RjcreBxqrw&oh=00_AQZAOmghl01Tne1adohFBoE4ASoIe5-iQ96lErGgr3ALJg&oe=6B3F32F3",
       "description": "Here for sale is my beloved 1991 Mazda MX5 1.6 in Classic Red. This car is an immaculate example for its age and mileage, being mechanically and cosmetically superb. Has recently had a large amount of work done at Mazda Main Dealer as previous owner very rarely used the car (~5k miles in 10 years). Invoices are pictured, but work includes:\n\n- 4 BRAND NEW YOKOHAMA TYRES\n- NEW SOFT TOP\n- TIMING BELT\n- BELT TENSIONER\n- ROCKER COVER GASKET\n- WATER PUMP\n- OIL + FILTER SERVICE\n- NEW CLUTCH SYSTEM (SLAVE, MASTER, CLUTCH KIT)\n- TRANSMISSION FLUID SERVICE\n- NEW FRONT CALIPER\n\nIn my ownership, I have do"
     },
     {
@@ -948,7 +992,7 @@
       "first_seen_at": "2026-12-31T20:58:20Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1698446485406628",
-      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/940656103_1674904227636528_8570849865730779903_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=015a3b&_nc_ohc=JpVgnxK6CL4Q7kNvwHlw7rK&_nc_oc=AdoyNx1QZvYKWjorMwnLZaPdhFQoLzeCjdF8lpdMifIGVggim-y6PXNDvbrfwco-byWTpvWavoEZR6kzDB9gfYxp&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&_nc_gid=wXRo_2ChSqBSuE3ijWtM8Q&oh=00_AQbroNglLqVK3Y1DEKgquM6-cK0HVfpm2880vXdDTDWeLg&oe=6B3F1983",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/940656103_1674904227636528_8570849865730779903_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=015a3b&_nc_ohc=JpVgnxK6CL4Q7kNvwG_ipMQ&_nc_oc=AdppU08srVKi3hRU9OFOeljYhrknvtIJXeMJSf-YwaAnXw61Tp8B5lJvVFIt39FIrSw&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=QUt0tV19Elg9RjcreBxqrw&oh=00_AQaNxxzshZzylfMR_CMMbBHW6FqwMNiYE5zdupgCTA3cWA&oe=6B3F1983",
       "description": "Gorgeous collectors car\nWell looked after \nAll history included MOT \n"
     },
     {
@@ -970,7 +1014,7 @@
       "first_seen_at": "2026-12-31T20:58:20Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/41235779396036484",
-      "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.30808-6/982688492_1718226086414638_4737992613503017387_n.jpg?stp=c0.284.1187.1187a_dst-jpg_s403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=015a3b&_nc_ohc=TTrNWrgNIq0Q7kNvwGhQBWI&_nc_oc=AdoiSVq0dJrqTEG-qnmQgZxCJDsbPv5zTZXPecR6bvpuLYINCiUh8hv83ciTn_AXoaPQIAzYNYzbNStulqfkD13Z&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&_nc_gid=5KKoHj7izdlwVzLonBLbqw&oh=00_AQZbauoJIZRKvJxglwz1MRgPLoAVnpkOsUi-gzuzWt6-og&oe=6B3F0725",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/982688492_1718226086414638_4737992613503017387_n.jpg?stp=c0.284.1187.1187a_dst-jpg_s403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=015a3b&_nc_ohc=TTrNWrgNIq0Q7kNvwFPOIsc&_nc_oc=AdrfIYvy-SWtzZWO8g31nQvlLv7f-W9A5yxpZzBfPIEk8fWrK5-BOHtSlpCGcz7dx3Y&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=Vs1aG0-PzkjuVxwRldt89A&oh=00_AQZdWMuykBy1_3RYrAjaH_TMpA3K_OI3_81BlZ1R3LD-yQ&oe=6B3F0725",
       "description": "Looking to sell my 1992 Mazda MX-5 NA\n\nMods:\n\n* Lightyear hardtop\n* Work Meister M1 3P wheels\n* BC Gold coilovers\n* Top-end engine rebuild by Built By Kyle\n* NZKW reclining bucket seats\n* Pink 326 lug nuts\n* Quick-release steering wheel\n* Winky eye mod\n* Sequential indicators\n* Plus plenty more spare parts and extras\n\nThis car is wrapped in candy metallic pink white vinyl wrap from vinyl frog \n\nPlease note: The car is currently unregistered and will need to be transported on a trailer. It will be sold as-is and without rego.\n\nOpen to offers, so please feel free to message me with any questions"
     },
     {
@@ -992,8 +1036,30 @@
       "first_seen_at": "2026-12-31T20:58:20Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1911890339992514",
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/989424842_3123443647994323_5696073967405467460_n.jpg?stp=c0.296.1152.1152a_dst-jpg_s403x403_tt6&_nc_cat=111&ccb=1-7&_nc_sid=015a3b&_nc_ohc=1iaAhvObeCcQ7kNvwHelo4W&_nc_oc=AdrAXuffjNO1c76YAr1KW32cV9biXnOOhVLFjH8g_JG7ZYWhxsbXblWmwMac3CJ8FC1_eP98Ww6C9JgOfvWYCZbD&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=5KKoHj7izdlwVzLonBLbqw&oh=00_AQaqE2HthsWcgw7EhkhPcaSGE3nfA3ZJr72EIMVL_q9k4A&oe=6B3F2028",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/989424842_3123443647994323_5696073967405467460_n.jpg?stp=c0.296.1152.1152a_dst-jpg_s403x403_tt6&_nc_cat=111&ccb=1-7&_nc_sid=015a3b&_nc_ohc=1iaAhvObeCcQ7kNvwHBi2vi&_nc_oc=AdpIDn3rh7_tUuwE5U8LffPaawsWwlfUw8IYi5u-H6oOHHBbDwJV0EEZjZRgZsZrzZ0&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=Vs1aG0-PzkjuVxwRldt89A&oh=00_AQa9nMwtnGjM6MwnSPVQ0z6onfS3-JTAotARZsnJHbfapg&oe=6B3F2028",
       "description": "MX5 \n1993 Mazda mx5 na6 (long nose)\n!!!HARDTOP NOT FOR SALE SEPARATELY!!! UNLESS it bought without the top \nAll info in photos\nOnly selling as I no longer drive due to having a child and have to many projects. \n\nDon’t be fooled paint isn’t perfect by any means. Would recommend wetsand/claybar on entire car and a good buff/polish at the least. But is fine for daily use or track use. Has a few dings and scratch’s and a dint in passo quarter (do have walk around video and more photos) \n\nNo rego \nNo RWC\nSold as is where is condition\nStarts, stops, drives etc but wouldn’t recommend driving home as "
+    },
+    {
+      "id": "4444629782444200",
+      "category": "mk1-cars",
+      "title": "1991 Mazda MX-5",
+      "price_gbp": 5351.38,
+      "price_text": "$6,800",
+      "currency": "USD",
+      "price_original": 6800.0,
+      "region": "US Central",
+      "location": "Whiteman Air Force Base, MO",
+      "distance": "6,600 km",
+      "condition": "Used",
+      "year": 1991,
+      "mileage": "119K miles",
+      "transmission": "manual",
+      "listed_at": "2026-12-31T01:37:15.000Z",
+      "first_seen_at": "2026-12-31T20:58:20Z",
+      "status": "Available",
+      "url": "https://www.facebook.com/marketplace/item/4444629782444200",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/989835761_1228685469838410_863000126715961934_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=111&ccb=1-7&_nc_sid=015a3b&_nc_ohc=HwbR_VVjLvgQ7kNvwHkYDZ9&_nc_oc=Adp_Kwe4NW1N-A1LQzCM8Chu1Lnj0tegRkBt1-utUaHhjBTnA6IdVNbc7sp4wvMrV9w&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=lJVsrn2i5mkokzsh--uV_A&oh=00_AQZ0DDJmjMgNCwtT9UDM0CYL99So68uFpYHyqpF0wk9Vwg&oe=6B3F2B6E",
+      "description": "NO RUST\n1991 Mazda Miata with kansei knp rims and new tires\nNew Softop\nClean title\nAll fluids good\nClutch and starter getting replaced in a couple days\nHave a front lip, skirts and diffuser that i can add too.\n\nCar was originally red and previous owner painted it white and didnt do a great job."
     },
     {
       "id": "1597112375598088",
@@ -1014,7 +1080,7 @@
       "first_seen_at": "2026-12-31T20:58:20Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1597112375598088",
-      "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.84726-6/990773638_1634960148392209_4708757387643072575_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=fee228&_nc_ohc=rMi206c8pj4Q7kNvwGmslzN&_nc_oc=AdoQwR9q4Jbq3e2Z2yJDTek0OvU-GsJTmGNoYV_mlIlSP7LUxkZP6MKQGzU7CDl52SrMhOgYesZqpyykiXLeOVA8&_nc_zt=14&_nc_ht=scontent-dfw6-2.xx&_nc_gid=rLwGkWlfQTWlC4pqR8kbGg&oh=00_AQbsxn3RL3vj5UVNt74GUClBlyY8uG0Em4fSs3gseCDKfQ&oe=6B3EF243",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.84726-6/990773638_1634960148392209_4708757387643072575_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=fee228&_nc_ohc=rMi206c8pj4Q7kNvwEM1cgD&_nc_oc=AdquTSWh_nax614ryiAXN9Wnu-AYHvf3chr-goJjar6t33smQpLThuAts9JdJBQKJ_o&_nc_zt=14&_nc_ht=scontent-phl2-1.xx&_nc_gid=9Cn7oYIwj6Xa9eDVwNPfJQ&oh=00_AQY-q0G8UqVYNWueDLiPy8mquT1-UKl1POY9dlOXdp-N-w&oe=6B3F2A83",
       "description": "Only 97,150kms\nA unique piece that doesn't come in this low kms anymore.\n\n*Finance repayment From $113 a week,\nfrom maximum 5 years term\nSubject to individuals credit\n\n*Or $20,575 one off payment\n\n*TRADE-INS WELCOME\n\nWhat we offer for your payment options & extra:\n*FINANCE\n0 deposit will suits you for budget consideration. We offer couple of options for finance, get the pre-approval for your new car in few minutes, easy and fast. The best deal of MBI are also offered for driving in peace of mind.\n\n*ON ROAD COST (included in price)\nIncludes vehicle registration with 6 months, service, warrant o"
     },
     {
@@ -1036,7 +1102,7 @@
       "first_seen_at": "2026-12-31T20:58:20Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1884718675905541",
-      "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.30808-6/939358733_1905251947279970_944706546689922409_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=015a3b&_nc_ohc=0EFX_mf_U_wQ7kNvwGu4h-b&_nc_oc=AdovkVQZ3HzRlzIQKoeJoczGOpMb6eDwc7VpoJwEHbNfEKAEqZHAG_yDpFRx_hH9b6-39tMi8FdveNh99_m7jIOd&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&_nc_gid=9yT1BsHBJKtCj0yR6uO4bg&oh=00_AQZ0WPMhIWLnAmD76yFiZZnodzk7yZ0QQ8oHD2Apw0vJjQ&oe=6B3EF810",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/939358733_1905251947279970_944706546689922409_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=015a3b&_nc_ohc=0EFX_mf_U_wQ7kNvwFXaiTv&_nc_oc=Adpm5whoTigKKbYvyXiyaCzQzh1yeSGo_jzyTB_xCMnhotdmqrMs30gcAqyNbnu1Xn4&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=yPAXESXDj1Q8a-39Xgeoxw&oh=00_AQa5vrr8pWoAg7n8mmDDy55z3j0pUvHTAflzApyNZC0DXQ&oe=6B3F3050",
       "description": "96 miata with low mileage. It does have a bonded title. The guy i bought it from was in the hospital and his family couldnt find it. I have done a bunch of upgrades and replaced a lot of stuff. Runs great, shifts great. Its not perfect, but a great start. Message me with any questions. Can send upgrade lists or e,tra photos, videos etc. Price is obo within reason. I will not part out or sell stuff off of it."
     },
     {
@@ -1058,7 +1124,7 @@
       "first_seen_at": "2026-12-31T20:58:20Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1007340322176425",
-      "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.30808-6/981719710_1204869131883023_2684376167104688357_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=06bf00&_nc_ohc=k946NZvlRq0Q7kNvwEOiHHG&_nc_oc=AdqEktdTC9Zy-P4N5QSWTCbS_V8P0gyZpglw8cR_4ZMTUdavl8rN78ST3C6IXnwCX8s3r9IJsyVRqNCbQXaMxwFw&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&_nc_gid=wXRo_2ChSqBSuE3ijWtM8Q&oh=00_AQZ4xB5jDCTu_mnUlsIvIQC0Tr1zR1Uj84Xd9ESE2PDc-g&oe=6B3F2159",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/981719710_1204869131883023_2684376167104688357_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=06bf00&_nc_ohc=k946NZvlRq0Q7kNvwH8u0tr&_nc_oc=AdoYYJnkyL6OtwRNXm1JcOr-2dJ296BxO_IknDRfwLsjFxk82RFTlW3mSAiABSJs8Xo&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=QUt0tV19Elg9RjcreBxqrw&oh=00_AQb8AsbMiTpeb2XjmruqgnnZ4o6KgX7VhODmlvs9M95b1w&oe=6B3F2159",
       "description": "MK1 MAZDA MX-5 / EUNOS ROADSTER – TURBO \n\nTesting the waters with my MK1 MX-5. A great little car with plenty of money and work invested into the engine and modifications.\n\nThe engine has had a substantial rebuild, including the head and bottom end. Lots of work carried out at 130,500 km.\n\nENGINE / REBUILD:\n* Rebuilt bottom end\n* Rebuilt and cleaned cylinder head\n* New lifters\n* Maxspeedingrods rods\n* Full set of new engine seals\n* New gaskets throughout\n* New timing belt\n* New water pump\n* New spark plugs\n* All engine work completed at 130,500 km\n* Turbocharged setup\n* RX-8 injectors\n* Audi R"
     },
     {
@@ -1080,7 +1146,7 @@
       "first_seen_at": "2026-12-31T20:58:20Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1863521039112195",
-      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/982538523_1993350101632782_5292507589626640832_n.jpg?stp=c0.104.1256.1256a_dst-jpg_s403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=015a3b&_nc_ohc=iAEUjLQHd_AQ7kNvwHahEUo&_nc_oc=AdrJdY6ms5MVYOPl7Fdx18UN0N_mSqPc66PlJIAlFADlwZUFG_s3Uc95pv3SWUiaZSmT9iylryb__o4NQs7Q0bh_&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&_nc_gid=ODsELSFTTw-vjXGxILDYrQ&oh=00_AQY7CzKVCtMKL0KJexWMd3gXYBWmizuzTJ8rYTCayxwusg&oe=6B3F238D",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/982538523_1993350101632782_5292507589626640832_n.jpg?stp=c0.104.1256.1256a_dst-jpg_s403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=015a3b&_nc_ohc=iAEUjLQHd_AQ7kNvwHk86cK&_nc_oc=Adpmu6lGfQ6WUkW2jmcGId7Adqsce05KZ88BI5uESk1OuTF6_cm7W5P6aSlDyBhaQjo&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=1Auxxa14eqUNZBEw7SBQMQ&oh=00_AQbnnz95yNroDhusWCl8KOpIWJkX3FssSBY7m6qTmaqdxQ&oe=6B3F238D",
       "description": "Je vends ma Mazda MX-5 NA 1.6 90 CH – Édition limitée COSMO, dans sa très belle configuration rouge bordeaux / intérieur cuir beige / capote beige.\n\nÉdition COSMO produite à seulement 530 exemplaires pour le marché allemand.\n\nAnnée de mise en circulation : 1996\nPremière mise en circulation : 11/07/1996\nKilométrage d’origine : 74 600 KM, très peu évolutifs.\n\nC’est une 2 places, équipée du moteur essence 1.6 16V 90 CH (66 kW) et d’une boîte manuelle 5 rapports.\n\nModèle extrêmement rare sur le marché français, avec actuellement un seul autre exemplaire identifié à la vente en France.\n\nLa carrosse"
     },
     {
@@ -1102,7 +1168,7 @@
       "first_seen_at": "2026-12-30T12:17:44Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1663749845499192",
-      "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.30808-6/936862269_10237477641541049_7447338914318587864_n.jpg?stp=c0.159.1247.1247a_dst-jpg_s403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=015a3b&_nc_ohc=FTb1-tOy8B4Q7kNvwGAMGmg&_nc_oc=AdoeKUzfd0yb-TdSRClzQhJO7Mln0bRAbDNgrgG6cW-yS-o1x16D41yQrhkDCQ2lC0S-Wm0Bn-IZFxCvT32vAhvy&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&_nc_gid=wXRo_2ChSqBSuE3ijWtM8Q&oh=00_AQbEGokgDPXVYxGDBfG2wj_lQJew6F68BvB6qJ5YlnYPHw&oe=6B3EF57D",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/936862269_10237477641541049_7447338914318587864_n.jpg?stp=c0.159.1247.1247a_dst-jpg_s403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=015a3b&_nc_ohc=FTb1-tOy8B4Q7kNvwFvu4Xg&_nc_oc=AdosjzNuB5Debvy5wZ-4ui76G-p45XhBK-I4wvSFFnIoxb3Jyt-gM4ne8FxbQqYmMFA&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=QUt0tV19Elg9RjcreBxqrw&oh=00_AQYubZ-PWH-O5WRYhWrEoGCz3WnOuXbPJX9rHK-SiF8hug&oe=6B3F2DBD",
       "description": "1997 Mazda MX-5 1.8 Supercharged | 200BHP | £6,500 ONO\n\n*Note-unrealistic or lowball offers won’t be entertained* \n\nBlack Mk1 MX-5 with a supercharged 1.8 engine built by Abbey Motorsport, producing approximately 200bhp. (It was tested on the dyno)\n75k mileage \nComes with all paperwork. \n\nKept in an airlock garage for 19 years by the previous owner, with a complete history file. The underside has been undersealed, and previous small sill rust issues were addressed by the previous owner.\n\nPreviously owned by a classic car enthusiast who treated it as one of his pride and joys. A lot of money ha"
     },
     {
@@ -1124,7 +1190,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/30819613547628115",
-      "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.84726-6/938529298_1115778401483893_5474368919927168689_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=fee228&_nc_ohc=iSHXmX7ineIQ7kNvwEoPQu1&_nc_oc=AdoDvPbseRZRjcf7yFpzJM2ro-O9z2qHPUXNY-0sp-QNcV765Lenqdvmr6VCBH-wOokzjI9SDuEE18bja22ruOKK&_nc_zt=14&_nc_ht=scontent-dfw6-1.xx&_nc_gid=hjEy0opj3iNGL3q9WqqWFg&oh=00_AQbiYMNascS-4f0W79toU4eqXTs3P1VZ4Ewhu40RYg_3Pg&oe=6B3F0CCF",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.84726-6/938529298_1115778401483893_5474368919927168689_n.jpg?stp=c0.67.403.403a_dst-jpg_p403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=fee228&_nc_ohc=iSHXmX7ineIQ7kNvwHrqP00&_nc_oc=AdqyjDGs5k59d8PgkYCVi0ji87K_2wKcDxEjv5EkEyYmvNiziToQwXWzJgjeqJn0yg8&_nc_zt=14&_nc_ht=scontent-phl2-1.xx&_nc_gid=e1XHMVa2_n0wGxJZXiixaw&oh=00_AQZfYayCVhgk3sGdinXakpuyrn9eToMoQB_I2cLPcFOdig&oe=6B3F0CCF",
       "description": "93 eunos roadster rolling body, \n\nfirst and foremost DOES NOT COME WITH HARDTOP.\n\npersonal import japanese Eunos Roadster, body has done 125,000km,  to address the elephant in the room no it doesnt have a motor, gearbox or driveshaft, and the bumpers are missing as are the headlights as it previously had a FD3S front fitted to it, it does not come with the RX7 front at all so dont bother asking, \n\nthe good\nits registered,\nimported with condition 301 meaning its exempted from ADR and fitment of a compliance plate\nit has a torsen NA8 LSD rebuilt from garage5 in nz using 3.6 ratio and all new gea"
     },
     {
@@ -1146,7 +1212,7 @@
       "first_seen_at": "2026-12-29T23:05:05Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1787375772326575",
-      "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.30808-6/938410255_122277843524111039_3649532427017022444_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=015a3b&_nc_ohc=tpfuWKN9_cQQ7kNvwGrTPoc&_nc_oc=AdrdjmupZEoWH5RqofWg_zGSmqNap0N_beyAAYVet3Nvvv5YYbc8QNBIx-M_VV1LqPocwD2nVTr-5xm24PnSD4uN&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&_nc_gid=wXRo_2ChSqBSuE3ijWtM8Q&oh=00_AQasbGamCfm7HfzzdpsCoTyMqtdEQXCO99GkpzMiaHiFHQ&oe=6B3F16A6",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/938410255_122277843524111039_3649532427017022444_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=108&ccb=1-7&_nc_sid=015a3b&_nc_ohc=tpfuWKN9_cQQ7kNvwEulqeG&_nc_oc=AdrMv8a9SxoeapQMBopjowI1Nr44KviAb2Z-D0aAnYP-_ZVS_1p2s9MpA6A1vCQbEfE&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=QUt0tV19Elg9RjcreBxqrw&oh=00_AQZBFtR_jmuiMnL6oTupA3jQ4su9wA6H9r6LK4CLY1SgHw&oe=6B3F16A6",
       "description": "Selling on behalf of my grandad\n1997 Mazda mx5 1.8\nComes with a silver hardtop roof in good condition\nVery nice example \nSpotless underneath, no rust \nSoft top is in good condition \nFresh mot on sale \n£6000 \nCar is located on the isle of wight"
     },
     {
@@ -1168,7 +1234,7 @@
       "first_seen_at": "2026-12-29T15:05:09Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/4533282200321517",
-      "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.30808-6/981973804_1799457004458246_5237899342675440677_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=015a3b&_nc_ohc=WySx66px2EgQ7kNvwGXtHb0&_nc_oc=AdqD042oiPZ5JNxrwqLE_vzdVe91Z9Shqpsje5gH4Fr_OdnfWpd1FioN6Hqm02YmQy2TnrVrPigfcRKW1pRilaO8&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&_nc_gid=wXRo_2ChSqBSuE3ijWtM8Q&oh=00_AQYEhoxXbFAaD8an16JZEcaKAk9DLzSfIYSMmlhVrsfUpw&oe=6B3EF2C2",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/981973804_1799457004458246_5237899342675440677_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=015a3b&_nc_ohc=WySx66px2EgQ7kNvwEryuGx&_nc_oc=AdrzwP5EN7rZm9XqykAsbCJxK-Nh2iR2g_TtpXRyIM76OabvSK0lO2Ui25l5JPk92IU&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=QUt0tV19Elg9RjcreBxqrw&oh=00_AQYLiLzuTp0I0PwWhIeaJvXnS5S_kwFHaPm1w1H-QdCnGw&oe=6B3F2B02",
       "description": "Automatic Mx5 rare model, selling as just dont have the time for it anymore after buying a new car and dont have the money to do anything with it has the usual rust on the cills and arches and work has been started cutting parts of the rust off but never got around to finishing it and is sat in a garage in Keighley."
     },
     {
@@ -1190,7 +1256,7 @@
       "first_seen_at": "2026-12-29T15:05:09Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1211851057928803",
-      "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.84726-6/988699136_1188827987472402_262381394972299864_n.jpg?stp=c0.66.403.403a_dst-jpg_p403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=fee228&_nc_ohc=qvpmnbTZGM0Q7kNvwFvVCQ9&_nc_oc=AdqsK6WdJoYd-uEF6vzaHd9x5CE0XGjoNBW_U8W3VmCgrhuKL_BMjW8lhOYX8j1hemVDPTHfvqi2TQ_s0WMuN9IB&_nc_zt=14&_nc_ht=scontent-dfw6-1.xx&_nc_gid=wXRo_2ChSqBSuE3ijWtM8Q&oh=00_AQbYFMuMm17UVBJpLFHP7Xgq3O-_o5eobJ6w4aI3EI57sg&oe=6B3F1992",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.84726-6/988699136_1188827987472402_262381394972299864_n.jpg?stp=c0.66.403.403a_dst-jpg_p403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=fee228&_nc_ohc=qvpmnbTZGM0Q7kNvwHwwsaa&_nc_oc=AdrFIUNHLj_ivRmp6obOkSg3kTWlITH6aXtg-yrf15U6VV8MW9PeyQ6S1KJ30cBCy0k&_nc_zt=14&_nc_ht=scontent-phl2-1.xx&_nc_gid=QUt0tV19Elg9RjcreBxqrw&oh=00_AQZ22qbcbj6uq-gwAinb5dgdZCTQe2G9mJzI6bFjgR1UiQ&oe=6B3F1992",
       "description": "this is a one off mx5 having a fully forged z20leh vauxhall engine. vauxhall omega 5 speed box. other mods inc\naftermarket front bumper\ntubular front subframe\nextended front balljoints\nmeister r coilovers\nmaxx ecu sport\nkaaz lsd\nhalf cage\nWilwood discs and calipers front and rear just had new 2mm chassis rails fitted (properly)\nThis has been a 3yr project and I am now done with it. It’s ready to go 500+ bhp and would be one of the quickest mx5s in the uk still being reliable it is currently motd and I’ve probably missed things"
     },
     {
@@ -1212,7 +1278,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/30086713187591345",
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/934106696_4597307497149991_367235674616602958_n.jpg?stp=c257.0.1535.1535a_dst-jpg_s403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=015a3b&_nc_ohc=CJmOMR-1II4Q7kNvwEHPzB-&_nc_oc=AdpbH8kEUYOOupDmcWE_8vbHq3UgVnwsVUBehDAiBQblARRTxZhosstbBOUlTe5i-ROXEzPhkod0gF83HtADMVbU&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=-tt4Ggp6EZgMmT4cNLmWEA&oh=00_AQYIuW6yMn67-Rb45gnDcML2SCR0F_qYA0rve0274qnnsA&oe=6B3F2225",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/934106696_4597307497149991_367235674616602958_n.jpg?stp=c257.0.1535.1535a_dst-jpg_s403x403_tt6&_nc_cat=105&ccb=1-7&_nc_sid=015a3b&_nc_ohc=CJmOMR-1II4Q7kNvwGA1LNT&_nc_oc=AdrPi0ouzwFhHZ8B_aM7Hr4r9lYkz1JK8j1ZMEZ-uCPWkIVyNBR0mPucKN_L5oobhr0&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=yquvXx3NDz_Z4bjGr29jaw&oh=00_AQaXEMMjdL7PNzs9wocXDifkhoiTmrdSl3mcJ_uPYBssiw&oe=6B3F2225",
       "description": "1990 Mazda MX-5 Miata NA 1.6L – 5-Speed Manual\n\nSelling my 1990 Mazda MX-5 Miata, the first-generation NA model with the classic pop-up headlights.\n\n- 208,200 km\n- 5-speed manual transmission\n- Grey exterior\n- No rust\n- Soft top in good condition – no leaks\n- Mechanically in very good condition\n\nRecently replaced parts:\n\n- Front and rear brake rotors\n- Brake pads\n- Clutch master and slave cylinders\n- Rear struts (both sides)\n- Thermostat\n- Valve cover gasket\n- Camshaft position sensor O-ring\n- Air filter and oil filter\n- Inner shift boot\n- Door window weatherstrip seals (left and right)\n- New "
     },
     {
@@ -1234,30 +1300,8 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1643897704209398",
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.30808-6/987086639_10243074189704943_2701440548453522289_n.jpg?stp=c0.169.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=111&ccb=1-7&_nc_sid=015a3b&_nc_ohc=GlQUg0oJt-gQ7kNvwHCrxvS&_nc_oc=Adp251i1ZCuhEzcmQrcbLSZHbcca_ElasV6rYiGIXpo2RS-4mBD7Hy0oh_8_KQ3OB5cSG3pxwgeHMJ9kvyMAa9Po&_nc_zt=23&_nc_ht=scontent-dfw5-1.xx&_nc_gid=-tt4Ggp6EZgMmT4cNLmWEA&oh=00_AQauCvZJYKXJvRG5bn8g-TiRslX7jeBvwYqWluuXV_Dblg&oe=6B3F062B",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/987086639_10243074189704943_2701440548453522289_n.jpg?stp=c0.169.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=111&ccb=1-7&_nc_sid=015a3b&_nc_ohc=GlQUg0oJt-gQ7kNvwGpwi-5&_nc_oc=Adoctzp_av1lc9l5LBgA0HC93M4MP9VASTOEdSitV0G2lpeOwaXfksaKpH7xipW39yw&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=yquvXx3NDz_Z4bjGr29jaw&oh=00_AQaD-Iw5ndTxR-SkYaHAhVwMXM655e6a1tl8YAQSVyePrg&oe=6B3F062B",
       "description": "Mazda Miata ingine parts "
-    },
-    {
-      "id": "1437242574933381",
-      "category": "mk1-cars",
-      "title": "1998 Mazda MX-5",
-      "price_gbp": 500.0,
-      "price_text": "£500",
-      "currency": "GBP",
-      "price_original": 500.0,
-      "region": "UK",
-      "location": "Scunthorpe, South Humberside",
-      "distance": "310 km",
-      "condition": "Used",
-      "year": 1998,
-      "mileage": "180K km",
-      "transmission": "manual",
-      "listed_at": "2026-12-28T13:11:59.000Z",
-      "first_seen_at": "2026-12-28T16:39:07Z",
-      "status": "Available",
-      "url": "https://www.facebook.com/marketplace/item/1437242574933381",
-      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/938275791_29473322725683383_3553095768963915271_n.jpg?stp=c0.290.720.720a_dst-jpg_s403x403_tt6&_nc_cat=104&ccb=1-7&_nc_sid=015a3b&_nc_ohc=JzBsn_YGraEQ7kNvwGhuYRn&_nc_oc=AdqTOUvWzFz7wEMTEOt9Z-7Y92zsCaVLUcO7X5a-is6cWkMWtV-Q-8tejhrecmgmyo53ItEOX3k5twf1_PvIrZ87&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&_nc_gid=wXRo_2ChSqBSuE3ijWtM8Q&oh=00_AQboZaktJB9sI88mADoAw7NV3cvifaLPdkFT0JWNFLVoqg&oe=6B3F2193",
-      "description": "MX-5 oval drift rod 1.8 needs a new head fitting as it slipped a tooth and has done the valves I am not going to get the work done to it for a while so it's up nice and cheap for £500 not a penny less in cash or willing to swap for something motor related track or road going it was a quick car I managed a 2nd in my first time out in it with a grid of 22 and started from the back @highlight please tag away the car is located  at Dn173LF"
     },
     {
       "id": "1922698962239062",
@@ -1278,7 +1322,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1922698962239062",
-      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.84726-6/982726511_1077058318739617_4258083869145447956_n.jpg?stp=c156.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=fee228&_nc_ohc=wFls6F2V0osQ7kNvwGa_2Dd&_nc_oc=Adq7AULCn5elPgRIemUp1BkAGU6KIORX_WJteVoO08wFgnIigpwlT_x3f_qx4xKLQHtGixpniUTCXhSB4WMp0xXR&_nc_zt=14&_nc_ht=scontent-dfw5-2.xx&_nc_gid=rLwGkWlfQTWlC4pqR8kbGg&oh=00_AQaMbn8QXLFq30xBkFj5G5EV8Op7PJLx0ofGKhyWqySV6Q&oe=6B3EEF80",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.84726-6/982726511_1077058318739617_4258083869145447956_n.jpg?stp=c156.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=fee228&_nc_ohc=wFls6F2V0osQ7kNvwHO0zGQ&_nc_oc=AdqMkjdmBx4lUyDmmc1TQMTIDHEI0XK1gwZ1j9xonQb10am1bpz6IEAAk4D5lc5ITuE&_nc_zt=14&_nc_ht=scontent-phl2-1.xx&_nc_gid=9Cn7oYIwj6Xa9eDVwNPfJQ&oh=00_AQbfF35rK4BgHVz_uiXGEmlq7kJAFtgbWtVmavf5AOy7YA&oe=6B3F27C0",
       "description": "No swaps. Something a bit different than your typical MX5. Regretful sale, selling as I need to make space in the shed for a work vehicle. I purchased the vehicle already modified back in 2024 but have made several improvements such as rust repairs to the sills (many photos of the process available to serious buyers), and a replacement engine. The car runs and handles great but it's an old vehicle now so is of course sold as is where is.\n \n \nVehicle Details:\n \n- Individual throttle bodies (custom setup) with a 3D-printed intake plenum for a pod filter (fusion file available). I haven't run the"
     },
     {
@@ -1300,7 +1344,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2187219148602398",
-      "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.84726-6/935469795_1714880637008295_5411402019542031088_n.jpg?stp=c156.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=fee228&_nc_ohc=ruhIWMPmPr4Q7kNvwH_hngf&_nc_oc=Adqapi0yWZ0IVGrL7lRkuqd2xnuh-n-JvrBJPv4Kak_OGQbJreRlj3MykYygIyEQgmgO1OwCP2PJwgv1ezSLkaGj&_nc_zt=14&_nc_ht=scontent-dfw6-2.xx&_nc_gid=rLwGkWlfQTWlC4pqR8kbGg&oh=00_AQYoO7YNNzwybHEdN2_YM-OA3bakgqufYLOT7K2_usXjOw&oe=6B3EFCE9",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.84726-6/935469795_1714880637008295_5411402019542031088_n.jpg?stp=c156.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=fee228&_nc_ohc=ruhIWMPmPr4Q7kNvwGmp9XZ&_nc_oc=AdqHj77aLLezbQ_IcFUHRQ1jzxKUNt2d-RZ7JH197YbDwCXWbNUPblHIr6bE57OuVb4&_nc_zt=14&_nc_ht=scontent-phl2-1.xx&_nc_gid=9Cn7oYIwj6Xa9eDVwNPfJQ&oh=00_AQYc0nAj4J1IaZN8OtT37r1C772q1ePuscildN_SxYcz9A&oe=6B3EFCE9",
       "description": "Great fun car for summer. \n\nComes with colour coded hard top. \n\nAlso have Mazda Bag\n\n6 months Rego , new WoF\nNew tyres recently\nNo swaps"
     },
     {
@@ -1322,7 +1366,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2269544516929995",
-      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.84726-6/981324497_2837304199997528_6298334474022722811_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=fee228&_nc_ohc=kjNAFWb5tXIQ7kNvwF60wTN&_nc_oc=AdrteaT4EFhVR8DVPRwUsqaibbCs2ZTpP7-ZK9HavUTs-TpX9qzUmqPdw0P2pWjZBsHcMbQMUO0joNG0gXoCzKlT&_nc_zt=14&_nc_ht=scontent-dfw5-2.xx&_nc_gid=rLwGkWlfQTWlC4pqR8kbGg&oh=00_AQabK8btBwnBagKElxNqpnXllbiJ1VXLXe88vlbkwb0bIQ&oe=6B3EFEC5",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.84726-6/981324497_2837304199997528_6298334474022722811_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=fee228&_nc_ohc=kjNAFWb5tXIQ7kNvwGpPE8A&_nc_oc=Adp3tMYvvjZhzXXfkSXfIeSEbHBonDc6OpLN-y6RYjGvIPJ1Zx6wLb4asRIf1nifTeE&_nc_zt=14&_nc_ht=scontent-phl2-1.xx&_nc_gid=9Cn7oYIwj6Xa9eDVwNPfJQ&oh=00_AQbnH-gEvXhmbdFbB9CusGOs7ik61KVPr9HJWjVwUhL-Vg&oe=6B3EFEC5",
       "description": "$9999 ono\nBose radio and Bose speakers. New battery.\nContact me via txt on zero-two-one-three-one-six-two-one-six. Happy to answer all your questions..."
     },
     {
@@ -1344,7 +1388,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1345463681045784",
-      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/939739025_10228578594008869_3309128263926811182_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=015a3b&_nc_ohc=i0aGBiyQuxAQ7kNvwF2fPOG&_nc_oc=Adq-xtsuJSOKwFl4Z1i5hdykKx6EoIZjnx_27wGhFwU-uiBDAE1oIU-aLxld6rsoEn_ujuIVXTdaAFLKuc-5mhoW&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&_nc_gid=XQdlmsFwcg37DYOSMKms9g&oh=00_AQas2HqHVE8SBa1GvYPYXbSJzW5-YxeRlTuYeZHfCPLC-Q&oe=6B3F1568",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/939739025_10228578594008869_3309128263926811182_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=015a3b&_nc_ohc=i0aGBiyQuxAQ7kNvwHiB88p&_nc_oc=AdrXtV2lVLcAYMry6XM9ISA6Mci7Or1cclR91Aj0EnSZITQyVb4DHn07LKpvZ8iQSzE&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=d7_dN5H-0aATDh08gNGAEw&oh=00_AQYQ9PvpaDlg-nncSLTpUBf3s8l5GjJgh_jlpio2YRMqSw&oe=6B3F1568",
       "description": "Sprzedam NA 1994r przedlift 1.6, 115km\n\nMazda zarejestrowana i ubezpieczona w kraju (jestem pierwszym właścicielem, kraj pochodzenia - Niemcy)\n\n\n\nBlacharsko? - Ogarnięte końcówki tylnych progów (kosmetyka - posiadam zdjęcia z naprawy wraz z tym co się działo w środku).\n\n\n\nMechanicznie? - Jeździ skręca hamuje bez problemów (zmieniłem rozrząd i oleje)\n\n\n\nWizualnie ? - bardzo ładnie, ja zleciłem przemalowanie tych dwóch tylnych błotników po blacharce. Reszta prezentuje się bardzo ładnie.\n\n\n\nDach ? - bardzo ładny vinylowy z odpinaną szybą, nie cieknie, rynna sprawnie odprowadza wodę.\n\n\n\nMazdę sprz"
     },
     {
@@ -1366,7 +1410,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1219713747238076",
-      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/981029951_10164779175012860_9150666553445776521_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=015a3b&_nc_ohc=6X-mTuOPHnAQ7kNvwEKGgs4&_nc_oc=AdpmulppwwZQOT1IUYMChUDZMi8rV4KKnN5QtEFgor0dAVdr4HY1fLqGujoekGnnRcHQ_y99hGi6J5MYLwzuVkhm&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&_nc_gid=ODsELSFTTw-vjXGxILDYrQ&oh=00_AQb3wPrv8rYTszaXjTaZikuUJUPpf4w8qnH2l82IIpDKew&oe=6B3F152B",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/981029951_10164779175012860_9150666553445776521_n.jpg?stp=c256.0.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=102&ccb=1-7&_nc_sid=015a3b&_nc_ohc=6X-mTuOPHnAQ7kNvwHUMf7G&_nc_oc=Adp1hiCDWQh3DgI9XucQZfB5TQciUHulMwTVcUIykHghXWCzCNrNZS2pl8loSmAjO6U&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=1Auxxa14eqUNZBEw7SBQMQ&oh=00_AQZ9wFlzOU9ii7dtzjs86JKZsob1BBN8aGtni_8OLV7Nmg&oe=6B3F152B",
       "description": "Je vends ma MX5 NA 1.6 cc de 115 cv.\nCe petit roadster emblématique et reconnu pour son plaisir de conduite est idéal pour les passionnés de japonaises ou d'anciennes. Entretien régulier réalisé par des professionnels.\nPrix négociable de manière raisonnable devant la voiture.\nEquipée d'un filet anti-remous et d'un couvre capote en bon état. Distribution neuve embrayage neuf durite radiateur suspension neuf"
     },
     {
@@ -1388,7 +1432,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1172145809046988",
-      "image_url": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.30808-6/980890912_29831300746502755_3525617252217525935_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=109&ccb=1-7&_nc_sid=015a3b&_nc_ohc=9auZzGiWxSwQ7kNvwGyKreJ&_nc_oc=Adoq_s4ZgD3OtyrPs_PPwPJX_VBNH6-X-PfA_LljvPjCjx7nWMx1P6_CEzZ1Udq63eON5JZxZRUUE5s-oaVmpVnO&_nc_zt=23&_nc_ht=scontent-dfw5-3.xx&_nc_gid=ODsELSFTTw-vjXGxILDYrQ&oh=00_AQa51Dh0NLSYX4C8zDkk0XMEGuUi4nFGhO1f6ayTWaivmg&oe=6B3F205E",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/980890912_29831300746502755_3525617252217525935_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=109&ccb=1-7&_nc_sid=015a3b&_nc_ohc=9auZzGiWxSwQ7kNvwHSmg-2&_nc_oc=AdoVBsdge_fFowWgWa_F-mo6uKMeiYDfPMMy8EDOmsUqBfo_vJGjbqkwI0xar2h23L0&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=1Auxxa14eqUNZBEw7SBQMQ&oh=00_AQaHNrvaaP2h_OM0-DeKiozVXLAyOHjupfnthT6x8h6F9w&oe=6B3F205E",
       "description": "Eunos Roadster, véritable version japonaise (JDM) équipée du moteur 1.6 de 115 ch.\n\nSeulement 140 800 km, kilométrage justifié par les anciens contrôles techniques disponibles.\n\n- Contrôle technique OK sans problème \n\nÉquipements et modifications :\n\n- Ligne d’échappement full inox, du collecteur jusqu’à la sortie.\n- Combinés filetés TEIN avant et arrière.\n- Jantes style BBS.\n- Volant MOMO.\n- Porte-gobelets en option.\n- Feux Angel Eyes.\n- Capote neuve avec vitre arrière ouvrable par fermeture éclair, parfaitement étanche.\n\nÉtat général :\n\n- Châssis sans rouille.\n- Intérieur dans un état proche "
     },
     {
@@ -1410,7 +1454,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1909428630233879",
-      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.30808-6/929482040_3261154970756732_8780973672665170108_n.jpg?stp=c224.0.1080.1080a_dst-jpg_s403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=015a3b&_nc_ohc=l0KBPZ2zjP4Q7kNvwGKjE6i&_nc_oc=AdqU95y4sIoPU0VUpMMYh7rTuRjEU_mHW3eVCzPbTb-CMffE8Dw28lovKns0lEoStP2F3q7JGssmN5C6Jrikq639&_nc_zt=23&_nc_ht=scontent-dfw5-2.xx&_nc_gid=rXSjDyh9Bv2m5MIX-kiVZA&oh=00_AQa-2jksdqJGmLwwWMCKFlY2BbNnZlsFQqSa2Ox2QHsmDw&oe=6B3F0DB8",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/929482040_3261154970756732_8780973672665170108_n.jpg?stp=c224.0.1080.1080a_dst-jpg_s403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=015a3b&_nc_ohc=l0KBPZ2zjP4Q7kNvwHppAaV&_nc_oc=AdrAQn_Iub5GgvygPkiu1wkHG2nFm3GhUL5XGiLo_vOTW5ralWHJYSPl-5_xoNKdNks&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=FKQzQmq7Cs5F3Uuoxywrtw&oh=00_AQbl3OO6ctTJE_rHHgSXm5zFr0w1_tWYaY_nAJ7dqG584g&oe=6B3F0DB8",
       "description": "mazda mx-5, macchina in ottime condizioni, fatti vari lavori su motore e frizione/cambio\nassetto, scarico e cerchi non originali (vendo assieme anche i pezzi originali)\npronta per metterla subito su strada \nprezzo trattabile\nmontato radiatore maggiorati, kit manicotti nuovi e tubi freno in treccia \nmacchina presenta qualche ammaccatura da grandine e qualche striscio qua e là"
     },
     {
@@ -1432,7 +1476,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1007806568717331",
-      "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.84726-6/981415372_1160735196666473_8420933736083226826_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=fee228&_nc_ohc=vIYhxWlSU8YQ7kNvwHAnxLX&_nc_oc=Adpeh_XJ1pZBY965Uuqdz-2-rLt1nqJFrBk7Yu-4kamnKEJHmnSnHDJsTOJYSjZfpRo_x_eEjNyqOW8CqPhSnk8Y&_nc_zt=14&_nc_ht=scontent-dfw6-1.xx&_nc_gid=lpYwSdh4kRH4u5Wh8fTUYA&oh=00_AQa3dsCGa3wPh7dz8YBJBgYELT-ywwctTowgDsG7a-7Ppg&oe=6B3EFB39",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.84726-6/981415372_1160735196666473_8420933736083226826_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=fee228&_nc_ohc=vIYhxWlSU8YQ7kNvwGmaTTy&_nc_oc=AdqnsSTWloj4oJNsnPweMkvh5FeXwxozx7lan60-VdF3qkyyMm7L-S6fq0_uhRcN9gI&_nc_zt=14&_nc_ht=scontent-phl2-1.xx&_nc_gid=kKFRZ1OcATYmtxJK109E4Q&oh=00_AQZnafX0NyYNiMXrSZVYQqlVtm7sjTxUTNGU41NUnfq4Qw&oe=6B3F3379",
       "description": "零件車 全車可拆件\n有興趣歡迎查詢🤝🏻🤝🏻\nwts 96846529 黎生\n________專營本港車輛事宜_______\n汽車零件 高價劏車 買賣報價 緊急拖車\n即時回覆 專人跟進 合情合法 酌情溝通"
     },
     {
@@ -1454,7 +1498,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1679647997535402",
-      "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.30808-6/933702383_1051085944703858_5718963604381714111_n.jpg?stp=c0.295.1153.1153a_dst-jpg_s403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=015a3b&_nc_ohc=9A0WsxAR3BEQ7kNvwFPM7vx&_nc_oc=AdoakLZl00Cfp-vERIOyrArBGd8Tx5gBJUQSi5nlq4qRE7f2cwrQbpnY7-RiAz2KVFKJH_nGDfAqxpwtQmc63F-9&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&_nc_gid=ODsELSFTTw-vjXGxILDYrQ&oh=00_AQboh0tjdPrG156OOjsFrCW2yggGigLAKVJ3jGJnMbPJ2A&oe=6B3EF247",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/933702383_1051085944703858_5718963604381714111_n.jpg?stp=c0.295.1153.1153a_dst-jpg_s403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=015a3b&_nc_ohc=9A0WsxAR3BEQ7kNvwGrMHPr&_nc_oc=AdpZcOEJqTonx0TtELK4pXU5_TpxNjEjVWIjenezg0AUSLuThngal_VynNP0youLhtw&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=1Auxxa14eqUNZBEw7SBQMQ&oh=00_AQbx_5bUHtbmaS3NlgpAXehEW-S0JW55m_CURozX81VRqQ&oe=6B3F2A87",
       "description": "je mets en vente ma voiture de piste/drift une mx5 na de 1991, elle a été bien préparer pour assurer que le moteurs et le châssis tiens. Vendu avec une tablette qui ne s'allume plus, elle permrt de gérer la carto. c'est une voiture absolument incroyable et drôle.\n\nPrépa:\n\n1.6 turbo mx5\nInjecteurs authentiques RX8\nRail de carburant Radium\nCalculateur Megasquirt 2\nRadiateur alu\nTuyaux de suppression alu\nNuke performance régulateur de pression carburant\nAn ligne tresser\nÉchappement sur mesure en forme de cœur\nWasegate qui sors du capot\nSuspensions Monopro combiné filté\nPont soudé\nPneus neuf toyo "
     },
     {
@@ -1476,7 +1520,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2833303407072043",
-      "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.30808-6/938412524_29737297269233623_1472534194537466261_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=015a3b&_nc_ohc=kwRMt6RW5QkQ7kNvwHGDbJy&_nc_oc=AdoER73Xg5I1WQUT0x0k9ZH1y-_8qNBrKlYaKhe5NpUb1q7CX4c3s0eqVJttOJOmoauQGsQ566yK3Efmnnz0gR0c&_nc_zt=23&_nc_ht=scontent-dfw6-1.xx&_nc_gid=ODsELSFTTw-vjXGxILDYrQ&oh=00_AQbqN5jr6CkDpe8qnvFtBls38_4HzOXXs0r6aD6kda-_tQ&oe=6B3F1D01",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/938412524_29737297269233623_1472534194537466261_n.jpg?stp=c0.169.1536.1536a_dst-jpg_s403x403_tt6&_nc_cat=106&ccb=1-7&_nc_sid=015a3b&_nc_ohc=kwRMt6RW5QkQ7kNvwFFfvCi&_nc_oc=AdqaTt3GeJQqlYTIy2e4227Zn7fpnDK_36drR-0OsUMXf_N0drgKJox0hpA_KTUo54o&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=1Auxxa14eqUNZBEw7SBQMQ&oh=00_AQbwIpH0-7prCPKq8KGXXQmtMAo81-ciDPS3LGJifXXH6A&oe=6B3F1D01",
       "description": "Bonjour je mets en vente ma mx5 na \nPas de rouille \nPeinture de nbfl (british racing)\nEchapement malian ou drift shop (au choix) \nCollecteur inox ill motorsport \nUne paire de clear \nUn paire de feu (angel eyes)\nPar vent de Nbfl\nJr11 \nInterieur custom (photo en privé)\nDirection assister \nCapote de nbfl \nCombiner fileter tein\nShort shifter \nCt sera fais pour la vente .\n\nPlus d'info en pv si jamais vous avez des questions"
     },
     {
@@ -1498,7 +1542,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1996373954671350",
-      "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.30808-6/937292117_10241961644671031_30059239833893321_n.jpg?stp=c0.241.941.941a_dst-jpg_s403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=015a3b&_nc_ohc=RFjDqbvb5_YQ7kNvwEuX5oI&_nc_oc=AdoJXVRw-Rl5ikm7p6rUid3IztXDDJ7x1Ldk8waZpb3BHVbXifCtY4dd-jm-0lQMjuesFE4WU_jgWRXMb-3-ohH9&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&_nc_gid=hjEy0opj3iNGL3q9WqqWFg&oh=00_AQZcuVAGAzNbsqGoZ53XdZASnJ8jl2lPGrETnsJc23xnKw&oe=6B3EFE06",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/937292117_10241961644671031_30059239833893321_n.jpg?stp=c0.241.941.941a_dst-jpg_s403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=015a3b&_nc_ohc=RFjDqbvb5_YQ7kNvwHxcFem&_nc_oc=AdodniI8pKxnqfZmle776nq__UEMsccwr3y5Iu4uzq3WuRh_pBHN7LpS2AxVcjwCUr4&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=e1XHMVa2_n0wGxJZXiixaw&oh=00_AQZPYsaIvsVF6YMuDuOFSrKzhCiOvkQFsferBKxfd08p6g&oe=6B3EFE06",
       "description": "1991 Mazda Miata MX5\n\nconvertible hard top\nNewly serviced\nNewly replaced belts\nNew panel and paint\nNew 4 tyres\nNew Tein Street advanced  z coilovers \nRemove motor and gearbox, fitted New stage 2 Lighten flywheel and clutch kit,  New water pump and timing belt system,  all new gaskets and seals to motor and gearbox,  home made exhaust manifold for better flow and performance, \n3\" stainless steel exhaust system right Thru,  Radium fuel rail,  New 550cc injectors raceworks EFI fuel pressure gauge,  MX 5 front mount intercooler kit, G25 - 550 ball bearing turbo, new 3 row radiator and fans, new di"
     },
     {
@@ -1520,7 +1564,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2213826005970032",
-      "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.30808-6/933423182_4824326604461818_8131695811820612241_n.jpg?stp=c224.0.1601.1601a_dst-jpg_s403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=015a3b&_nc_ohc=cQdGBwhpaTQQ7kNvwEth7fN&_nc_oc=AdpA2xq9IskfreeBuUEzR2wDv59juXW_WeUYZpfThVV9W7Swt0VOdkWDapdotckdnYsWHO_26AaGRfjfEsXUb7Vb&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&_nc_gid=rXSjDyh9Bv2m5MIX-kiVZA&oh=00_AQYCZ0mlvmTcGqR_QU0HopPuLxEwlbKLGKAhrezbKXl-VA&oe=6B3F25B9",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/933423182_4824326604461818_8131695811820612241_n.jpg?stp=c224.0.1601.1601a_dst-jpg_s403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=015a3b&_nc_ohc=cQdGBwhpaTQQ7kNvwH9XXZy&_nc_oc=Adotfg8aTXi33z69w8Ff7Sk9fUhDYOdROQBM2sgASSjHQx46KfrvA4fRqzPF8hFxKqA&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=FKQzQmq7Cs5F3Uuoxywrtw&oh=00_AQbPWfDIqNbnFfRtwedFTdWP99HCTfj9jHISpTIuMiCGKw&oe=6B3F25B9",
       "description": "Mazda Mx5 NA 1600 115 CV in ottimo stato di conservazione, qualsiasi prova.\nAuto di sicura rivalutazione.\n13.000 eu. no permute."
     },
     {
@@ -1542,7 +1586,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1745022360412412",
-      "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.84726-6/926882030_2660946391069487_2061324540101503077_n.jpg?stp=c0.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=fee228&_nc_ohc=k6SxUCE-6HwQ7kNvwGkttWM&_nc_oc=Adq5uvfLlc9EbZnA1DUAYRmfjSpuW9yw5e79YbDiUwjx1DpJcK8fYsdxz01LAKxu1IU5QINiTvEoZ3l2Je2fUCmi&_nc_zt=14&_nc_ht=scontent-dfw6-1.xx&_nc_gid=rXSjDyh9Bv2m5MIX-kiVZA&oh=00_AQa17SC7cYDeWwc7Gl1PqAdwNsnaZZtSmuhFzlwcqDFB4A&oe=6B3F0987",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.84726-6/926882030_2660946391069487_2061324540101503077_n.jpg?stp=c0.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=101&ccb=1-7&_nc_sid=fee228&_nc_ohc=k6SxUCE-6HwQ7kNvwGlGIHd&_nc_oc=Adq_oIl-zf2wmm3ZdE-zarPUlNZvmoz1BKgnKfCz-HW0VtrOxwf9Lz728X6BQ2fD0V8&_nc_zt=14&_nc_ht=scontent-phl2-1.xx&_nc_gid=FKQzQmq7Cs5F3Uuoxywrtw&oh=00_AQaNbgg0K7-0IfpKKectVbTtH5K0inMyQ-T0svZVcNhK2w&oe=6B3F0987",
       "description": "Vendo Mazda MX-5 NA 1.6 anno 1990 - certficata Targa Oro ASI.\nL'auto si trova in condizioni ottime, nessun difetto nè estetico nè funzionale, ha 136000 km e io sono il terzo proprietario.\nL'auto è completamente originale fatta eccezione per il radiatore maggiorato in alluminio e lo scarico che è comunque conforme a quello originale ed è corredato di certificato di omologazione.\nSono stati eseguiti di recente i seguenti lavori:\n- Sostituzione Master e Slave frizione + tubo in treccia con parti originali Mazda\n- Sostituzione radiatore con modello maggiorato in alluminio IL Motorsport\n- Sostituzi"
     },
     {
@@ -1564,7 +1608,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1652530223554397",
-      "image_url": "https://scontent-dfw5-3.xx.fbcdn.net/v/t39.84726-6/933422879_1010133701741831_8706196126241145765_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=109&ccb=1-7&_nc_sid=fee228&_nc_ohc=BBqKN1ZfUosQ7kNvwHeb2o1&_nc_oc=AdqLZB-oCNakS0_OG65WXMXiipoOaUmey0jI09f1zZzfjaBfnIRMaa7TxxilomijQVU2_FQLKLyXalAY78az-vok&_nc_zt=14&_nc_ht=scontent-dfw5-3.xx&_nc_gid=rLwGkWlfQTWlC4pqR8kbGg&oh=00_AQY3ZEOJaQiBywz4--PLB4KI3C-A_tX-6WVjDXKAWjsWgg&oe=6B3F262D",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.84726-6/933422879_1010133701741831_8706196126241145765_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=109&ccb=1-7&_nc_sid=fee228&_nc_ohc=BBqKN1ZfUosQ7kNvwHQEzR2&_nc_oc=AdoaRbxYVVfvDhminRI5vO69pZOTQVz4z1yTcSL-lZu_H-M5hsl3GCVHukPxdPLgIek&_nc_zt=14&_nc_ht=scontent-phl2-1.xx&_nc_gid=9Cn7oYIwj6Xa9eDVwNPfJQ&oh=00_AQaiyIBLGy-TbMp8uf205LJH_zKeRc_mZMz3nxbg9mtrjg&oe=6B3F262D",
       "description": "Parting ways with my 1992 Mazda MX 5 Eunos coupe. This import model features a 1.6-litre petrol engine and a manual gearbox. Great fun to drive, but time to move on...\nThe seats recently refurbished with quality leather (Italian-style), small patch repair done to the soft top. The paint shows minor signs of use, and it was resprayed by the previous owner."
     },
     {
@@ -1586,7 +1630,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1613018479977632",
-      "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.30808-6/928232727_122256733574285625_7186418733951176883_n.jpg?stp=c0.365.942.942a_dst-jpg_s403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=015a3b&_nc_ohc=nHdGaqDbu98Q7kNvwGvgVNz&_nc_oc=Ado9Oa7OU_zAeUvuqCJbj1LALaj0Q_WJfFBa-c33E_XPJ-TK45IbpdU58E2qbZkBOx0MBoDsXBEnwAWimdbM355T&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&_nc_gid=Rr8WRdoe2aKs8N0cv3hiEQ&oh=00_AQaRZYEfqeViyAZgD8ibX0BTu2XkzE9JgXI4Fbwrjr_raA&oe=6B3F0D8C",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/928232727_122256733574285625_7186418733951176883_n.jpg?stp=c0.365.942.942a_dst-jpg_s403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=015a3b&_nc_ohc=nHdGaqDbu98Q7kNvwESf3Rb&_nc_oc=Adrx2hy_v8x1H7cHxNIQOY4fNTLJl1QNHQwBLsxqU8iat-gbxAJyEqPzZlIqd5ZcUqE&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=yBvTY6OqzGRCxmfbmzptjA&oh=00_AQbIpw4wYcBusWnvzucCKfhq5DWdACZatosENt-LE5fFnQ&oe=6B3F0D8C",
       "description": "Looking for a gen 1 mx5, whatever you got send it on!"
     },
     {
@@ -1608,7 +1652,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2390355595081245",
-      "image_url": "https://scontent-dfw5-1.xx.fbcdn.net/v/t39.84726-6/893541131_2179713916760826_965182996547117292_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=111&ccb=1-7&_nc_sid=fee228&_nc_ohc=WSh3ud_2kn0Q7kNvwGpjQ4S&_nc_oc=AdrUEp01uczoWrVMNytREgpd1KMGCKUacJo18S5YziT7qxb1ASquxBa5nGH0Ao0FQiH2oCm04th4Z7ZYVU3awe8B&_nc_zt=14&_nc_ht=scontent-dfw5-1.xx&_nc_gid=lpYwSdh4kRH4u5Wh8fTUYA&oh=00_AQa4x18ab53XaWTlh_QZrNwJiL2IzqzCN3oFumDMqo537g&oe=6B3EFC0B",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.84726-6/893541131_2179713916760826_965182996547117292_n.jpg?stp=c67.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=111&ccb=1-7&_nc_sid=fee228&_nc_ohc=WSh3ud_2kn0Q7kNvwHu-8PF&_nc_oc=Adrv-Q8aYKgh0W-uAW4z4HPpMPQp05JcMFF4P40zhKPcdzuwzw1aNtyakfiL5CjGMq4&_nc_zt=14&_nc_ht=scontent-phl2-1.xx&_nc_gid=kKFRZ1OcATYmtxJK109E4Q&oh=00_AQaiyHs5d8H_9LWUvTOh-IJNAEtDyVWRAnX84HhHNJViDg&oe=6B3F344B",
       "description": "🔥1994 MAZDA MX5 ROADSTER NA🔥\n行貨/水貨：水貨\n座位 (包括司機)：2座\n容積/功率：1,839 c.c\n傳動：MT\n出廠年份：1994\n首次登記年份：2019\n\n簡評\n1.8公升直四BP-ZE汽油引擎\n5速棍波\n130匹\n後輪驅動\n\n2字牌簿\nBLACK (黑色)\nNARDI 軚盤\n15\"ENKEI RPF1RS車軨\nPIONEER 車機\n\nPRIVATE CORNER AUTOMOTIVE LIMITED\n香港新界西貢翠塘路1A號 DOCK 1A壹同 2樓 2D鋪\nSHOP 2D, 2/F, DOCK 1A, NO.1A CHUI TONG ROAD, SAI KUNG, N.T, HONG KONG\n\n🚗專營：\n汽車買賣、銀行按揭轉介、銀行贖會、汽車保險報價、代辦各項運輸署文件\n\n💵付款方式：\n現金 / 銀行轉帳 / 轉數快FPS / 信用卡\n\n📌購買信心保證\n如交付訂金後經任何 第三方具公信力之驗車公司 或 公正行 判斷為 有結構性危險 或 安全性問題 (例: 發現曾有大撞、駁陣、水浸、波箱 或 引擎故障) 之車輛，本公司無條件退回全數訂金。\n\n歡迎聯絡查詢 或 預約睇車\n☎️BRIAN LAM：6580 2842\n📲 http://wa.me/65802842\n\n=======================\n🌐更多車款歡迎瀏覽本公司網站：\nh"
     },
     {
@@ -1630,7 +1674,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1795070384862846",
-      "image_url": "https://scontent-dfw6-1.xx.fbcdn.net/v/t39.84726-6/853002950_1811531243423446_142756270241653784_n.jpg?stp=c100.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=fee228&_nc_ohc=6HreSBK1duMQ7kNvwG0annL&_nc_oc=AdoPMWiByYe4c9mAGxCnFyi53gKr7wLf62G56tzs9vssUbrp4fUdNDbLarrBo6LP2ONU_lA6Z5yB9FkgOnL06olK&_nc_zt=14&_nc_ht=scontent-dfw6-1.xx&_nc_gid=lNbnTWPGtj9nghcl0007RA&oh=00_AQYHnCXESNNdU9B3DIYmJ4jOLVgH5qZB50Wri7mKj4G-6A&oe=6B3EFD49",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.84726-6/853002950_1811531243423446_142756270241653784_n.jpg?stp=c100.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=103&ccb=1-7&_nc_sid=fee228&_nc_ohc=6HreSBK1duMQ7kNvwFBz4QG&_nc_oc=AdqWKfIr4r5Wqke0aKYmMkXQCnbiazso3qDNrZXf86t4eHaqQUv2C8s_XPs9YSnXyzg&_nc_zt=14&_nc_ht=scontent-phl2-1.xx&_nc_gid=IvOWPCTqHpp2Utfo9zcPhA&oh=00_AQY4Yqh427ljJN-yXv86T3QeM8mAS5tEg6DDaenn00Nviw&oe=6B3EFD49",
       "description": "Ik bied hier mijn leuke Mazda MX-5 aan uit 1995 met de 1.6-liter motor in de iconische Classic Red kleur. Dit is een origineel Nederlandse auto, wat betekent dat hij ook een bewezen logische kilometerstand heeft.\nDe auto rijdt heerlijk en hij is klaar voor een nog een lange tijd rijplezier!\n\nAlgemene info:\n- Mazda MX-5 NA\n- Bouwjaar: 1995\n- Kilometerstand: 254k km\n- Handgeschakelde 5 bak\n- 1.6 liter 4-cilinder motorblok \n- Achterwielaandrijving\n\nHij heeft een erg stoere uitstraling met de aftermarket voorbumper, achterbumper, andere achterlichten en de gave zwarte velgen. Daarnaast heeft hij o"
     },
     {
@@ -1652,7 +1696,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/2832264717159555",
-      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.84726-6/839014927_1818898509299760_6089485462600412996_n.jpg?stp=c100.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=fee228&_nc_ohc=Klk-raA-8rQQ7kNvwEMtB4G&_nc_oc=Adro4Cb17gtHcnU0E-6pi71570sbDcfXIVNoiJEA6hrU02R_f7Uf1d_69TQIXfZB3lrbdalhMJjLz3a-fnK8JgeL&_nc_zt=14&_nc_ht=scontent-dfw5-2.xx&_nc_gid=lNbnTWPGtj9nghcl0007RA&oh=00_AQbweFNzTgCAmQUCrIrm47Q60JyC5XqtHMWDJ3YgsbGB3g&oe=6B3F1599",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.84726-6/839014927_1818898509299760_6089485462600412996_n.jpg?stp=c100.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=fee228&_nc_ohc=Klk-raA-8rQQ7kNvwHGz6EF&_nc_oc=AdqkzS3ec8wIliaCQ30JT5qimefY7HS8JuF9QavRZKLtuRNUNJdA_Jv87VnfLm_0apY&_nc_zt=14&_nc_ht=scontent-phl2-1.xx&_nc_gid=IvOWPCTqHpp2Utfo9zcPhA&oh=00_AQaSM4rvz2xdn9a1VWEl_-a4dGbOG_uy8GmKYfAVqcQyYQ&oe=6B3F1599",
       "description": "Na ruim 3.5 jaar wordt het helaas toch tijd om dit fantastische beestje te verkopen. \n\nHij is in 1998 gemaakt, wat hem een van de laatste modellen maakt met de iconische klap koplampjes! In 2002 is hij geimporteerd vanuit Duitsland en van 2002 tot 2023 is hij bij dezelfde eigenaar geweest. Deze mevrouw is vroeger altijd lid geweest van de welbekende MX5Club en reed regelmatig mee, echter moest ze de auto uiteindelijk verkopen door de lage instap.\n\nSindsdien heb ik er heel Nederland, Belgie en Duitsland mee door gereden en hij heeft me nooit teleurgesteld! Helaas moet je in het leven toch keuze"
     },
     {
@@ -1674,7 +1718,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1110048298089489",
-      "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.84726-6/834835336_1745432154104647_907608540253154119_n.jpg?stp=c156.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=fee228&_nc_ohc=XrP0pF9ca3cQ7kNvwGwjrDg&_nc_oc=Adr_TO-MVRv8kRbp5I9qtJGg7WZzSxX5A8DJE_T-bAtJh3vhTmPDp_76pFnOOR8gk9asbLJjybGFpSoLwmYwoIRn&_nc_zt=14&_nc_ht=scontent-dfw6-2.xx&_nc_gid=lpYwSdh4kRH4u5Wh8fTUYA&oh=00_AQaHnoc8WPd0EDN2dYIX9TpEms3ZmrtFYw_ipuCMjfAlow&oe=6B3F0DF9",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.84726-6/834835336_1745432154104647_907608540253154119_n.jpg?stp=c156.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=110&ccb=1-7&_nc_sid=fee228&_nc_ohc=XrP0pF9ca3cQ7kNvwHESYcs&_nc_oc=AdqsphebvSfelynO-Ba1LLNKFUjD-6JOAPEjcV70Z4DhvQR2JLWeb88Z9pd9znJobms&_nc_zt=14&_nc_ht=scontent-phl2-1.xx&_nc_gid=kKFRZ1OcATYmtxJK109E4Q&oh=00_AQbhh4wy0QgLs4Va2VM01UnYHly-bM6GHQh-DXfpGKnuJA&oe=6B3F0DF9",
       "description": "MAZDA 萬事得\nmx5 NA8C AT\n售價\nHK$85,000\n\n行貨\n座位(包括司機)\n2座\n容積/功率\n1839 cc\n傳動\nAT 自動波\n出廠年份\n1994\n首次登記年份\n1994\n燃料動能\nPetrol 汽油\n手數\n3\n參考里數(約)\n76,900 km\n簡評\n•\n行貨 1994\n•\n3首\n•\n76XXX公里\n•\n紅色黑籠\n•\n罕有全原裝、原裝油及原裝軟篷\n•\nBBS 鈴\n•\n罕有自動波 AT\n•\n牌費至10/26\n\nALEX YAM\n電話\n93399365"
     },
     {
@@ -1696,7 +1740,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1536142854948752",
-      "image_url": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.84726-6/825340488_1409705024693652_2919214851087163602_n.jpg?stp=c156.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=fee228&_nc_ohc=1Nqtx0rEaC4Q7kNvwFzUbe6&_nc_oc=AdpZ9s1d2T1rzDDqjvMLitJf7yw9Ys5tmzVljLrYvWb2a39HkaUAN8YtnJKZ1sYnqWBceZSQA1zxodrmbWihgxhy&_nc_zt=14&_nc_ht=scontent-dfw5-2.xx&_nc_gid=lNbnTWPGtj9nghcl0007RA&oh=00_AQYjJAsBWPJMSEFd8jeFL9CiWXcsRsIqSOXPti5dloFB8Q&oe=6B3F0F1E",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.84726-6/825340488_1409705024693652_2919214851087163602_n.jpg?stp=c156.0.403.403a_dst-jpg_p403x403_tt6&_nc_cat=100&ccb=1-7&_nc_sid=fee228&_nc_ohc=1Nqtx0rEaC4Q7kNvwEjnUU6&_nc_oc=Adof6XfoNKJnE-aYxb12ex05qbY7ZhHSVE03dHLiLlEPQT7YSKZ7vGv4lDxkibw3Fbw&_nc_zt=14&_nc_ht=scontent-phl2-1.xx&_nc_gid=IvOWPCTqHpp2Utfo9zcPhA&oh=00_AQbdP-bev5ZsFZ4Mgw3wqPL8krCcoeYZJBCrutaSCZ5eCQ&oe=6B3F0F1E",
       "description": "Te koop aangeboden: mijn Mazda MX-5 NA 1.6 uit 1993. Een leuke, eerlijke NA die technisch veel aandacht heeft gehad en goed rijdt en perfect schakelt. Verkoop omdat ik een motor wil aanschaffen.\nDe auto heeft recent een grote beurt gehad en er is de afgelopen periode flink in onderhoud geïnvesteerd. Vrijwel alles is aantoonbaar met facturen en bonnetjes.\nHighlights:\n- APK geldig t/m 16-12-2026\n- Recent grote beurt gehad\n- Custom uitlaat\n- Suède & leren interieur\n- Weinig roest voor een NA\n- Olie + oliefilter vervangen\n- Bougies, bougiekabels en bobines aangepakt\n- Lucht- en brandstoffilter ver"
     },
     {
@@ -1718,7 +1762,7 @@
       "first_seen_at": "2026-12-30T12:48:07Z",
       "status": "Available",
       "url": "https://www.facebook.com/marketplace/item/1752041222506757",
-      "image_url": "https://scontent-dfw6-2.xx.fbcdn.net/v/t39.30808-6/853563440_1125068813351828_5503180743012024794_n.jpg?stp=c0.169.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=015a3b&_nc_ohc=FNjPfXj8fSkQ7kNvwGG7pgw&_nc_oc=Adq0YTaDYvZ6Kd0pXzeDwyg0dU_ZUOF1-3H3N4smQJNQsZ3uc2bh94uYOH5Zxr-K1mgkrr0DpnzGs05-I5J5gmQM&_nc_zt=23&_nc_ht=scontent-dfw6-2.xx&_nc_gid=lNbnTWPGtj9nghcl0007RA&oh=00_AQZJa22dlcFRTCid67GOSlqZmjLzwbdv18WoHC8fBV-X7w&oe=6B3F103A",
+      "image_url": "https://scontent-phl2-1.xx.fbcdn.net/v/t39.30808-6/853563440_1125068813351828_5503180743012024794_n.jpg?stp=c0.169.1537.1537a_dst-jpg_s403x403_tt6&_nc_cat=107&ccb=1-7&_nc_sid=015a3b&_nc_ohc=FNjPfXj8fSkQ7kNvwEv1Spm&_nc_oc=Ado2I_syqkMAoYOMmxfgsw3KXNPs5825agedh7jTAnKWqfwnSLfT6wsJ5aBlhlDej4E&_nc_zt=23&_nc_ht=scontent-phl2-1.xx&_nc_gid=IvOWPCTqHpp2Utfo9zcPhA&oh=00_AQbCG4sqyuLHqgqmqtmhS2eNczRIqDjc1b0HnIwHWtbHXQ&oe=6B3F103A",
       "description": "Mazda Miata Na \n-1.6 116pk \n-Softtop is in vrijwel perfecte staat \n-originele bolletjes velgen \n-18.2 plaat \n\nAPK Tot half 2027 daarna weer om de 2 jaar\n\nIk heb deze auto gekocht om wat tijd te overbruggen nadat ik een ongeluk gehad heb met mijn 1e Miata en deze aan het opknappen ben.\nIk verkoop hem omdat ik er te weinig mee rij en dat is zonde voor zo een auto.\n\nAl met al een goede mx5 met een lage kilometer\nstand, maar 119xxx Altijd 98 getankt (ook met deze prijzen & hem warm laten lopen."
     }
   ]

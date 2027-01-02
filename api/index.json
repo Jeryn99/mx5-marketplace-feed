@@ -1,7 +1,7 @@
 {
   "feed": "mx5-marketplace",
   "version": 2,
-  "generated_at": "2027-01-02T17:44:15Z",
+  "generated_at": "2027-01-02T18:44:14Z",
   "combined_url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/feed.json",
   "endpoints": [
     {
@@ -15,14 +15,14 @@
       "id": "mk1-cars",
       "label": "Mk1 (NA) cars",
       "description": "Mk1/NA MX-5s and Eunos Roadsters, 1989–1998, UK-wide.",
-      "count": 78,
+      "count": 80,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/mk1-cars.json"
     },
     {
       "id": "mk2-cars",
       "label": "Mk2/Mk2.5 (NB) cars",
       "description": "Mk2 and Mk2.5 MX-5s, 1998–2005, UK-wide.",
-      "count": 59,
+      "count": 60,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/mk2-cars.json"
     },
     {
@@ -36,14 +36,14 @@
       "id": "mk4-cars",
       "label": "Mk4 (ND) cars",
       "description": "Mk4 MX-5s, 2015 onwards, UK-wide.",
-      "count": 58,
+      "count": 59,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/mk4-cars.json"
     },
     {
       "id": "wheels",
       "label": "Wheels (4x100)",
       "description": "Wheels and alloys in MX-5 fitment, UK-wide.",
-      "count": 130,
+      "count": 129,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/wheels.json"
     },
     {
@@ -127,14 +127,14 @@
       "id": "crt-tvs",
       "label": "CRT TVs",
       "description": "CRT televisions and retro gaming CRTs, UK-wide.",
-      "count": 600,
+      "count": 622,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/crt-tvs.json"
     },
     {
       "id": "mx5-nearby",
       "label": "MX-5 posts near Bonnyrigg",
       "description": "General MX-5 listings within ~50 miles of Bonnyrigg EH19, newest first.",
-      "count": 0,
+      "count": 5,
       "url": "https://raw.githubusercontent.com/Jeryn99/mx5-marketplace-feed/main/api/mx5-nearby.json"
     },
     {
